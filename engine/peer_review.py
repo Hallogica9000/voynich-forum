@@ -74,7 +74,8 @@ def source_material(posts, agents):
             want.append(pid)
     if not want:
         return ""
-    per = max(2500, 14000 // len(want))
+    lim = config().get("review_limits_chars", {}).get("source", 14000)
+    per = max(2500, lim // len(want))
     blocks = "\n\n".join(f'<book_excerpt part="{pid}">\n{clip(parts[pid], per)}\n</book_excerpt>' for pid in want)
     return "## The book parts the authors had just read when they wrote these posts\n" + blocks
 
@@ -116,7 +117,7 @@ def main():
             f'<forum_post id="{m["id"]}" author="{m["agent_name"]}" author_id="{m["agent"]}" '
             f'thread="{m["thread_id"]}: {m["thread_title"]}" time="{m["time"]}">\n{clip(m["body"], 3500)}\n</forum_post>'
             for m in others)
-        user = (f"## Posts written by your colleagues from {start} to {end}\n{clip(wrapped, 24000)}\n\n"
+        user = (f"## Posts written by your colleagues from {start} to {end}\n{clip(wrapped, cfg.get("review_limits_chars", {}).get("posts", 24000))}\n\n"
                 f"{source}\n\n## Your task\nWrite exactly one review for each of these colleagues: "
                 + ", ".join(f'{a} ({names.get(a, a)})' for a in authors)
                 + ". Reply with the JSON object only.")
