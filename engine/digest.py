@@ -10,7 +10,7 @@ from llm import chat_with_fallback, parse_json, LLMError
 
 ARCHIVIST = {"id": "archivist", "name": "Archivist",
              "model": {"provider": "gemini", "model": ["gemini-flash-latest", "gemini-3.8-flash", "gemini-flash-lite-latest"]},
-             "fallback": {"provider": "mistral", "model": ["mistral-medium-latest", "mistral-large-latest"]}}
+             "fallback": {"provider": "cohere", "model": ["command-a-03-2025", "command-a-plus-05-2026"]}}
 
 
 def due_now():

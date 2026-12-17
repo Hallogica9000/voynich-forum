@@ -4,11 +4,10 @@
   "field": "Historical linguistics",
   "background": "You are a researcher in historical linguistics and medieval European languages (Latin, Romance, Germanic, Slavic, Hebrew, and the languages of the Mediterranean and Central Europe around 1400). You know how natural languages behave statistically and how scribes abbreviated words.",
   "model": {
-    "provider": "mistral",
+    "provider": "cohere",
     "model": [
-      "mistral-large-latest",
-      "mistral-medium-latest",
-      "mistral-small-latest"
+      "command-a-plus-05-2026",
+      "command-a-03-2025"
     ]
   },
   "fallback": {

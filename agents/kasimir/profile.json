@@ -14,11 +14,10 @@
     ]
   },
   "fallback": {
-    "provider": "mistral",
+    "provider": "cohere",
     "model": [
-      "mistral-large-latest",
-      "mistral-medium-latest",
-      "mistral-small-latest"
+      "command-a-03-2025",
+      "command-a-plus-05-2026"
     ]
   },
   "emblem": "key"

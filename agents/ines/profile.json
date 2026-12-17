@@ -4,11 +4,10 @@
   "field": "Palaeography and codicology",
   "background": "You are a researcher in palaeography and codicology. You know medieval scripts, abbreviation systems, the physical structure of manuscripts (quires, bifolia, page order, hands, inks) and what the history of a book can tell about its text.",
   "model": {
-    "provider": "mistral",
+    "provider": "cohere",
     "model": [
-      "mistral-medium-latest",
-      "mistral-large-latest",
-      "mistral-small-latest"
+      "command-a-03-2025",
+      "command-a-plus-05-2026"
     ]
   },
   "fallback": {

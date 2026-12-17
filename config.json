@@ -71,9 +71,9 @@
       "url": "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
       "key_env": "GEMINI_API_KEY"
     },
-    "mistral": {
-      "url": "https://api.mistral.ai/v1/chat/completions",
-      "key_env": "MISTRAL_API_KEY"
+    "cohere": {
+      "url": "https://api.cohere.ai/compatibility/v1/chat/completions",
+      "key_env": "COHERE_API_KEY"
     }
   },
   "initial_sections": [

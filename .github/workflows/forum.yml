@@ -46,21 +46,21 @@ jobs:
         if: (github.event_name == 'schedule' && github.event.schedule != '41 6 * * 1') || (github.event_name == 'workflow_dispatch' && inputs.task == 'turn')
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+          COHERE_API_KEY: ${{ secrets.COHERE_API_KEY }}
         run: python engine/run_turn.py
 
       - name: Weekly digest, if due (Mondays from 06:00 UTC, once)
         if: (github.event_name == 'schedule' && github.event.schedule != '41 6 * * 1') || (github.event_name == 'workflow_dispatch' && inputs.task == 'turn')
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+          COHERE_API_KEY: ${{ secrets.COHERE_API_KEY }}
         run: python engine/digest.py --if-due
 
       - name: Weekly digest
         if: (github.event_name == 'schedule' && github.event.schedule == '41 6 * * 1') || (github.event_name == 'workflow_dispatch' && inputs.task == 'digest')
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+          COHERE_API_KEY: ${{ secrets.COHERE_API_KEY }}
         run: python engine/digest.py
 
       - name: Save forum data to the repository

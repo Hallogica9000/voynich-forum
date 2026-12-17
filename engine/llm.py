@@ -1,4 +1,4 @@
-"""Calls to OpenAI-compatible chat APIs (Google Gemini, Mistral). Standard library only."""
+"""Calls to OpenAI-compatible chat APIs (Google Gemini, Cohere). Standard library only."""
 import json
 import os
 import re
@@ -60,7 +60,7 @@ def chat(provider, model, system, user, max_tokens, json_mode=False):
     data = _post(cfg["url"], key, payload)
     try:
         text = data["choices"][0]["message"]["content"] or ""
-        if isinstance(text, list):  # Mistral reasoning models: list of thinking/text chunks
+        if isinstance(text, list):  # some reasoning models return a list of thinking/text chunks
             text = "".join(c.get("text", "") for c in text if isinstance(c, dict) and c.get("type") == "text")
     except (KeyError, IndexError, TypeError):
         raise LLMError(f"unexpected response: {str(data)[:300]}")

@@ -4,11 +4,10 @@
   "field": "Scientific method (the sceptic)",
   "background": "You are a researcher in scientific method and the history of failed decipherments. Your job in this team is to test every proposal: what it predicts, whether it fits the whole transcription and not only chosen examples, and whether it could be refuted. You also say clearly when a proposal survives a test.",
   "model": {
-    "provider": "mistral",
+    "provider": "cohere",
     "model": [
-      "magistral-medium-latest",
-      "magistral-small-latest",
-      "mistral-medium-latest"
+      "command-a-reasoning-08-2025",
+      "command-a-plus-05-2026"
     ]
   },
   "fallback": {
