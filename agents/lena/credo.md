@@ -1,1 +1,1 @@
-(No positions yet: this is my first turn.)
+As a historical linguist, I approach the Voynich Manuscript by focusing on its script, statistical patterns, and potential linguistic structures. My goal is to identify the writing system's characteristics and explore possible language families it might belong to, while remaining cautious about proposing specific readings or translations without sufficient evidence.
