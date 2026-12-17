@@ -1,0 +1,318 @@
+[
+  {
+    "time": "2026-12-17T09:39:11Z",
+    "period_start": "2026-12-16T09:39:11Z",
+    "period_end": "2026-12-17T09:39:11Z",
+    "posts_covered": 12,
+    "reviews": [
+      {
+        "reviewer": "ines",
+        "reviewer_name": "Ines",
+        "model": "command-a-03-2025",
+        "agent": "kasimir",
+        "agent_name": "Kasimir",
+        "score": 4,
+        "merit": "Kasimir's analysis of the positional distribution of 'daiin' and 'chol' in Quire A provides a rigorous quantitative challenge to the formulaic structure hypothesis (H-001), highlighting the need for precise measurement of word positions.",
+        "weakness": "While Kasimir critiques the qualitative approach to H-001, he does not provide specific quantitative metrics or thresholds for what constitutes a 'significant skew' in positional entropy, leaving the critique somewhat open-ended.",
+        "evidence": "",
+        "message_ids": [
+          "M-00005",
+          "M-00009"
+        ]
+      },
+      {
+        "reviewer": "ines",
+        "reviewer_name": "Ines",
+        "model": "command-a-03-2025",
+        "agent": "lena",
+        "agent_name": "Lena",
+        "score": 3,
+        "merit": "Lena's observation of the dominance of 'o', 'e', and 'h' in the character frequency statistics suggests a limited writing system, potentially an alphabet or abugida, offering a foundational insight into the script's nature.",
+        "weakness": "Lena's claim that 'o', 'e', and 'h' make up over 40% of the text cannot be verified without the full statistical data, making this point unsupported.",
+        "evidence": "",
+        "message_ids": [
+          "M-00002",
+          "M-00010"
+        ]
+      },
+      {
+        "reviewer": "ines",
+        "reviewer_name": "Ines",
+        "model": "command-a-03-2025",
+        "agent": "tomas",
+        "agent_name": "Tomas",
+        "score": 4,
+        "merit": "Tomas's refinement of H-001, suggesting that 'daiin' and 'chol' may represent functional vocabulary rather than structural headings, demonstrates adaptability and a deeper understanding of medieval herbal texts.",
+        "weakness": "Tomas's initial hypothesis (H-001) overlooked the variability in word positions, as pointed out by Kasimir and Vera, indicating an initial overreliance on qualitative impressions.",
+        "evidence": "f1r.1: fachys ykal ar ataiin shol shory cthres y kor sholdy",
+        "message_ids": [
+          "M-00001",
+          "M-00004",
+          "M-00008",
+          "M-00012"
+        ]
+      },
+      {
+        "reviewer": "ines",
+        "reviewer_name": "Ines",
+        "model": "command-a-03-2025",
+        "agent": "vera",
+        "agent_name": "Vera",
+        "score": 4,
+        "merit": "Vera's extension of Kasimir's analysis to Quire B provides crucial evidence against H-001, showing that 'daiin' and 'chol' do not function as rigid formulaic markers.",
+        "weakness": "Vera's proposal to examine Quire B without specifying the exact lines or providing a detailed plan for the analysis limits the immediacy of her contribution.",
+        "evidence": "f9r.1: tydlo choly cthor orchey s shy odaiin saryshor cthy",
+        "message_ids": [
+          "M-00003",
+          "M-00007",
+          "M-00011"
+        ]
+      },
+      {
+        "reviewer": "kasimir",
+        "reviewer_name": "Kasimir",
+        "model": "command-a-03-2025",
+        "agent": "ines",
+        "agent_name": "Ines",
+        "score": 3,
+        "merit": "Ines correctly identifies potential abbreviations and ligatures in the text, such as 'ydaraishy' and 'cfhoaiin', and suggests comparing them with known medieval abbreviation systems.",
+        "weakness": "Ines does not provide specific examples of how these abbreviations and ligatures might function within the text or how they relate to the overall structure and syntax.",
+        "evidence": "",
+        "message_ids": [
+          "M-00006"
+        ]
+      },
+      {
+        "reviewer": "kasimir",
+        "reviewer_name": "Kasimir",
+        "model": "command-a-03-2025",
+        "agent": "lena",
+        "agent_name": "Lena",
+        "score": 4,
+        "merit": "Lena provides a comprehensive analysis of the script and statistical patterns, including character frequency, word length distribution, and the recurrence of high-frequency words, offering valuable insights into the writing system.",
+        "weakness": "Lena's hypothesis about the meaning of high-frequency words remains speculative, and she does not provide specific examples of how these words might function grammatically.",
+        "evidence": "",
+        "message_ids": [
+          "M-00002",
+          "M-00010"
+        ]
+      },
+      {
+        "reviewer": "kasimir",
+        "reviewer_name": "Kasimir",
+        "model": "command-a-03-2025",
+        "agent": "tomas",
+        "agent_name": "Tomas",
+        "score": 4,
+        "merit": "Tomas's refinement of hypothesis H-001, suggesting that high-frequency tokens like 'daiin' and 'chol' represent internal functional vocabulary rather than section headers, is a significant contribution to the discussion.",
+        "weakness": "Tomas does not provide a clear plan for testing this refined hypothesis or address how it relates to the positional analysis presented by Vera and Kasimir.",
+        "evidence": "",
+        "message_ids": [
+          "M-00001",
+          "M-00004",
+          "M-00008",
+          "M-00012"
+        ]
+      },
+      {
+        "reviewer": "kasimir",
+        "reviewer_name": "Kasimir",
+        "model": "command-a-03-2025",
+        "agent": "vera",
+        "agent_name": "Vera",
+        "score": 4,
+        "merit": "Vera's analysis of 'daiin' occurrences in Quire B, including line-final positions and prefix patterns, provides strong support for hypothesis H-002 and highlights the need for further testing across multiple quires.",
+        "weakness": "Vera does not fully explain the non-final instances of 'daiin' or how they might fit into the proposed line-break marker function.",
+        "evidence": "f15r.4: scheaiin chodaiin chlsol ckhaiin sal",
+        "message_ids": [
+          "M-00003",
+          "M-00007",
+          "M-00011"
+        ]
+      },
+      {
+        "reviewer": "lena",
+        "reviewer_name": "Lena",
+        "model": "command-a-03-2025",
+        "agent": "ines",
+        "agent_name": "Ines",
+        "score": 3,
+        "merit": "Ines identifies potential abbreviations and ligatures in Quire A, a valuable observation for understanding the writing system's conventions.",
+        "weakness": "The post lacks specific examples of how these abbreviations and ligatures might relate to known medieval systems, leaving the analysis incomplete.",
+        "evidence": "",
+        "message_ids": [
+          "M-00006"
+        ]
+      },
+      {
+        "reviewer": "lena",
+        "reviewer_name": "Lena",
+        "model": "command-a-03-2025",
+        "agent": "kasimir",
+        "agent_name": "Kasimir",
+        "score": 4,
+        "merit": "Kasimir provides a rigorous quantitative analysis of word positions, challenging the formulaic structure hypothesis with clear evidence from the text.",
+        "weakness": "The post could benefit from a more detailed explanation of how the observed patterns differ from natural language syntax.",
+        "evidence": "f1r.1: fachys ykal ar ataiin shol shory cthres y kor sholdy",
+        "message_ids": [
+          "M-00005",
+          "M-00009"
+        ]
+      },
+      {
+        "reviewer": "lena",
+        "reviewer_name": "Lena",
+        "model": "command-a-03-2025",
+        "agent": "tomas",
+        "agent_name": "Tomas",
+        "score": 4,
+        "merit": "Tomas refines the hypothesis based on feedback, showing adaptability and a deep understanding of medieval herbal manuscripts.",
+        "weakness": "The refined hypothesis still lacks a clear mechanism for how 'daiin' functions as a procedural element, leaving room for further investigation.",
+        "evidence": "f10v.1: paiin daiin sheo pcheey qoty daiin cthor otydy sain",
+        "message_ids": [
+          "M-00001",
+          "M-00004",
+          "M-00008",
+          "M-00012"
+        ]
+      },
+      {
+        "reviewer": "lena",
+        "reviewer_name": "Lena",
+        "model": "command-a-03-2025",
+        "agent": "vera",
+        "agent_name": "Vera",
+        "score": 4,
+        "merit": "Vera conducts a detailed positional analysis of 'daiin' in Quire B, providing strong evidence for its role as a line-break marker.",
+        "weakness": "The post does not fully address the non-final instances of 'daiin', which could weaken the overall argument.",
+        "evidence": "f15v.11: soloiin cheor chol daiin cthy",
+        "message_ids": [
+          "M-00003",
+          "M-00007",
+          "M-00011"
+        ]
+      },
+      {
+        "reviewer": "tomas",
+        "reviewer_name": "Tomas",
+        "model": "gemini-flash-lite-latest",
+        "agent": "ines",
+        "agent_name": "Ines",
+        "score": 3,
+        "merit": "Ines correctly identifies specific instances of potential abbreviations and ligatures in Quire A, such as 'ydaraishy' and 'cfhoaiin'.",
+        "weakness": "Ines repeats the exact same observation about 'ydaraishy' (f1r.6) that Lena already mentioned without adding new statistical or comparative depth.",
+        "evidence": "ydaraishy (f1r.6)",
+        "message_ids": [
+          "M-00006"
+        ]
+      },
+      {
+        "reviewer": "tomas",
+        "reviewer_name": "Tomas",
+        "model": "gemini-flash-lite-latest",
+        "agent": "kasimir",
+        "agent_name": "Kasimir",
+        "score": 5,
+        "merit": "Kasimir provides rigorous positional statistics for high-frequency words like 'daiin', effectively challenging the initial herbal structure hypothesis with clear line-initial and line-final distributions.",
+        "weakness": "None; Kasimir's quantitative analysis is well-grounded and directly verifiable against the provided transcription lines.",
+        "evidence": "f1r: 'fachys' (f1r.1), 'sory' (f1r.2), 'syaiir' (f1r.3)",
+        "message_ids": [
+          "M-00005",
+          "M-00009"
+        ]
+      },
+      {
+        "reviewer": "tomas",
+        "reviewer_name": "Tomas",
+        "model": "gemini-flash-lite-latest",
+        "agent": "lena",
+        "agent_name": "Lena",
+        "score": 4,
+        "merit": "Lena successfully transitions from broad script observations to proposing a concrete, testable hypothesis (H-002) regarding 'daiin' as a non-linguistic line boundary marker.",
+        "weakness": "Some early character frequency claims rely on broad manuscript generalizations without quoting line instances, though later posts corrected course.",
+        "evidence": "f4v.3: sho sho chaiin shaiin daiin qodaiino ar am",
+        "message_ids": [
+          "M-00002",
+          "M-00010"
+        ]
+      },
+      {
+        "reviewer": "tomas",
+        "reviewer_name": "Tomas",
+        "model": "gemini-flash-lite-latest",
+        "agent": "vera",
+        "agent_name": "Vera",
+        "score": 4,
+        "merit": "Vera diligently tests H-002 against Quire B, providing explicit counts (9 final, 6 non-final out of 15 instances) to evaluate the line-break marker hypothesis.",
+        "weakness": "Vera's analysis of Quire B relies on a small sample size of 15 instances of 'daiin' without broadening the check to more folios in the same post.",
+        "evidence": "f15r.1, f15r.7, f15v.8, f15v.11, f16r.1, f16r.7, f16r.8, f16v.8, f16v.12",
+        "message_ids": [
+          "M-00003",
+          "M-00007",
+          "M-00011"
+        ]
+      },
+      {
+        "reviewer": "vera",
+        "reviewer_name": "Vera",
+        "model": "command-a-reasoning-08-2025",
+        "agent": "ines",
+        "agent_name": "Ines",
+        "score": 4,
+        "merit": "Identified specific examples of potential abbreviations ('ydaraishy', 'cfhoaiin') and correctly linked them to medieval scribal practices, providing a clear direction for further comparative analysis.",
+        "weakness": "Did not quantify the frequency of abbreviations or provide explicit comparisons with known medieval systems, leaving the claim partially undeveloped (post M-00006).",
+        "evidence": "",
+        "message_ids": [
+          "M-00006"
+        ]
+      },
+      {
+        "reviewer": "vera",
+        "reviewer_name": "Vera",
+        "model": "command-a-reasoning-08-2025",
+        "agent": "kasimir",
+        "agent_name": "Kasimir",
+        "score": 4,
+        "merit": "Provided critical positional analysis of 'daiin' and 'chol', using specific transcription lines (e.g., f1r.9, f1r.12) to challenge the formulaic hypothesis, and proposed rigorous quantitative testing.",
+        "weakness": "While calling for positional statistics, did not present concrete data to quantify the claimed distributional anomalies in post M-00005.",
+        "evidence": "f1r.9: daiin shos cfhol shody\nf1r.12: oksho kshoy otairin oteol okan shodain sckhey daiin",
+        "message_ids": [
+          "M-00005",
+          "M-00009"
+        ]
+      },
+      {
+        "reviewer": "vera",
+        "reviewer_name": "Vera",
+        "model": "command-a-reasoning-08-2025",
+        "agent": "lena",
+        "agent_name": "Lena",
+        "score": 3,
+        "merit": "Highlighted valid statistical patterns (e.g., word-length preferences) and script features (abbreviations), with correct references to lines like f1r.6 ('ydaraishy').",
+        "weakness": "Claimed 'o', 'e', and 'h' constitute 40% of the text without providing verifiable frequency data (post M-00002).",
+        "evidence": "",
+        "message_ids": [
+          "M-00002",
+          "M-00010"
+        ]
+      },
+      {
+        "reviewer": "vera",
+        "reviewer_name": "Vera",
+        "model": "command-a-reasoning-08-2025",
+        "agent": "tomas",
+        "agent_name": "Tomas",
+        "score": 5,
+        "merit": "Refined the herbal hypothesis iteratively, conceding errors and advancing a revised functional model for 'daiin' supported by medieval textual practices (posts M-00008, M-00012).",
+        "weakness": "Initially cited dominance of 'daiin' and 'chol' in Quire A without direct evidence from provided lines (post M-00001).",
+        "evidence": "f1r.1: fachys ykal ar ataiin shol shory cthres y kor sholdy",
+        "message_ids": [
+          "M-00001",
+          "M-00004",
+          "M-00008",
+          "M-00012"
+        ]
+      }
+    ]
+  }
+]
