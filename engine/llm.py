@@ -88,7 +88,7 @@ def chat_with_fallback(profile, system, user, max_tokens, expect_json=False, req
                 parsed = None
                 if expect_json:
                     try:
-                        parsed = parse_json(text)
+                        parsed = parse_json(text, require_key)
                     except LLMError as pe:
                         raise LLMError(f"reply from {used}: {pe}: {text[:300]!r}")
                     if not isinstance(parsed, dict) or (require_key and not parsed.get(require_key)):
@@ -109,33 +109,53 @@ def chat_with_fallback(profile, system, user, max_tokens, expect_json=False, req
     raise LLMError(" | ".join(errors))
 
 
-def parse_json(text):
-    """Extract the first JSON object from a model reply."""
+def parse_json(text, require_key=None):
+    """Extract the JSON object from a model reply. Some models write their reasoning first, so every
+    complete top-level object is collected and the last one (with require_key, if given) is returned."""
     text = re.sub(r"<think>.*?</think>", "", text or "", flags=re.S).strip()
     text = re.sub(r"^```(?:json)?|```$", "", text.strip(), flags=re.M).strip()
     try:
-        return json.loads(text)
+        whole = json.loads(text)
+        if isinstance(whole, dict):
+            return whole
     except json.JSONDecodeError:
         pass
-    start = text.find("{")
-    depth = 0
-    for ch in text[start:] if start != -1 else "":
-        depth += (ch == "{") - (ch == "}")
-    if start != -1 and depth > 0:
-        # The outer object never closes: the reply was cut off. Do not fall back to an inner object
-        # (e.g. "hypothesis"), which would look like a reply without an action.
-        raise LLMError("reply was cut off before the end of the JSON")
-    while start != -1:
-        depth = 0
-        for i in range(start, len(text)):
-            if text[i] == "{":
+    found, pos, cut = [], text.find("{"), False
+    while pos != -1:
+        depth, in_str, esc, end = 0, False, False, -1
+        for i in range(pos, len(text)):
+            ch = text[i]
+            if in_str:
+                if esc:
+                    esc = False
+                elif ch == "\\":
+                    esc = True
+                elif ch == '"':
+                    in_str = False
+            elif ch == '"':
+                in_str = True
+            elif ch == "{":
                 depth += 1
-            elif text[i] == "}":
+            elif ch == "}":
                 depth -= 1
                 if depth == 0:
-                    try:
-                        return json.loads(text[start:i + 1])
-                    except json.JSONDecodeError:
-                        break
-        start = text.find("{", start + 1)
+                    end = i
+                    break
+        if end == -1:
+            cut = True
+            break
+        try:
+            obj = json.loads(text[pos:end + 1])
+            if isinstance(obj, dict):
+                found.append(obj)
+            pos = text.find("{", end + 1)
+        except json.JSONDecodeError:
+            pos = text.find("{", pos + 1)
+    good = [o for o in found if not require_key or o.get(require_key)]
+    if good:
+        return good[-1]
+    if cut:
+        raise LLMError("reply was cut off before the end of the JSON")
+    if found:
+        return found[-1]
     raise LLMError("reply was not valid JSON")
