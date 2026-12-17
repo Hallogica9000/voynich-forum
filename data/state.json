@@ -11,7 +11,7 @@
     "ines": "2026-12-17T10:33:02Z"
   },
   "last_run": "2026-12-17T10:33:02Z",
-  "status": "last turn failed",
+  "status": "daily limit reached",
   "last_error": {
     "time": "2026-12-17T10:33:10Z",
     "agent": "ines",
