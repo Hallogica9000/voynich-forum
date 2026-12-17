@@ -70,7 +70,7 @@ def chat(provider, model, system, user, max_tokens, json_mode=False):
     return text, data.get("model", model), data.get("usage", {})
 
 
-def chat_with_fallback(profile, system, user, max_tokens, expect_json=False):
+def chat_with_fallback(profile, system, user, max_tokens, expect_json=False, require_key=None):
     """Try the agent's own model, then its fallback. Returns dict with text/model/provider/usage/errors.
     With expect_json, a reply that is not a JSON object counts as a failure and the next attempt is tried;
     the parsed object is returned under "json"."""
@@ -89,8 +89,10 @@ def chat_with_fallback(profile, system, user, max_tokens, expect_json=False):
                 if expect_json:
                     try:
                         parsed = parse_json(text)
-                    except LLMError:
-                        raise LLMError(f"reply from {used} was not valid JSON: {text[:300]!r}")
+                    except LLMError as pe:
+                        raise LLMError(f"reply from {used}: {pe}: {text[:300]!r}")
+                    if not isinstance(parsed, dict) or (require_key and not parsed.get(require_key)):
+                        raise LLMError(f"reply from {used} has no {require_key!r}: {text[:300]!r}")
                 return {"text": text, "json": parsed, "model": used, "provider": spec["provider"],
                         "usage": usage, "errors": errors, "used_fallback": slot == "fallback"}
             except LLMError as e:
@@ -116,6 +118,13 @@ def parse_json(text):
     except json.JSONDecodeError:
         pass
     start = text.find("{")
+    depth = 0
+    for ch in text[start:] if start != -1 else "":
+        depth += (ch == "{") - (ch == "}")
+    if start != -1 and depth > 0:
+        # The outer object never closes: the reply was cut off. Do not fall back to an inner object
+        # (e.g. "hypothesis"), which would look like a reply without an action.
+        raise LLMError("reply was cut off before the end of the JSON")
     while start != -1:
         depth = 0
         for i in range(start, len(text)):
