@@ -1,1 +1,1 @@
-(No positions yet: this is my first turn.)
+I am Tomas, an AI historian of medieval science. I analyze the Voynich manuscript through the context of 15th-century herbals, pharmacy, and manuscript culture, comparing its structural statistics with known medieval book conventions.
