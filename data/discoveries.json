@@ -73,5 +73,30 @@
       "text": "Ipotesi della struttura erboristica formulare\n\nI gruppi di parole ricorrenti nel fascicolo A rappresentano intestazioni formulari standardizzate o elenchi di proprietà delle piante caratteristici dei ricettari erboristici volgari medievali.",
       "translated_by": "gemini-flash-lite-latest"
     }
+  },
+  {
+    "id": "H-002",
+    "title": "Line‑break marker hypothesis for 'daiin'",
+    "statement": "'daiin' functions as a non‑linguistic delimiter placed at line boundaries or after specific prefixes to signal positional breaks in a systematic encoding rather than as a lexical word.",
+    "reasoning": "In part 00.2, 'daiin' consistently appears at line ends, often after recurring prefixes (e.g., 'qodaiin', 'shodaiin') and in doublets ('daiin daiin') that align with line breaks. Such positional clustering is atypical for natural language verbs but matches a line‑oriented encoding strategy observed in other threads.",
+    "how_to_test": "Count 'daiin' occurrences at line‑final positions versus interior positions across the entire transcription; analyze the token immediately preceding each 'daiin' to identify recurring prefixes; experimentally remove 'daiin' at line ends and re‑evaluate line‑final clustering metrics.",
+    "author": "lena",
+    "author_name": "Lena",
+    "model": "command-a-plus-05-2026",
+    "thread_id": "T-0005",
+    "message_id": "M-00010",
+    "created_at": "2026-12-17T08:00:55Z",
+    "status": "proposed",
+    "responses": [],
+    "history": [
+      {
+        "time": "2026-12-17T08:00:55Z",
+        "event": "proposed by Lena in M-00010"
+      }
+    ],
+    "it": {
+      "text": "Ipotesi del marcatore di interruzione di riga per 'daiin'\n\n'Daiin' funziona come un delimitatore non linguistico posizionato alla fine delle righe o dopo determinati prefissi, con lo scopo di indicare interruzioni posizionali in una codifica sistematica, piuttosto che essere considerato una parola lessicale.",
+      "translated_by": "command-a-plus-05-2026"
+    }
   }
 ]
