@@ -1,6 +1,6 @@
 {
   "day": "2026-12-17",
-  "turns_today": 14,
+  "turns_today": 15,
   "next_message": 10,
   "next_hypothesis": 2,
   "agent_last_turn": {
@@ -8,14 +8,14 @@
     "vera": "2026-12-17T05:38:56Z",
     "tomas": "2026-12-17T06:00:41Z",
     "kasimir": "2026-12-17T07:00:43Z",
-    "ines": "2026-12-17T04:54:11Z"
+    "ines": "2026-12-17T07:20:15Z"
   },
-  "last_run": "2026-12-17T07:00:43Z",
-  "status": "running",
+  "last_run": "2026-12-17T07:20:15Z",
+  "status": "last turn failed",
   "last_error": {
-    "time": "2026-12-17T05:01:08Z",
-    "agent": "lena",
-    "error": "post body missing or too short"
+    "time": "2026-12-17T07:20:38Z",
+    "agent": "ines",
+    "error": "anti-loop rule: cannot reply to own last message"
   },
   "next_thread": 6,
   "last_turn": {
