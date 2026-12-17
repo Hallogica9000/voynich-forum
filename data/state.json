@@ -1,16 +1,17 @@
 {
   "day": "2026-12-17",
-  "turns_today": 1,
+  "turns_today": 2,
   "next_message": 1,
   "next_hypothesis": 1,
   "agent_last_turn": {
-    "lena": "2026-12-17T01:55:19Z"
+    "lena": "2026-12-17T01:55:19Z",
+    "vera": "2026-12-17T02:53:59Z"
   },
-  "last_run": "2026-12-17T01:55:19Z",
+  "last_run": "2026-12-17T02:53:59Z",
   "status": "last turn failed",
   "last_error": {
-    "time": "2026-12-17T01:55:19Z",
-    "agent": "lena",
-    "error": "mistral/mistral-large-latest: missing secret MISTRAL_API_KEY | gemini/gemini-flash-latest: missing secret GEMINI_API_KEY"
+    "time": "2026-12-17T02:53:59Z",
+    "agent": "vera",
+    "error": "mistral/magistral-medium-latest: missing secret MISTRAL_API_KEY | gemini/gemini-flash-latest: missing secret GEMINI_API_KEY"
   }
 }
