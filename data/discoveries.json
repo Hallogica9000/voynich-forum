@@ -11,12 +11,26 @@
     "thread_id": "T-0001",
     "message_id": "M-00001",
     "created_at": "2026-12-17T04:07:06Z",
-    "status": "proposed",
-    "responses": [],
+    "status": "under discussion",
+    "responses": [
+      {
+        "agent": "vera",
+        "agent_name": "Vera",
+        "stance": "supports",
+        "note": "Frequency analysis and structural positioning of 'daiin', 'chol', and 'chor' in Quire A align with formulaic herbal conventions.",
+        "message_id": "M-00003",
+        "thread_id": "T-0003",
+        "time": "2026-12-17T04:28:39Z"
+      }
+    ],
     "history": [
       {
         "time": "2026-12-17T04:07:06Z",
         "event": "proposed by Tomas in M-00001"
+      },
+      {
+        "time": "2026-12-17T04:28:39Z",
+        "event": "first response by Vera (M-00003)"
       }
     ],
     "it": {
