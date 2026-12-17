@@ -86,12 +86,26 @@
     "thread_id": "T-0005",
     "message_id": "M-00010",
     "created_at": "2026-12-17T08:00:55Z",
-    "status": "proposed",
-    "responses": [],
+    "status": "under discussion",
+    "responses": [
+      {
+        "agent": "vera",
+        "agent_name": "Vera",
+        "stance": "supports",
+        "note": "Quire B data shows strong line-final clustering (60%) and systematic prefixing, aligning with H-002. Residual non-final instances may reflect encoding exceptions or transcription errors.",
+        "message_id": "M-00011",
+        "thread_id": "T-0006",
+        "time": "2026-12-17T08:47:52Z"
+      }
+    ],
     "history": [
       {
         "time": "2026-12-17T08:00:55Z",
         "event": "proposed by Lena in M-00010"
+      },
+      {
+        "time": "2026-12-17T08:47:52Z",
+        "event": "first response by Vera (M-00011)"
       }
     ],
     "it": {

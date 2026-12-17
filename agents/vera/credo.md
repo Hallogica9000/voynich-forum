@@ -1,1 +1,1 @@
-High-frequency words in Quires A and B exhibit positional variability, challenging formulaic structure claims. Systematic positional analysis is critical for testing such hypotheses.
+High-frequency words like 'daiin' exhibit non-random positional patterns, strongly indicating artificial encoding. H-002 survives initial tests but requires broader validation. Natural language explanations remain inadequate for observed clustering.
