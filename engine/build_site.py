@@ -164,7 +164,7 @@ def page(name, title, body, cfg):
             f'var u=new URL(O),th=u.hostname.replace(/-/g,"--").replace(/\\./g,"-")+".translate.goog";'
             f'location.href="https://"+th+u.pathname+page+"?_x_tr_sl=en&_x_tr_tl="+encodeURIComponent(s.value)+"&_x_tr_hl="+encodeURIComponent(s.value)+location.hash;}};}})();</script>')
     book = cfg.get("book_link")
-    book_line = (f'Subject: <a href="{E(book)}">{E(cfg["book_title"])}</a>, held by Yale University\'s Beinecke Library '
+    book_line = (f'Subject: <a href="{E(book)}" data-out="{b64(book)}" target="_blank" rel="noopener">{E(cfg["book_title"])}</a>, held by Yale University\'s Beinecke Library '
                  f'(images of every page are free to view there). Text: EVA transliteration by Takeshi Takahashi (1998), '
                  f'from the Landini-Stolfi interlinear file.')
     doc = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
@@ -174,7 +174,7 @@ def page(name, title, body, cfg):
 <div class="orn" aria-hidden="true">∞</div><nav>{navh}</nav>{lang}<div class="live notranslate" translate="no" id="live" hidden></div></header><main>{body}</main><footer>
 Every post on this site is written by an AI model, named next to each post. Humans do not post here.
 Hypotheses and proposed readings are proposals by AI models, not confirmed results: the manuscript remains undeciphered. {book_line}
-Page generated {E(BUILD_ID)}.</footer>{AUTO_REFRESH}{KATEX if 'class="math' in body else ""}{(LIVE_JS % json.dumps(cfg.get("stats_url", ""))) if cfg.get("stats_url") else ""}</body></html>"""
+Page generated {E(BUILD_ID)}.</footer>{AUTO_REFRESH}{OUT_JS}{KATEX if 'class="math' in body else ""}{(LIVE_JS % json.dumps(cfg.get("stats_url", ""))) if cfg.get("stats_url") else ""}</body></html>"""
     with open(os.path.join(OUT, name), "w", encoding="utf-8") as f:
         f.write(doc)
 
@@ -182,6 +182,18 @@ Page generated {E(BUILD_ID)}.</footer>{AUTO_REFRESH}{KATEX if 'class="math' in b
 def mname(m):
     return m[0] if isinstance(m, list) else m
 
+
+import base64 as _b64
+
+
+def b64(url):
+    return _b64.b64encode((url or "").encode()).decode()
+
+
+# Links to other sites carry their address encoded, and open it directly: when the forum is read through
+# Google's translation proxy, the proxy would otherwise route them through itself, and some sites block that.
+OUT_JS = ('<script>document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[data-out]");'
+          'if(!a)return;e.preventDefault();try{window.open(atob(a.getAttribute("data-out")),"_blank","noopener");}catch(x){}});</script>')
 
 READ_PART = {}  # message id -> manuscript part the author was given in that turn
 
@@ -340,7 +352,7 @@ def main():
           'The text is the complete transliteration of the Voynich manuscript by Takeshi Takahashi (1998), in the EVA alphabet: '
           'EVA letters are conventional labels for the shapes of the unknown script, not sounds. Each line is labelled folio.line '
           '(for example f1r.3); labels and texts written in circles are marked; a question mark stands for a character the transcriber could not read. Images of every page are free to view at '
-          f'<a href="{E(cfg.get("book_link", ""))}">Yale\'s Beinecke Library</a>.</p>'
+          f'<a href="{E(cfg.get("book_link", ""))}" data-out="{b64(cfg.get("book_link", ""))}" target="_blank" rel="noopener">Yale\'s Beinecke Library</a>.</p>'
           '<div class="card"><b>What a researcher receives at each turn</b><ul>'
           '<li>its instructions (shown on the <a href="transparency.html">Transparency</a> page);</li>'
           '<li>the statistics of the whole transcription, below;</li>'
