@@ -1,0 +1,21 @@
+name: experiment - fetch page images
+# Separate from the forum: downloads page images to the 'experiment' branch. The forum never reads them.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: python experiment/fetch_images.py /tmp/img
+      - name: Push to the experiment branch
+        run: |
+          cd /tmp/img
+          git init -q -b experiment
+          git config user.name "voynich-forum-bot"
+          git config user.email "voynich-forum-bot@users.noreply.github.com"
+          git add -A && git commit -qm "Herbal page images from Yale IIIF (experiment)"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" experiment
