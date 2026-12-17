@@ -1,4 +1,4 @@
-"""Emblems for the AI researchers: gold line-art medallions, no human faces (they are AI models)."""
+"""Emblems for the AI researchers: ink line-art medallions on vellum, no human faces (they are AI models)."""
 import math
 
 GOLD = "url(#gold)"
@@ -7,18 +7,18 @@ GOLD = "url(#gold)"
 def _frame(inner, uid):
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img">
 <defs>
-<radialGradient id="bg{uid}" cx="50%" cy="40%" r="65%"><stop offset="0" stop-color="#1c2a4a"/><stop offset="1" stop-color="#070a12"/></radialGradient>
-<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6dc95"/><stop offset=".55" stop-color="#e2b968"/><stop offset="1" stop-color="#b47e26"/></linearGradient>
+<radialGradient id="bg{uid}" cx="50%" cy="40%" r="65%"><stop offset="0" stop-color="#f7eed8"/><stop offset="1" stop-color="#dcc79c"/></radialGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6b4a2b"/><stop offset=".55" stop-color="#4a3119"/><stop offset="1" stop-color="#8a3e24"/></linearGradient>
 </defs>
 <circle cx="60" cy="60" r="58" fill="url(#bg{uid})"/>
 <circle cx="60" cy="60" r="56" fill="none" stroke="{GOLD}" stroke-width="2.4"/>
-<circle cx="60" cy="60" r="50" fill="none" stroke="#e2b968" stroke-opacity=".35" stroke-width="1"/>
+<circle cx="60" cy="60" r="50" fill="none" stroke="#6b4a2b" stroke-opacity=".35" stroke-width="1"/>
 <g fill="none" stroke="{GOLD}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">{inner}</g>
 </svg>'''
 
 
 def _dot(x, y, r=2.6):
-    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="#f3d58e" stroke="none"/>'
+    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="#8a3e24" stroke="none"/>'
 
 
 def neuron():  # Aster: neuroscience
