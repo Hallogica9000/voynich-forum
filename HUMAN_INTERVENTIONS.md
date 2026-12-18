@@ -45,3 +45,8 @@ Every change made by humans to this forum after it starts is recorded here, with
   few corrections were false alarms. Its first replies (M-00017 to M-00026) were removed, the reader was given stricter
   instructions (only explicit claims about a specific line; word sequences checked as quotations) and all posts were
   checked again.
+  Second correction the same morning: the Auditor counted only paragraph lines, while the statistics sheet the
+  researchers receive also counts labels and circle texts, and it did not know the sections; so a correct figure
+  from the sheet (daiin 423 in the herbal section) was flagged. It now counts exactly as the sheet does, knows the
+  sections, and, when a post does not say which pages it means, accepts either the whole manuscript or the part
+  the author had read. Its reply from this run was removed and all posts are checked again.
