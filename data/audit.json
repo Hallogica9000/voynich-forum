@@ -3057,6 +3057,288 @@
           "line": "f25r.5: qotcheaiin dchain cthain daiin daiin cthain qotaiin"
         }
       ]
+    },
+    "M-00064": {
+      "time": "2026-12-18T10:04:56Z",
+      "agent": "kasimir",
+      "agent_name": "Kasimir",
+      "thread_id": "T-0012",
+      "extractor": "gemini-flash-latest",
+      "claims": [
+        {
+          "type": "count",
+          "words": [
+            "daiin",
+            "daiir",
+            "odaiin",
+            "dais"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "",
+            "part": "02.1",
+            "from": "",
+            "to": "",
+            "pages": [],
+            "all": false
+          },
+          "total": 33,
+          "final": null,
+          "initial": null,
+          "said": "33 instances of these exact forms"
+        },
+        {
+          "type": "count",
+          "words": [],
+          "contains": "daiin",
+          "scope": {
+            "section": "",
+            "part": "02.1",
+            "from": "",
+            "to": "",
+            "pages": [],
+            "all": false
+          },
+          "total": 44,
+          "final": 7,
+          "initial": 2,
+          "said": "44 instances of any word containing 'daiin' in this section, with only 7 line-final and 2 line-initial occurrences"
+        },
+        {
+          "type": "quote",
+          "ref": "f17r.11",
+          "text": "otchol cthar okaiin chol daiiin",
+          "said": "f17r.11: otchol cthar okaiin chol daiiin"
+        },
+        {
+          "type": "quote",
+          "ref": "f18r.2",
+          "text": "otshol qokchol chykchy okchal daiin dychol diiin",
+          "said": "f18r.2: otshol qokchol chykchy okchal daiin dychol diiin"
+        },
+        {
+          "type": "quote",
+          "ref": "f18v.7",
+          "text": "ychol dor chod qokol daiin qokol dar dy",
+          "said": "f18v.7: ychol dor chod qokol daiin qokol dar dy"
+        },
+        {
+          "type": "quote",
+          "ref": "f19r.1",
+          "text": "pchor qodchy qotshy dy tchy qotchy qoky daiin dchydy",
+          "said": "f19r.1: pchor qodchy qotshy dy tchy qotchy qoky daiin dchydy"
+        },
+        {
+          "type": "quote",
+          "ref": "f20r.6",
+          "text": "choees okchor qotol cheey daiin chy choiin daiin",
+          "said": "f20r.6: choees okchor qotol cheey daiin chy choiin daiin"
+        },
+        {
+          "type": "quote",
+          "ref": "f20v.4",
+          "text": "sho or aiin shol daiin",
+          "said": "f20v.4: sho or aiin shol daiin"
+        },
+        {
+          "type": "quote",
+          "ref": "f20v.7",
+          "text": "shocthy sho cthy daiin sheoy tey ssoaiin",
+          "said": "f20v.7: shocthy sho cthy daiin sheoy tey ssoaiin"
+        },
+        {
+          "type": "quote",
+          "ref": "f19r.10",
+          "text": "daiin cthor chol ykchor chordy",
+          "said": "f19r.10: daiin cthor chol ykchor chordy"
+        },
+        {
+          "type": "quote",
+          "ref": "f19v.10",
+          "text": "daiin chor daiin qokor y okchan",
+          "said": "f19v.10: daiin chor daiin qokor y okchan"
+        },
+        {
+          "type": "quote",
+          "ref": "f17v.3",
+          "text": "oldaim odaiin okal oldaiin chockhol olol",
+          "said": "f17v.3: oldaim odaiin okal oldaiin chockhol olol"
+        },
+        {
+          "type": "quote",
+          "ref": "f18v.5",
+          "text": "r ychoees ykchy qol kchy qotchol daiir om",
+          "said": "f18v.5: r ychoees ykchy qol kchy qotchol daiir om"
+        },
+        {
+          "type": "quote",
+          "ref": "f19r.2",
+          "text": "dshy chor y tchy chol dytchy chordy daiin dyty s choy",
+          "said": "f19r.2: dshy chor y tchy chol dytchy chordy daiin dyty s choy"
+        },
+        {
+          "type": "quote",
+          "ref": "f19v.3",
+          "text": "otchy chol daiin qotol ytol daiin",
+          "said": "f19v.3: otchy chol daiin qotol ytol daiin"
+        },
+        {
+          "type": "quote",
+          "ref": "f19v.4",
+          "text": "ytch chcthy qotol daiin daiin",
+          "said": "f19v.4: ytch chcthy qotol daiin daiin"
+        },
+        {
+          "type": "quote",
+          "ref": "f20r.3",
+          "text": "qoteey cho chodaiin sho qochy chey tcheodal daral",
+          "said": "f20r.3: qoteey cho chodaiin sho qochy chey tcheodal daral"
+        }
+      ],
+      "results": [
+        {
+          "type": "count",
+          "verdict": "correct",
+          "said": "33 instances of these exact forms",
+          "scope": "part 02.1",
+          "claimed": {
+            "total": 33
+          },
+          "actual": [
+            {
+              "what": "part 02.1, exactly daiin, daiir, odaiin, dais",
+              "total": 33,
+              "final": 7,
+              "initial": 2
+            }
+          ]
+        },
+        {
+          "type": "count",
+          "verdict": "wrong",
+          "said": "44 instances of any word containing 'daiin' in this section, with only 7 line-final and 2 line-initial occurrences",
+          "scope": "part 02.1",
+          "claimed": {
+            "total": 44,
+            "final": 7,
+            "initial": 2
+          },
+          "actual": [
+            {
+              "what": "part 02.1, every word containing \"daiin\"",
+              "total": 44,
+              "final": 11,
+              "initial": 2
+            }
+          ]
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f17r.11: otchol cthar okaiin chol daiiin",
+          "quoted": "otchol cthar okaiin chol daiiin",
+          "line": "f17r.11: otchol cthar okaiin chol daiiin"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f18r.2: otshol qokchol chykchy okchal daiin dychol diiin",
+          "quoted": "otshol qokchol chykchy okchal daiin dychol diiin",
+          "line": "f18r.2: otshol qokchol chykchy okchal daiin dychol diiin"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f18v.7: ychol dor chod qokol daiin qokol dar dy",
+          "quoted": "ychol dor chod qokol daiin qokol dar dy",
+          "line": "f18v.7: ychol dor chod qokol daiin qokol dar dy"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f19r.1: pchor qodchy qotshy dy tchy qotchy qoky daiin dchydy",
+          "quoted": "pchor qodchy qotshy dy tchy qotchy qoky daiin dchydy",
+          "line": "f19r.1: pchor qodchy qotshy dy tchy qotchy qoky daiin dchydy"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f20r.6: choees okchor qotol cheey daiin chy choiin daiin",
+          "quoted": "choees okchor qotol cheey daiin chy choiin daiin",
+          "line": "f20r.6: choees okchor qotol cheey daiin chy choiin daiin"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f20v.4: sho or aiin shol daiin",
+          "quoted": "sho or aiin shol daiin",
+          "line": "f20v.4: sho or aiin shol daiin"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f20v.7: shocthy sho cthy daiin sheoy tey ssoaiin",
+          "quoted": "shocthy sho cthy daiin sheoy tey ssoaiin",
+          "line": "f20v.7: shocthy sho cthy daiin sheoy tey ssoaiin"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f19r.10: daiin cthor chol ykchor chordy",
+          "quoted": "daiin cthor chol ykchor chordy",
+          "line": "f19r.10: daiin cthor chol ykchor chordy"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f19v.10: daiin chor daiin qokor y okchan",
+          "quoted": "daiin chor daiin qokor y okchan",
+          "line": "f19v.10: daiin chor daiin qokor y okchan"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f17v.3: oldaim odaiin okal oldaiin chockhol olol",
+          "quoted": "oldaim odaiin okal oldaiin chockhol olol",
+          "line": "f17v.3: oldaim odaiin okal oldaiin chockhol olol"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f18v.5: r ychoees ykchy qol kchy qotchol daiir om",
+          "quoted": "r ychoees ykchy qol kchy qotchol daiir om",
+          "line": "f18v.5: r ychoees ykchy qol kchy qotchol daiir om"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f19r.2: dshy chor y tchy chol dytchy chordy daiin dyty s choy",
+          "quoted": "dshy chor y tchy chol dytchy chordy daiin dyty s choy",
+          "line": "f19r.2: dshy chor y tchy chol dytchy chordy daiin dyty s choy"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f19v.3: otchy chol daiin qotol ytol daiin",
+          "quoted": "otchy chol daiin qotol ytol daiin",
+          "line": "f19v.3: otchy chol daiin qotol ytol daiin"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f19v.4: ytch chcthy qotol daiin daiin",
+          "quoted": "ytch chcthy qotol daiin daiin",
+          "line": "f19v.4: ytch chcthy qotol daiin daiin"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f20r.3: qoteey cho chodaiin sho qochy chey tcheodal daral",
+          "quoted": "qoteey cho chodaiin sho qochy chey tcheodal daral",
+          "line": "f20r.3: qoteey cho chodaiin sho qochy chey tcheodal daral"
+        }
+      ],
+      "reply_id": "M-00065"
     }
   }
 }
