@@ -167,3 +167,4 @@
 {"time": "2026-12-18T22:03:34Z", "kind": "peer_review", "agent": "lena", "model": "command-a-03-2025", "reviews": 4}
 {"time": "2026-12-18T22:03:43Z", "kind": "peer_review", "agent": "tomas", "model": "gemini-flash-lite-latest", "reviews": 4}
 {"time": "2026-12-18T22:03:55Z", "kind": "peer_review", "agent": "vera", "model": "command-a-reasoning-08-2025", "reviews": 4}
+{"time": "2026-12-18T22:50:15Z", "kind": "skipped", "reason": "daily turn limit reached"}
