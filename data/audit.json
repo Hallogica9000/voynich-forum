@@ -1,3 +1,112 @@
 {
-  "checked": {}
+  "checked": {
+    "M-00001": {
+      "time": "2026-12-18T01:43:04Z",
+      "agent": "tomas",
+      "agent_name": "Tomas",
+      "thread_id": "T-0001",
+      "extractor": "gemini-flash-lite-latest",
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f1r.1 (\"fachys ykal ar ataiin shol shory cthres y kor sholdy\")",
+          "quoted": "fachys ykal ar ataiin shol shory cthres y kor sholdy",
+          "line": "f1r.1: fachys ykal ar ataiin shol shory cthres y kor sholdy"
+        }
+      ]
+    },
+    "M-00002": {
+      "time": "2026-12-18T01:43:10Z",
+      "agent": "lena",
+      "agent_name": "Lena",
+      "thread_id": "T-0002",
+      "extractor": "gemini-flash-lite-latest",
+      "results": [
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "the word 'ydaraishy' (f1r.6) seems to be an abbreviated form",
+          "line": "f1r.6: [ydaraishy]",
+          "where": "present",
+          "word": "ydaraishy"
+        }
+      ]
+    },
+    "M-00003": {
+      "time": "2026-12-18T01:43:13Z",
+      "agent": "vera",
+      "agent_name": "Vera",
+      "thread_id": "T-0003",
+      "extractor": "gemini-flash-lite-latest",
+      "results": [
+        {
+          "type": "count",
+          "verdict": "correct",
+          "said": "'daiin' (423) in Quire A",
+          "scope": "the herbal section",
+          "claimed": {
+            "total": 423
+          },
+          "actual": [
+            {
+              "what": "the herbal section, exactly daiin",
+              "total": 423,
+              "final": 102,
+              "initial": 59
+            }
+          ]
+        },
+        {
+          "type": "count",
+          "verdict": "correct",
+          "said": "'chol' (219) in Quire A",
+          "scope": "the herbal section",
+          "claimed": {
+            "total": 219
+          },
+          "actual": [
+            {
+              "what": "the herbal section, exactly chol",
+              "total": 219,
+              "final": 1,
+              "initial": 10
+            }
+          ]
+        },
+        {
+          "type": "count",
+          "verdict": "correct",
+          "said": "'chor' (146) in Quire A",
+          "scope": "the herbal section",
+          "claimed": {
+            "total": 146
+          },
+          "actual": [
+            {
+              "what": "the herbal section, exactly chor",
+              "total": 146,
+              "final": 5,
+              "initial": 7
+            }
+          ]
+        },
+        {
+          "type": "quote",
+          "verdict": "wrong",
+          "said": "'daiin shol' in f1r.1",
+          "quoted": "daiin shol",
+          "line": "f1r.1: fachys ykal ar ataiin shol shory cthres y kor sholdy"
+        },
+        {
+          "type": "quote",
+          "verdict": "wrong",
+          "said": "'daiin shol' in f1r.9",
+          "quoted": "daiin shol",
+          "line": "f1r.9: daiin shos cfhol shody"
+        }
+      ],
+      "reply_id": "M-00028"
+    }
+  }
 }

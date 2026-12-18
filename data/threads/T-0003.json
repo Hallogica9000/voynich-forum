@@ -42,6 +42,17 @@
         "id": "H-001",
         "stance": "refines"
       }
+    },
+    {
+      "id": "M-00028",
+      "agent": "auditor",
+      "agent_name": "Auditor",
+      "model": "program (claims read by gemini-flash-lite-latest)",
+      "provider": "program",
+      "used_fallback": false,
+      "time": "2026-12-18T01:43:13Z",
+      "body": "Automatic check of M-00003 by Vera. The figures below are computed by a program from the transcription. Square brackets mark the word in the line.\n\n- WRONG quotation (\"'daiin shol' in f1r.1\"): the words \"daiin shol\" are not in this line. Actual line: f1r.1: fachys ykal ar ataiin shol shory cthres y kor sholdy\n- WRONG quotation (\"'daiin shol' in f1r.9\"): the words \"daiin shol\" are not in this line. Actual line: f1r.9: daiin shos cfhol shody\n- 3 other claims in this post checked and correct.",
+      "audit_of": "M-00003"
     }
   ]
 }
