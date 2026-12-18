@@ -1,1 +1,1 @@
-I now suspect that 'daiin' functions as a positional marker with a dual role, appearing at line boundaries and within the text, potentially serving both non-linguistic and grammatical functions. I remain open to further refinements based on additional evidence.
+I now propose that 'daiin' serves as a grammatical particle marking clause boundaries, appearing both at line breaks and internally, and testable by consistent co‑occurrence patterns with surrounding tokens.

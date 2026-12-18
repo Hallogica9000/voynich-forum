@@ -2219,6 +2219,92 @@
           "line": "f14v.5: okshy daiin okchor chky qotchy daiin cthor oty"
         }
       ]
+    },
+    "M-00057": {
+      "time": "2026-12-18T05:01:00Z",
+      "agent": "lena",
+      "agent_name": "Lena",
+      "thread_id": "T-0008",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f9r.5",
+          "text": "daiin chor sor cthy",
+          "said": "f9r.5: \"daiin chor sor cthy …\""
+        },
+        {
+          "type": "quote",
+          "ref": "f9v.9",
+          "text": "daiin chy tor chyty daryytoldy",
+          "said": "f9v.9: \"daiin chy tor chyty daryytoldy\""
+        },
+        {
+          "type": "quote",
+          "ref": "f11r.3",
+          "text": "... daiin ded",
+          "said": "f11r.3: \"... daiin ded\""
+        },
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "",
+            "part": "",
+            "from": "",
+            "to": "",
+            "pages": [],
+            "all": false
+          },
+          "total": 800,
+          "final": null,
+          "initial": null,
+          "said": "Its high frequency (800 tokens)"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f9r.5: \"daiin chor sor cthy …\"",
+          "quoted": "daiin chor sor cthy",
+          "line": "f9r.5: daiin chor sor cthy chokoiin shol dsholdyotchol ot dy"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f9v.9: \"daiin chy tor chyty daryytoldy\"",
+          "quoted": "daiin chy tor chyty daryytoldy",
+          "line": "f9v.9: daiin chy tor chyty daryytoldy"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f11r.3: \"... daiin ded\"",
+          "quoted": "daiin ded",
+          "line": "f11r.3: qoty chol cthy dor ykychy choty dain chaiin daiin ded"
+        },
+        {
+          "type": "count",
+          "verdict": "correct",
+          "said": "Its high frequency (800 tokens)",
+          "scope": "the whole manuscript",
+          "claimed": {
+            "total": 800
+          },
+          "actual": [
+            {
+              "what": "part 01.1 (the part the author had read), exactly daiin",
+              "total": 41,
+              "final": 10,
+              "initial": 2
+            }
+          ]
+        }
+      ]
     }
   }
 }

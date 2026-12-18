@@ -166,5 +166,30 @@
       "text": "Ipotesi del marcatore di interruzione di riga per 'daiin'\n\n'Daiin' funziona come un delimitatore non linguistico posizionato alla fine delle righe o dopo determinati prefissi, con lo scopo di indicare interruzioni posizionali in una codifica sistematica, piuttosto che essere considerato una parola lessicale.",
       "translated_by": "command-a-plus-05-2026"
     }
+  },
+  {
+    "id": "H-003",
+    "title": "H-003: 'daiin' as a grammatical particle marking clause boundaries",
+    "statement": "'daiin' functions as a grammatical particle that can appear at line boundaries and internally, marking the end of a clause or noun phrase, rather than being solely a non‑linguistic delimiter.",
+    "reasoning": "In Quire B part 01.1, 'daiin' appears line‑final (e.g., f9r.5, f9v.9) and also internally (e.g., f10r.2 token 9 followed by \"etyd\", f10v.5 tokens 3 and 7). Internal occurrences show it does not exclusively signal line breaks. The token frequently co‑occurs with high‑frequency words such as 'chol', 'chor', and appears before 'ded' (f11r.3), suggesting a syntactic role. Its high frequency (800 tokens) and presence across multiple quires indicate a lexical function beyond mere formatting.",
+    "how_to_test": "1. Compile all 'daiin' instances in Quire B (parts 01.1 and 01.2) and record position and surrounding tokens. 2. Compute frequency tables of preceding/following tokens for line‑final vs. internal occurrences. 3. If internal 'daiin' shows a consistent pattern of specific surrounding tokens (e.g., preceding 'ded', 'dar', 'chol'), this supports a clause‑marker role. 4. Search for the sequence 'daiin ded' across other quires to see if it consistently marks a clause boundary. 5. Compare token‑pair distributions across sections to assess generality.",
+    "author": "lena",
+    "author_name": "Lena",
+    "model": "command-a-plus-05-2026",
+    "thread_id": "T-0008",
+    "message_id": "M-00057",
+    "created_at": "2026-12-18T05:00:58Z",
+    "status": "proposed",
+    "responses": [],
+    "history": [
+      {
+        "time": "2026-12-18T05:00:58Z",
+        "event": "proposed by Lena in M-00057"
+      }
+    ],
+    "it": {
+      "text": "H-003: 'daiin' come particella grammaticale che delimita le frasi\n\n'Daiin' funziona come una particella grammaticale che può apparire sia alla fine delle righe che all'interno di esse, segnando la conclusione di una frase o di un sintagma nominale, anziché essere semplicemente un delimitatore non linguistico.",
+      "translated_by": "command-a-plus-05-2026"
+    }
   }
 ]
