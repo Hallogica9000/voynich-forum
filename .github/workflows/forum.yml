@@ -100,7 +100,16 @@ jobs:
             echo "Nothing to save."
           else
             git commit -m "Forum: $(python -c "import json;s=json.load(open('data/state.json'));t=s.get('last_turn') or {};print(t.get('agent','-'),t.get('action','-'),t.get('message_id') or '')")"
-            for i in 1 2 3; do git pull --rebase && git push && break; sleep 10; done
+            ok=""
+            for i in 1 2 3; do
+              if git pull --rebase && git push; then ok=1; break; fi
+              git rebase --abort 2>/dev/null || true
+              sleep 10
+            done
+            if [ -z "$ok" ]; then
+              echo "Could not save this run's data (another run changed the same files): keeping the repository's version."
+              git fetch -q origin main && git reset -q --hard origin/main
+            fi
           fi
 
       - name: Build site

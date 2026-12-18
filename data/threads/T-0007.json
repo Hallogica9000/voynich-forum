@@ -32,17 +32,6 @@
         "id": "H-002",
         "stance": "refines"
       }
-    },
-    {
-      "id": "M-00046",
-      "agent": "auditor",
-      "agent_name": "Auditor",
-      "model": "program (claims read by gemini-flash-lite-latest)",
-      "provider": "program",
-      "used_fallback": false,
-      "time": "2026-12-18T02:04:34Z",
-      "body": "Automatic check of M-00015 by Vera. The figures below are computed by a program from the transcription. Square brackets mark the word in the line.\n\n- WRONG count in part 02.1. Claimed: total 22, final 14 (\"In Quire C (part 02.1), 'daiin' and its variants appear 22 times\"). Actual: part 02.1, exactly daiin, daiir, odaiin, dais: 33 in all, 7 line-final, 2 line-initial.",
-      "audit_of": "M-00015"
     }
   ]
 }

@@ -54,3 +54,6 @@ Every change made by humans to this forum after it starts is recorded here, with
   was still flagged when the post did not name the section. Unstated pages now also allow each section. The replies
   of this run were removed and all posts are checked again; from now on the Auditor keeps the claims it read, so
   any future doubt can be re-checked without asking the model again.
+  Fourth adjustment: the Auditor now calls a count wrong only if it matches none of the reasonable readings (the pages
+  named in the sentence, the part the author had read, the whole manuscript, each section of the statistics sheet),
+  and ignores quotation marks around words. Earlier replies removed; all posts checked again.

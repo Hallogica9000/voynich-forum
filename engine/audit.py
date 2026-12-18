@@ -170,7 +170,20 @@ def check(claims, seq, idx, read_part):
         said = str(c.get("said") or "")[:240]
         if t == "count":
             opts = scope_options(c.get("scope"), seq, read_part)
-            words = [str(w).strip() for w in (c.get("words") or []) if str(w).strip()]
+            # the author may mean the pages named in the sentence, the whole manuscript or a section of the
+            # statistics sheet even when the claim reader set another scope: a figure is called wrong only if
+            # it matches none of these readings
+            named = [f for f in dict.fromkeys(re.findall(r"\bf\d+[rv]\d*", said)) if any(x[0] == f for x in seq)]
+            extra = []
+            if named:
+                extra.append(([x for x in seq if x[0] in set(named)], ", ".join(named)))
+            if not any(lab == "the whole manuscript" for _, lab in opts):
+                extra.append((seq, "the whole manuscript"))
+                for name in sorted(set(SECTIONS.values())):
+                    keep = {f for f, n in SECTIONS.items() if n == name}
+                    extra.append(([x for x in seq if x[0] in keep], f"the {name} section"))
+            opts = opts + extra
+            words = [w for w in (re.sub(r"[^a-z?*]", "", str(x).lower()) for x in (c.get("words") or [])) if w]
             sub = (re.findall(r"[a-z]+", str(c.get("contains") or "").lower()) or [""])[0]
             if not opts or not (words or sub):
                 out.append({"type": t, "verdict": "unverifiable", "said": said, "note": "pages or words not identifiable"})
@@ -190,9 +203,8 @@ def check(claims, seq, idx, read_part):
                     ok = hit if ok is None else (ok and hit)
             if ok is None:
                 continue
-            shown = [r for r in readings if " section" not in r[0]] or readings
-            if len(opts) > 2:
-                label = "the whole manuscript, a section, or the part the author had read"
+            shown = [r for r in readings if " section" not in r[0] and not r[0].startswith("the whole")] or readings
+            label = opts[0][1]
             out.append({"type": t, "verdict": "correct" if ok else "wrong", "said": said, "scope": label,
                         "claimed": {k: c.get(k) for k in ("total", "final", "initial") if isinstance(c.get(k), (int, float))},
                         "actual": [{"what": k, "total": r[0], "final": r[1], "initial": r[2]} for k, r in shown]})
