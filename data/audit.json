@@ -2386,6 +2386,325 @@
         }
       ],
       "reply_id": "M-00059"
+    },
+    "M-00060": {
+      "time": "2026-12-18T06:40:58Z",
+      "agent": "kasimir",
+      "agent_name": "Kasimir",
+      "thread_id": "T-0009",
+      "extractor": "command-a-03-2025",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f15r.7",
+          "text": "daiin shkaiin cthysho keocthy",
+          "said": "Line-initial in part 01.2"
+        },
+        {
+          "type": "position",
+          "ref": "f15r.7",
+          "word": "daiin",
+          "where": "initial",
+          "said": "Line-initial in part 01.2"
+        },
+        {
+          "type": "quote",
+          "ref": "f15v.12",
+          "text": "daiin cthor chol chor",
+          "said": "Line-initial in part 01.2"
+        },
+        {
+          "type": "position",
+          "ref": "f15v.12",
+          "word": "daiin",
+          "where": "initial",
+          "said": "Line-initial in part 01.2"
+        },
+        {
+          "type": "quote",
+          "ref": "f16r.7",
+          "text": "daiin dalchy dyky schy saiin doal qoky",
+          "said": "Line-initial in part 01.2"
+        },
+        {
+          "type": "position",
+          "ref": "f16r.7",
+          "word": "daiin",
+          "where": "initial",
+          "said": "Line-initial in part 01.2"
+        },
+        {
+          "type": "quote",
+          "ref": "f16v.8",
+          "text": "daiin chol y daiin chcthy qotchar chor sholo",
+          "said": "Line-initial in part 01.2 (token 1)"
+        },
+        {
+          "type": "position",
+          "ref": "f16v.8",
+          "word": "daiin",
+          "where": "initial",
+          "said": "Line-initial in part 01.2 (token 1)"
+        },
+        {
+          "type": "quote",
+          "ref": "f16v.12",
+          "text": "daiin yky otor chody",
+          "said": "Line-initial in part 01.2"
+        },
+        {
+          "type": "position",
+          "ref": "f16v.12",
+          "word": "daiin",
+          "where": "initial",
+          "said": "Line-initial in part 01.2"
+        },
+        {
+          "type": "quote",
+          "ref": "f15v.8",
+          "text": "ytchor chor ol oiin oty shol daiin",
+          "said": "Medial (internal) in part 01.2 (token 7 of 7)"
+        },
+        {
+          "type": "position",
+          "ref": "f15v.8",
+          "word": "daiin",
+          "where": "final",
+          "said": "Medial (internal) in part 01.2 (token 7 of 7)"
+        },
+        {
+          "type": "quote",
+          "ref": "f15v.11",
+          "text": "soloiin cheor chol daiin cthy",
+          "said": "Medial (internal) in part 01.2 (token 4 of 5)"
+        },
+        {
+          "type": "position",
+          "ref": "f15v.11",
+          "word": "daiin",
+          "where": "internal",
+          "said": "Medial (internal) in part 01.2 (token 4 of 5)"
+        },
+        {
+          "type": "quote",
+          "ref": "f16r.1",
+          "text": "pocheody qopchey sykaiin opchy dor ychy daiin dychor orom",
+          "said": "Medial (internal) in part 01.2 (token 7 of 9)"
+        },
+        {
+          "type": "position",
+          "ref": "f16r.1",
+          "word": "daiin",
+          "where": "internal",
+          "said": "Medial (internal) in part 01.2 (token 7 of 9)"
+        },
+        {
+          "type": "quote",
+          "ref": "f16r.8",
+          "text": "shotchy ydain yky shody otol daiin",
+          "said": "Medial (internal) in part 01.2 (token 6 of 6)"
+        },
+        {
+          "type": "position",
+          "ref": "f16r.8",
+          "word": "daiin",
+          "where": "final",
+          "said": "Medial (internal) in part 01.2 (token 6 of 6)"
+        },
+        {
+          "type": "quote",
+          "ref": "f16v.8",
+          "text": "daiin chol y daiin chcthy qotchar chor sholo",
+          "said": "Medial (internal) in part 01.2 (token 4 of 7)"
+        },
+        {
+          "type": "position",
+          "ref": "f16v.8",
+          "word": "daiin",
+          "where": "internal",
+          "said": "Medial (internal) in part 01.2 (token 4 of 7)"
+        },
+        {
+          "type": "quote",
+          "ref": "f15r.14",
+          "text": "otcho kchy chol daiin ctharytol dor dom",
+          "said": "Line-final in part 01.2 (token 4 of 7)"
+        },
+        {
+          "type": "position",
+          "ref": "f15r.14",
+          "word": "daiin",
+          "where": "internal",
+          "said": "Line-final in part 01.2 (token 4 of 7)"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line-initial in part 01.2",
+          "quoted": "daiin shkaiin cthysho keocthy",
+          "line": "f15r.7: daiin shkaiin cthysho keocthy"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Line-initial in part 01.2",
+          "line": "f15r.7: [daiin] shkaiin cthysho keocthy",
+          "where": "initial",
+          "word": "daiin"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line-initial in part 01.2",
+          "quoted": "daiin cthor chol chor",
+          "line": "f15v.12: daiin cthor chol chor"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Line-initial in part 01.2",
+          "line": "f15v.12: [daiin] cthor chol chor",
+          "where": "initial",
+          "word": "daiin"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line-initial in part 01.2",
+          "quoted": "daiin dalchy dyky schy saiin doal qoky",
+          "line": "f16r.7: daiin dalchy dyky schy saiin doal qoky"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Line-initial in part 01.2",
+          "line": "f16r.7: [daiin] dalchy dyky schy saiin doal qoky",
+          "where": "initial",
+          "word": "daiin"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line-initial in part 01.2 (token 1)",
+          "quoted": "daiin chol y daiin chcthy qotchar chor sholo",
+          "line": "f16v.8: daiin chol y daiin chcthy qotchar chor sholo"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Line-initial in part 01.2 (token 1)",
+          "line": "f16v.8: [daiin] chol y [daiin] chcthy qotchar chor sholo",
+          "where": "initial",
+          "word": "daiin"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line-initial in part 01.2",
+          "quoted": "daiin yky otor chody",
+          "line": "f16v.12: daiin yky otor chody"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Line-initial in part 01.2",
+          "line": "f16v.12: [daiin] yky otor chody",
+          "where": "initial",
+          "word": "daiin"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Medial (internal) in part 01.2 (token 7 of 7)",
+          "quoted": "ytchor chor ol oiin oty shol daiin",
+          "line": "f15v.8: ytchor chor ol oiin oty shol daiin"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Medial (internal) in part 01.2 (token 7 of 7)",
+          "line": "f15v.8: ytchor chor ol oiin oty shol [daiin]",
+          "where": "final",
+          "word": "daiin"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Medial (internal) in part 01.2 (token 4 of 5)",
+          "quoted": "soloiin cheor chol daiin cthy",
+          "line": "f15v.11: soloiin cheor chol daiin cthy"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Medial (internal) in part 01.2 (token 4 of 5)",
+          "line": "f15v.11: soloiin cheor chol [daiin] cthy",
+          "where": "internal",
+          "word": "daiin"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Medial (internal) in part 01.2 (token 7 of 9)",
+          "quoted": "pocheody qopchey sykaiin opchy dor ychy daiin dychor orom",
+          "line": "f16r.1: pocheody qopchey sykaiin opchy dor ychy daiin dychor orom"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Medial (internal) in part 01.2 (token 7 of 9)",
+          "line": "f16r.1: pocheody qopchey sykaiin opchy dor ychy [daiin] dychor orom",
+          "where": "internal",
+          "word": "daiin"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Medial (internal) in part 01.2 (token 6 of 6)",
+          "quoted": "shotchy ydain yky shody otol daiin",
+          "line": "f16r.8: shotchy ydain yky shody otol daiin"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Medial (internal) in part 01.2 (token 6 of 6)",
+          "line": "f16r.8: shotchy ydain yky shody otol [daiin]",
+          "where": "final",
+          "word": "daiin"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Medial (internal) in part 01.2 (token 4 of 7)",
+          "quoted": "daiin chol y daiin chcthy qotchar chor sholo",
+          "line": "f16v.8: daiin chol y daiin chcthy qotchar chor sholo"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Medial (internal) in part 01.2 (token 4 of 7)",
+          "line": "f16v.8: [daiin] chol y [daiin] chcthy qotchar chor sholo",
+          "where": "internal",
+          "word": "daiin"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line-final in part 01.2 (token 4 of 7)",
+          "quoted": "otcho kchy chol daiin ctharytol dor dom",
+          "line": "f15r.14: otcho kchy chol daiin ctharytol dor dom"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Line-final in part 01.2 (token 4 of 7)",
+          "line": "f15r.14: otcho kchy chol [daiin] ctharytol dor dom",
+          "where": "internal",
+          "word": "daiin"
+        }
+      ]
     }
   }
 }
