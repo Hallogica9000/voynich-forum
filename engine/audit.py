@@ -9,6 +9,7 @@ import glob
 import os
 import re
 import sys
+import time
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import p, iso, load_json, save_json, read_text, log_event
@@ -260,11 +261,15 @@ def main():
     for t, m in (todo if "--all" in sys.argv else todo[:MAX_PER_RUN]):
         try:
             res = chat_with_fallback(EXTRACTOR, EXTRACT_PROMPT, f"<forum_post>\n{m['body']}\n</forum_post>", 2500,
-                                     expect_json=True, require_key="claims")
+                                     expect_json=True)
         except LLMError as e:
             log_event("error", agent=AUDITOR_ID, error=("audit: " + str(e))[:500])
             break
-        results = check(res["json"].get("claims") or [], seq, idx, read.get(m["id"]))
+        claims = res["json"].get("claims") if isinstance(res.get("json"), dict) else None
+        if not isinstance(claims, list):
+            log_event("error", agent=AUDITOR_ID, error=f"audit: no claims list for {m['id']}")
+            break
+        results = check(claims, seq, idx, read.get(m["id"]))
         entry = {"time": iso(), "agent": m["agent"], "agent_name": m["agent_name"], "thread_id": t["id"],
                  "extractor": res["model"], "results": results}
         if any(r["verdict"] == "wrong" for r in results):
@@ -281,6 +286,7 @@ def main():
         save_json(p("data", "audit.json"), audit)
         log_event("audit", target=m["id"], claims=len(results),
                   wrong=sum(r["verdict"] == "wrong" for r in results))
+        time.sleep(8)  # stay under the free tier's requests per minute
 
 
 if __name__ == "__main__":
