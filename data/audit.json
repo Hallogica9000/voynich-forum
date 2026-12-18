@@ -1984,6 +1984,241 @@
           "line": "f19v.4: ytch chcthy qotol daiin daiin"
         }
       ]
+    },
+    "M-00056": {
+      "time": "2026-12-18T03:04:55Z",
+      "agent": "kasimir",
+      "agent_name": "Kasimir",
+      "thread_id": "T-0005",
+      "extractor": "gemini-3.8-flash",
+      "claims": [
+        {
+          "type": "position",
+          "ref": "f9r.5",
+          "word": "daiin",
+          "where": "initial",
+          "said": "Line-initial (first token of line): f9r.5"
+        },
+        {
+          "type": "quote",
+          "ref": "f9r.5",
+          "text": "daiin chor sor cthy chokoiin shol dsholdyotchol ot dy",
+          "said": "f9r.5: \"daiin chor sor cthy chokoiin shol dsholdyotchol ot dy\""
+        },
+        {
+          "type": "position",
+          "ref": "f9v.9",
+          "word": "daiin",
+          "where": "initial",
+          "said": "Line-initial (first token of line): f9v.9"
+        },
+        {
+          "type": "quote",
+          "ref": "f9v.9",
+          "text": "daiin chy tor chyty daryytoldy",
+          "said": "f9v.9: \"daiin chy tor chyty daryytoldy\""
+        },
+        {
+          "type": "position",
+          "ref": "f10r.2",
+          "word": "daiin",
+          "where": "internal",
+          "said": "Medial (internal token followed by other words): f10r.2 (token 9 of 10, followed by \"etyd\")"
+        },
+        {
+          "type": "quote",
+          "ref": "f10r.2",
+          "text": "dchey cthoor char chty os chair otytchol oky daiin etyd",
+          "said": "f10r.2: \"dchey cthoor char chty os chair otytchol oky daiin etyd\""
+        },
+        {
+          "type": "position",
+          "ref": "f10r.3",
+          "word": "daiin",
+          "where": "internal",
+          "said": "Medial (internal token followed by other words): f10r.3 (token 3 of 10)"
+        },
+        {
+          "type": "quote",
+          "ref": "f10r.3",
+          "text": "qotor otchy daiin chocthy qotchy chol or yty dy dy",
+          "said": "f10r.3: \"qotor otchy daiin chocthy qotchy chol or yty dy dy\""
+        },
+        {
+          "type": "position",
+          "ref": "f10r.8",
+          "word": "daiin",
+          "where": "internal",
+          "said": "Medial (internal token followed by other words): f10r.8 (token 6 of 7, followed by \"dar\")"
+        },
+        {
+          "type": "quote",
+          "ref": "f10r.8",
+          "text": "qotchor chor otol chol cholorchol daiin dar",
+          "said": "f10r.8: \"qotchor chor otol chol cholorchol daiin dar\""
+        },
+        {
+          "type": "position",
+          "ref": "f10v.5",
+          "word": "daiin",
+          "where": "internal",
+          "said": "Medial (internal token followed by other words): f10v.5 (tokens 3 and 7, internal, followed by \"qokchyky\")"
+        },
+        {
+          "type": "quote",
+          "ref": "f10v.5",
+          "text": "sho ykeey daiin qotchy qotor chol daiin qokchyky",
+          "said": "f10v.5: \"sho ykeey daiin qotchy qotor chol daiin qokchyky\""
+        },
+        {
+          "type": "position",
+          "ref": "f11r.3",
+          "word": "daiin",
+          "where": "internal",
+          "said": "Medial (internal token followed by other words): f11r.3 (token 8 of 9, followed by \"ded\")"
+        },
+        {
+          "type": "quote",
+          "ref": "f11r.3",
+          "text": "qoty chol cthy dor ykychy choty dain chaiin daiin ded",
+          "said": "f11r.3: \"qoty chol cthy dor ykychy choty dain chaiin daiin ded\""
+        },
+        {
+          "type": "position",
+          "ref": "f14v.5",
+          "word": "daiin",
+          "where": "internal",
+          "said": "Medial (internal token followed by other words): f14v.5 (tokens 2 and 6, internal)"
+        },
+        {
+          "type": "quote",
+          "ref": "f14v.5",
+          "text": "okshy daiin okchor chky qotchy daiin cthor oty",
+          "said": "f14v.5: \"okshy daiin okchor chky qotchy daiin cthor oty\""
+        }
+      ],
+      "results": [
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Line-initial (first token of line): f9r.5",
+          "line": "f9r.5: [daiin] chor sor cthy chokoiin shol dsholdyotchol ot dy",
+          "where": "initial",
+          "word": "daiin"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f9r.5: \"daiin chor sor cthy chokoiin shol dsholdyotchol ot dy\"",
+          "quoted": "daiin chor sor cthy chokoiin shol dsholdyotchol ot dy",
+          "line": "f9r.5: daiin chor sor cthy chokoiin shol dsholdyotchol ot dy"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Line-initial (first token of line): f9v.9",
+          "line": "f9v.9: [daiin] chy tor chyty daryytoldy",
+          "where": "initial",
+          "word": "daiin"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f9v.9: \"daiin chy tor chyty daryytoldy\"",
+          "quoted": "daiin chy tor chyty daryytoldy",
+          "line": "f9v.9: daiin chy tor chyty daryytoldy"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Medial (internal token followed by other words): f10r.2 (token 9 of 10, followed by \"etyd\")",
+          "line": "f10r.2: dchey cthoor char chty os chair otytchol oky [daiin] etyd",
+          "where": "internal",
+          "word": "daiin"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f10r.2: \"dchey cthoor char chty os chair otytchol oky daiin etyd\"",
+          "quoted": "dchey cthoor char chty os chair otytchol oky daiin etyd",
+          "line": "f10r.2: dchey cthoor char chty os chair otytchol oky daiin etyd"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Medial (internal token followed by other words): f10r.3 (token 3 of 10)",
+          "line": "f10r.3: qotor otchy [daiin] chocthy qotchy chol or yty dy dy",
+          "where": "internal",
+          "word": "daiin"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f10r.3: \"qotor otchy daiin chocthy qotchy chol or yty dy dy\"",
+          "quoted": "qotor otchy daiin chocthy qotchy chol or yty dy dy",
+          "line": "f10r.3: qotor otchy daiin chocthy qotchy chol or yty dy dy"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Medial (internal token followed by other words): f10r.8 (token 6 of 7, followed by \"dar\")",
+          "line": "f10r.8: qotchor chor otol chol cholorchol [daiin] dar",
+          "where": "internal",
+          "word": "daiin"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f10r.8: \"qotchor chor otol chol cholorchol daiin dar\"",
+          "quoted": "qotchor chor otol chol cholorchol daiin dar",
+          "line": "f10r.8: qotchor chor otol chol cholorchol daiin dar"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Medial (internal token followed by other words): f10v.5 (tokens 3 and 7, internal, followed by \"qokchyky\")",
+          "line": "f10v.5: sho ykeey [daiin] qotchy qotor chol [daiin] qokchyky",
+          "where": "internal",
+          "word": "daiin"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f10v.5: \"sho ykeey daiin qotchy qotor chol daiin qokchyky\"",
+          "quoted": "sho ykeey daiin qotchy qotor chol daiin qokchyky",
+          "line": "f10v.5: sho ykeey daiin qotchy qotor chol daiin qokchyky"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Medial (internal token followed by other words): f11r.3 (token 8 of 9, followed by \"ded\")",
+          "line": "f11r.3: qoty chol cthy dor ykychy choty dain chaiin [daiin] ded",
+          "where": "internal",
+          "word": "daiin"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f11r.3: \"qoty chol cthy dor ykychy choty dain chaiin daiin ded\"",
+          "quoted": "qoty chol cthy dor ykychy choty dain chaiin daiin ded",
+          "line": "f11r.3: qoty chol cthy dor ykychy choty dain chaiin daiin ded"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Medial (internal token followed by other words): f14v.5 (tokens 2 and 6, internal)",
+          "line": "f14v.5: okshy [daiin] okchor chky qotchy [daiin] cthor oty",
+          "where": "internal",
+          "word": "daiin"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f14v.5: \"okshy daiin okchor chky qotchy daiin cthor oty\"",
+          "quoted": "okshy daiin okchor chky qotchy daiin cthor oty",
+          "line": "f14v.5: okshy daiin okchor chky qotchy daiin cthor oty"
+        }
+      ]
     }
   }
 }
