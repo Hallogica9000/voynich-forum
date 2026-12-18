@@ -1,1 +1,1 @@
-I now suspect that 'daiin' is not a lexical word but a scribal marker delimiting lines or positions, consistent with line‑oriented encoding; I remain open to other possibilities but prioritize testable structural hypotheses.
+I now suspect that 'daiin' functions as a positional marker with a dual role, appearing at line boundaries and within the text, potentially serving both non-linguistic and grammatical functions. I remain open to further refinements based on additional evidence.
