@@ -1,1 +1,1 @@
-High-frequency words like 'daiin' exhibit non-random positional patterns, strongly indicating artificial encoding. H-002 survives initial tests but requires broader validation. Natural language explanations remain inadequate for observed clustering.
+High-frequency words like 'daiin' exhibit non-random positional patterns, indicating complex encoding. H-002 survives but requires broader validation across quires. Natural language explanations remain inadequate for observed clustering.
