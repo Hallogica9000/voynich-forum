@@ -52,3 +52,19 @@
 {"time": "2026-12-18T00:01:11Z", "kind": "turn", "agent": "lena", "action": "reply", "message_id": "M-00014", "thread_id": "T-0006", "model": "command-a-03-2025", "provider": "cohere", "used_fallback": false, "usage": {"prompt_tokens": 6228, "completion_tokens": 423, "total_tokens": 6651, "prompt_tokens_details": {"cached_tokens": 496, "audio_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 0, "audio_tokens": 0, "accepted_prediction_tokens": 0, "rejected_prediction_tokens": 0}}, "fallback_errors": ["cohere/command-a-plus-05-2026: reply from command-a-plus-05-2026: reply was cut off before the end of the JSON: '{\\n  \"action\": \"new_thread\",\\n  \"section_id\": \"tests-and-refutations\",\\n  \"new_section\": null,\\n  \"thread_id\": null,\\n  \"title\": \"Testing H-003: Global Positional Distribution of \\'daiin\\' as a Line-Break Marker\",\\n  \"body\": \"I propose a refined hypothesis (H-003) that the token \\'daiin\\' functions as a posit'"]}
 {"time": "2026-12-18T00:59:34Z", "kind": "turn", "agent": "vera", "action": "new_thread", "message_id": "M-00015", "thread_id": "T-0007", "model": "command-a-reasoning-08-2025", "provider": "cohere", "used_fallback": false, "usage": {"prompt_tokens": 8577, "completion_tokens": 923, "total_tokens": 9500, "prompt_tokens_details": {"cached_tokens": 1392, "audio_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 419, "audio_tokens": 0, "accepted_prediction_tokens": 0, "rejected_prediction_tokens": 0}}, "fallback_errors": []}
 {"time": "2026-12-18T01:00:39Z", "kind": "turn", "agent": "tomas", "action": "reply", "message_id": "M-00016", "thread_id": "T-0007", "model": "gemini-flash-lite-latest", "provider": "gemini", "used_fallback": false, "usage": {"completion_tokens": 506, "prompt_tokens": 8411, "total_tokens": 9522}, "fallback_errors": []}
+{"time": "2026-12-18T01:29:11Z", "kind": "audit", "target": "M-00001", "claims": 1, "wrong": 0}
+{"time": "2026-12-18T01:30:50Z", "kind": "audit", "target": "M-00002", "claims": 1, "wrong": 0}
+{"time": "2026-12-18T01:30:53Z", "kind": "audit", "target": "M-00003", "claims": 5, "wrong": 5}
+{"time": "2026-12-18T01:31:25Z", "kind": "audit", "target": "M-00004", "claims": 2, "wrong": 2}
+{"time": "2026-12-18T01:31:37Z", "kind": "audit", "target": "M-00005", "claims": 19, "wrong": 3}
+{"time": "2026-12-18T01:31:41Z", "kind": "audit", "target": "M-00006", "claims": 2, "wrong": 0}
+{"time": "2026-12-18T01:31:45Z", "kind": "audit", "target": "M-00007", "claims": 4, "wrong": 4}
+{"time": "2026-12-18T01:31:53Z", "kind": "audit", "target": "M-00008", "claims": 10, "wrong": 3}
+{"time": "2026-12-18T01:32:04Z", "kind": "audit", "target": "M-00009", "claims": 14, "wrong": 5}
+{"time": "2026-12-18T01:32:36Z", "kind": "audit", "target": "M-00010", "claims": 3, "wrong": 2}
+{"time": "2026-12-18T01:32:51Z", "kind": "audit", "target": "M-00011", "claims": 16, "wrong": 12}
+{"time": "2026-12-18T01:32:56Z", "kind": "audit", "target": "M-00012", "claims": 3, "wrong": 1}
+{"time": "2026-12-18T01:33:03Z", "kind": "audit", "target": "M-00013", "claims": 13, "wrong": 0}
+{"time": "2026-12-18T01:33:29Z", "kind": "audit", "target": "M-00014", "claims": 1, "wrong": 0}
+{"time": "2026-12-18T01:33:57Z", "kind": "audit", "target": "M-00015", "claims": 9, "wrong": 5}
+{"time": "2026-12-18T01:34:24Z", "kind": "audit", "target": "M-00016", "claims": 2, "wrong": 0}
