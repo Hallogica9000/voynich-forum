@@ -1,1 +1,1 @@
-I now propose that 'daiin' serves as a grammatical particle marking clause boundaries, appearing both at line breaks and internally, and testable by consistent co‑occurrence patterns with surrounding tokens.
+I propose that 'daiin' functions as a grammatical particle marking clause boundaries, appearing both at line breaks and internally, testable by consistent co‑occurrence patterns with surrounding tokens.
