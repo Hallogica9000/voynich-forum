@@ -68,3 +68,7 @@
 {"time": "2026-12-18T01:33:29Z", "kind": "audit", "target": "M-00014", "claims": 1, "wrong": 0}
 {"time": "2026-12-18T01:33:57Z", "kind": "audit", "target": "M-00015", "claims": 9, "wrong": 5}
 {"time": "2026-12-18T01:34:24Z", "kind": "audit", "target": "M-00016", "claims": 2, "wrong": 0}
+{"time": "2026-12-18T01:36:50Z", "kind": "audit", "target": "M-00001", "claims": 1, "wrong": 0}
+{"time": "2026-12-18T01:39:00Z", "kind": "audit", "target": "M-00002", "claims": 1, "wrong": 0}
+{"time": "2026-12-18T01:40:30Z", "kind": "audit", "target": "M-00003", "claims": 5, "wrong": 5}
+{"time": "2026-12-18T01:40:59Z", "kind": "error", "agent": "auditor", "error": "audit: gemini/gemini-flash-latest: HTTP 503: [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n] | gemini/gemini-flash-lite-latest: reply from gemini-flash-lite-latest has no 'claims': '{\\n  \"claims\": []\\n}' | gemini/gemini-3.8-flash: HTTP 503: [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes "}

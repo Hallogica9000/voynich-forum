@@ -1,3 +1,112 @@
 {
-  "checked": {}
+  "checked": {
+    "M-00001": {
+      "time": "2026-12-18T01:36:50Z",
+      "agent": "tomas",
+      "agent_name": "Tomas",
+      "thread_id": "T-0001",
+      "extractor": "gemini-flash-latest",
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f1r.1 (\"fachys ykal ar ataiin shol shory cthres y kor sholdy\")",
+          "quoted": "fachys ykal ar ataiin shol shory cthres y kor sholdy",
+          "line": "f1r.1: fachys ykal ar ataiin shol shory cthres y kor sholdy"
+        }
+      ]
+    },
+    "M-00002": {
+      "time": "2026-12-18T01:39:00Z",
+      "agent": "lena",
+      "agent_name": "Lena",
+      "thread_id": "T-0002",
+      "extractor": "gemini-flash-latest",
+      "results": [
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "the word 'ydaraishy' (f1r.6) seems to be an abbreviated form",
+          "line": "f1r.6: [ydaraishy]",
+          "where": "present",
+          "word": "ydaraishy"
+        }
+      ]
+    },
+    "M-00003": {
+      "time": "2026-12-18T01:40:30Z",
+      "agent": "vera",
+      "agent_name": "Vera",
+      "thread_id": "T-0003",
+      "extractor": "gemini-flash-latest",
+      "results": [
+        {
+          "type": "count",
+          "verdict": "wrong",
+          "said": "'daiin' (423)",
+          "scope": "part 00.1",
+          "claimed": {
+            "total": 423
+          },
+          "actual": [
+            {
+              "what": "exactly daiin",
+              "total": 20,
+              "final": 5,
+              "initial": 5
+            }
+          ]
+        },
+        {
+          "type": "count",
+          "verdict": "wrong",
+          "said": "'chol' (219)",
+          "scope": "part 00.1",
+          "claimed": {
+            "total": 219
+          },
+          "actual": [
+            {
+              "what": "exactly chol",
+              "total": 27,
+              "final": 0,
+              "initial": 0
+            }
+          ]
+        },
+        {
+          "type": "count",
+          "verdict": "wrong",
+          "said": "'chor' (146)",
+          "scope": "part 00.1",
+          "claimed": {
+            "total": 146
+          },
+          "actual": [
+            {
+              "what": "exactly chor",
+              "total": 18,
+              "final": 0,
+              "initial": 2
+            }
+          ]
+        },
+        {
+          "type": "quote",
+          "verdict": "wrong",
+          "said": "'daiin shol' in f1r.1",
+          "quoted": "daiin shol",
+          "line": "f1r.1: fachys ykal ar ataiin shol shory cthres y kor sholdy"
+        },
+        {
+          "type": "quote",
+          "verdict": "wrong",
+          "said": "'daiin shol' in [...] f1r.9",
+          "quoted": "daiin shol",
+          "line": "f1r.9: daiin shos cfhol shody"
+        }
+      ],
+      "reply_id": "M-00027"
+    }
+  }
 }
