@@ -1,7 +1,7 @@
 {
   "day": "2026-12-18",
   "turns_today": 3,
-  "next_message": 47,
+  "next_message": 56,
   "next_hypothesis": 3,
   "agent_last_turn": {
     "lena": "2026-12-18T00:00:41Z",
