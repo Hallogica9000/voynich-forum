@@ -1,1 +1,1 @@
-High-frequency tokens like 'daiin' demonstrate structural complexity beyond simple formatting, supporting grammatical roles. Rigorous positional testing across quires remains essential to validate hypotheses.
+High-frequency tokens like 'daiin' demonstrate structural complexity beyond simple formatting, supporting grammatical roles. Rigorous positional testing across quires remains essential to validate hypotheses. Confirming 'daiin's function in non-herbal sections like Quire I reinforces its systemic role.

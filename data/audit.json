@@ -2705,6 +2705,321 @@
           "word": "daiin"
         }
       ]
+    },
+    "M-00061": {
+      "time": "2026-12-18T08:42:47Z",
+      "agent": "vera",
+      "agent_name": "Vera",
+      "thread_id": "T-0010",
+      "extractor": "gemini-flash-latest",
+      "claims": [
+        {
+          "type": "position",
+          "ref": "f67r1.2",
+          "word": "daiin",
+          "where": "initial",
+          "said": "Line-initial: f67r1.2"
+        },
+        {
+          "type": "position",
+          "ref": "f67r1.4",
+          "word": "daiin",
+          "where": "initial",
+          "said": "Line-initial: f67r1.4"
+        },
+        {
+          "type": "position",
+          "ref": "f67v1.21",
+          "word": "daiin",
+          "where": "initial",
+          "said": "Line-initial: f67v1.21"
+        },
+        {
+          "type": "position",
+          "ref": "f67v1.27",
+          "word": "daiin",
+          "where": "initial",
+          "said": "Line-initial: f67v1.27"
+        },
+        {
+          "type": "position",
+          "ref": "f68r1.4",
+          "word": "daiin",
+          "where": "initial",
+          "said": "Line-initial: f68r1.4"
+        },
+        {
+          "type": "position",
+          "ref": "f67r1.1",
+          "word": "daiin",
+          "where": "internal",
+          "said": "Medial: f67r1.1 (medial in a long line)"
+        },
+        {
+          "type": "position",
+          "ref": "f67r1.3",
+          "word": "daiin",
+          "where": "internal",
+          "said": "Medial: f67r1.3 (medial)"
+        },
+        {
+          "type": "position",
+          "ref": "f67r2.3",
+          "word": "daiin",
+          "where": "internal",
+          "said": "Medial: f67r2.3 (token 4/5)"
+        },
+        {
+          "type": "position",
+          "ref": "f67r2.18",
+          "word": "daiin",
+          "where": "internal",
+          "said": "Medial: f67r2.18 (token 2/3)"
+        },
+        {
+          "type": "position",
+          "ref": "f67r2.35",
+          "word": "daiin",
+          "where": "internal",
+          "said": "Medial: f67r2.35 (token 2/3)"
+        },
+        {
+          "type": "position",
+          "ref": "f67r2.36",
+          "word": "daiin",
+          "where": "internal",
+          "said": "Medial: f67r2.36 (token 2/3)"
+        },
+        {
+          "type": "position",
+          "ref": "f67v1.21",
+          "word": "daiin",
+          "where": "internal",
+          "said": "Medial: f67v1.21 (medial in radial text)"
+        },
+        {
+          "type": "position",
+          "ref": "f68r1.1",
+          "word": "daiin",
+          "where": "internal",
+          "said": "Medial: f68r1.1 (token 6/8)"
+        },
+        {
+          "type": "position",
+          "ref": "f67r1.14",
+          "word": "daiin",
+          "where": "final",
+          "said": "Line-final: f67r1.14 (radial text)"
+        },
+        {
+          "type": "position",
+          "ref": "f67r2.48",
+          "word": "daiin",
+          "where": "final",
+          "said": "Line-final: f67r2.48 (fragment)"
+        },
+        {
+          "type": "position",
+          "ref": "f67v2.4",
+          "word": "daiin",
+          "where": "final",
+          "said": "Line-final: f67v2.4 (token 4/5)"
+        },
+        {
+          "type": "quote",
+          "ref": "f67r2.72",
+          "text": "dar aldaiin ydaiin qkoy ydaiin",
+          "said": "In f67r2.72, 'daiin' occurs thrice in rapid succession: 'dar aldaiin ydaiin qkoy ydaiin'"
+        },
+        {
+          "type": "quote",
+          "ref": "f67r1.1",
+          "text": "daiin shey epairody",
+          "said": "f67r1.1: 'daiin shey epairody'"
+        },
+        {
+          "type": "quote",
+          "ref": "f67r1.4",
+          "text": "cheodaiin chekeey",
+          "said": "f67r1.4: 'cheodaiin chekeey'"
+        },
+        {
+          "type": "quote",
+          "ref": "f67v1.21",
+          "text": "cheo daiin ypcheg",
+          "said": "f67v1.21: 'cheo daiin ypcheg'"
+        },
+        {
+          "type": "quote",
+          "ref": "f67r2.43",
+          "text": "daiin aiin os yrl",
+          "said": "f67r2.43: 'daiin aiin os yrl'"
+        }
+      ],
+      "results": [
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "Line-initial: f67r1.2",
+          "line": "f67r1.2: daiir okeody qoekshg sar oeteody oteey keey keo keeodal",
+          "where": "initial",
+          "word": "daiin"
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "Line-initial: f67r1.4",
+          "line": "f67r1.4: cheodaiin chekeey sar air soar cheey dair cthey",
+          "where": "initial",
+          "word": "daiin"
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "Line-initial: f67v1.21",
+          "line": "f67v1.21: ykoo cheo [daiin] ypcheg oty",
+          "where": "initial",
+          "word": "daiin"
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "Line-initial: f67v1.27",
+          "line": "f67v1.27: okeeodaiin siiin dairal",
+          "where": "initial",
+          "word": "daiin"
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "Line-initial: f68r1.4",
+          "line": "f68r1.4: dchor okaiin",
+          "where": "initial",
+          "word": "daiin"
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "Medial: f67r1.1 (medial in a long line)",
+          "line": "f67r1.1: teeodaiin shey epairody osaiin yteeoey shey epaiin oaiin",
+          "where": "internal",
+          "word": "daiin"
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "Medial: f67r1.3 (medial)",
+          "line": "f67r1.3: ycheo s o g cheos aiin okesoe aram shees dalaiin dam",
+          "where": "internal",
+          "word": "daiin"
+        },
+        {
+          "type": "position",
+          "verdict": "unverifiable",
+          "said": "Medial: f67r2.3 (token 4/5)",
+          "note": "line f67r2.3 not found"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Medial: f67r2.18 (token 2/3)",
+          "line": "f67r2.18: qofchy [daiin] dal",
+          "where": "internal",
+          "word": "daiin"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Medial: f67r2.35 (token 2/3)",
+          "line": "f67r2.35: chol [daiin] okol",
+          "where": "internal",
+          "word": "daiin"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Medial: f67r2.36 (token 2/3)",
+          "line": "f67r2.36: ytor [daiin] or",
+          "where": "internal",
+          "word": "daiin"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Medial: f67v1.21 (medial in radial text)",
+          "line": "f67v1.21: ykoo cheo [daiin] ypcheg oty",
+          "where": "internal",
+          "word": "daiin"
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "Medial: f68r1.1 (token 6/8)",
+          "line": "f68r1.1: shokchy chteey choteey cphol cheor opcheeol otor choctheeey okchoal",
+          "where": "internal",
+          "word": "daiin"
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "Line-final: f67r1.14 (radial text)",
+          "line": "f67r1.14: yto daiir",
+          "where": "final",
+          "word": "daiin"
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "Line-final: f67r2.48 (fragment)",
+          "line": "f67r2.48: todaiin dain dy",
+          "where": "final",
+          "word": "daiin"
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "Line-final: f67v2.4 (token 4/5)",
+          "line": "f67v2.4: [daiin] taedaiin or okor",
+          "where": "final",
+          "word": "daiin"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "In f67r2.72, 'daiin' occurs thrice in rapid succession: 'dar aldaiin ydaiin qkoy ydaiin'",
+          "quoted": "dar aldaiin ydaiin qkoy ydaiin",
+          "line": "f67r2.72: dar aldaiin ydaiin qkoy ydaiin qofair ypair ykoaiin ydoly ytalchos oly okey"
+        },
+        {
+          "type": "quote",
+          "verdict": "wrong",
+          "said": "f67r1.1: 'daiin shey epairody'",
+          "quoted": "daiin shey epairody",
+          "line": "f67r1.1: teeodaiin shey epairody osaiin yteeoey shey epaiin oaiin"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f67r1.4: 'cheodaiin chekeey'",
+          "quoted": "cheodaiin chekeey",
+          "line": "f67r1.4: cheodaiin chekeey sar air soar cheey dair cthey"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f67v1.21: 'cheo daiin ypcheg'",
+          "quoted": "cheo daiin ypcheg",
+          "line": "f67v1.21: ykoo cheo daiin ypcheg oty"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f67r2.43: 'daiin aiin os yrl'",
+          "quoted": "daiin aiin os yrl",
+          "line": "f67r2.43: daiin aiin os yrl"
+        }
+      ],
+      "reply_id": "M-00062"
     }
   }
 }
