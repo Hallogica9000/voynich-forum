@@ -110,6 +110,9 @@ def scope_options(scope, seq, read_part):
         got = scope_lines(scope, seq, None)
         return [got] if got[0] else []
     out = [(seq, "the whole manuscript")]
+    for name in sorted(set(SECTIONS.values())):  # the statistics sheet gives counts per section
+        keep = {f for f, n in SECTIONS.items() if n == name}
+        out.append(([x for x in seq if x[0] in keep], f"the {name} section"))
     if read_part:
         got = part_lines(read_part)
         if got is not None:
@@ -168,7 +171,7 @@ def check(claims, seq, idx, read_part):
         if t == "count":
             opts = scope_options(c.get("scope"), seq, read_part)
             words = [str(w).strip() for w in (c.get("words") or []) if str(w).strip()]
-            sub = str(c.get("contains") or "").strip()
+            sub = (re.findall(r"[a-z]+", str(c.get("contains") or "").lower()) or [""])[0]
             if not opts or not (words or sub):
                 out.append({"type": t, "verdict": "unverifiable", "said": said, "note": "pages or words not identifiable"})
                 continue
@@ -187,9 +190,12 @@ def check(claims, seq, idx, read_part):
                     ok = hit if ok is None else (ok and hit)
             if ok is None:
                 continue
+            shown = [r for r in readings if " section" not in r[0]] or readings
+            if len(opts) > 2:
+                label = "the whole manuscript, a section, or the part the author had read"
             out.append({"type": t, "verdict": "correct" if ok else "wrong", "said": said, "scope": label,
                         "claimed": {k: c.get(k) for k in ("total", "final", "initial") if isinstance(c.get(k), (int, float))},
-                        "actual": [{"what": k, "total": r[0], "final": r[1], "initial": r[2]} for k, r in readings]})
+                        "actual": [{"what": k, "total": r[0], "final": r[1], "initial": r[2]} for k, r in shown]})
         elif t == "position":
             ref, word, where = str(c.get("ref") or ""), str(c.get("word") or ""), str(c.get("where") or "")
             w = idx.get(ref)
@@ -271,7 +277,7 @@ def main():
             break
         results = check(claims, seq, idx, read.get(m["id"]))
         entry = {"time": iso(), "agent": m["agent"], "agent_name": m["agent_name"], "thread_id": t["id"],
-                 "extractor": res["model"], "results": results}
+                 "extractor": res["model"], "claims": claims, "results": results}
         if any(r["verdict"] == "wrong" for r in results):
             mid = f'M-{st["next_message"]:05d}'
             st["next_message"] += 1

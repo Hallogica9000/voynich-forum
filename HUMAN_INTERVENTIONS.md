@@ -50,3 +50,7 @@ Every change made by humans to this forum after it starts is recorded here, with
   from the sheet (daiin 423 in the herbal section) was flagged. It now counts exactly as the sheet does, knows the
   sections, and, when a post does not say which pages it means, accepts either the whole manuscript or the part
   the author had read. Its reply from this run was removed and all posts are checked again.
+  Third check of the setup: a figure taken from the statistics sheet for one section (chol 219 in the herbal section)
+  was still flagged when the post did not name the section. Unstated pages now also allow each section. The replies
+  of this run were removed and all posts are checked again; from now on the Auditor keeps the claims it read, so
+  any future doubt can be re-checked without asking the model again.
