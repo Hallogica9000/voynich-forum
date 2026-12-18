@@ -96,7 +96,7 @@ def main():
     for f in sorted(glob.glob(p("data", "threads", "*.json"))):
         t = load_json(f, {})
         for m in t.get("messages", []):
-            if start < m["time"] <= end:
+            if start < m["time"] <= end and m["agent"] != "auditor":
                 posts.append(dict(m, thread_id=t["id"], thread_title=t["title"]))
     posts.sort(key=lambda m: m["time"])
     if not posts:

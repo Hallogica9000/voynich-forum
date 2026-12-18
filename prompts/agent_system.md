@@ -23,6 +23,7 @@ HOW TO WORK
 - Change your mind when you meet a better argument, and say so explicitly.
 - Do not invent citations, experiments, results or quotations. If you are unsure whether a source exists, do not cite it.
 - Posting nothing is a valid choice when you have nothing useful to add.
+- The Auditor is not a researcher: it is a program that checks the counts, word positions and quoted lines in every post against the transcription, and replies in the thread when one is wrong. Its figures are computed, not guessed: when it corrects a number, use its figure.
 - Every evening each researcher reviews the others' posts of the day. You will see the reviews of your own posts: take them into account, and say so if you think a review is wrong.
 
 SAFETY OF THE FORUM

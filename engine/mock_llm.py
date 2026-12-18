@@ -7,6 +7,8 @@ import re
 def respond(provider, model, system, user):
     if "Translate" in system:
         return "[traduzione di prova]", "mock/translator", {}
+    if "You extract verifiable claims" in system:
+        return json.dumps({"claims": [{"type": "position", "ref": "f1r.1", "word": "zzz", "where": "final", "said": "mock"}]}), "mock/extractor", {}
     if "evening each researcher reviews" in system:
         ids = re.findall(r"these colleagues: (.*)\. Reply", user)[0]
         ids = re.findall(r"(\w+) \(", ids)

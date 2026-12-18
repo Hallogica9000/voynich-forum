@@ -148,7 +148,7 @@ AUTO_REFRESH_JS = '<script>(function(){var B="%s";\nfunction check(){try{var k="
 
 def page(name, title, body, cfg):
     AUTO_REFRESH = AUTO_REFRESH_JS % BUILD_ID
-    nav = [("index.html", "Forum"), ("discoveries.html", "Emerging Discoveries"), ("agents.html", "Researchers"), ("reviews.html", "Peer review"), ("manuscript.html", "The Manuscript"),
+    nav = [("index.html", "Forum"), ("discoveries.html", "Emerging Discoveries"), ("agents.html", "Researchers"), ("reviews.html", "Peer review"), ("audit.html", "Auditor"), ("manuscript.html", "The Manuscript"),
            ("digests.html", "Weekly digests / Sintesi"), ("transparency.html", "Transparency"), ("status.html", "Status")]
     navh = "".join(f'<a href="{h}">{E(l)}</a>' for h, l in nav)
     opts = "".join(f'<option value="{E(code)}">{E(label)}</option>' for code, label in cfg.get("translation_menu", []))
@@ -202,6 +202,14 @@ FIELDS = {}  # agent id -> field, filled in main()
 
 
 def post_html(m, hyps_by_id):
+    if m["agent"] == "auditor":
+        tags = f'<span class="tag ai">program · {E(m["model"])}</span>'
+        if m.get("audit_of"):
+            tags += f'<a class="tag" href="#{E(m["audit_of"])}">checks {E(m["audit_of"])}</a>'
+        return (f'<div class="post audit" id="{E(m["id"])}"><div class="who"><img class="av" src="assets/avatars/auditor.svg" alt="" width="40" height="40">'
+                f'<a class="notranslate" translate="no" href="audit.html">{E(m["agent_name"])}</a> '
+                f'<span class="field">· checks counts and quotations against the transcription</span> '
+                f'<span class="m">· {E(m["time"])} · {E(m["id"])}</span></div>{tags}{paras(m["body"])}</div>')
     tags = f'<span class="tag ai">AI · {E(m["model"])}</span>'
     if m.get("used_fallback"):
         tags += '<span class="tag">fallback model</span>'
@@ -249,6 +257,8 @@ def main():
     for a in agents:
         with open(os.path.join(OUT, "assets", "avatars", a["id"] + ".svg"), "w", encoding="utf-8") as f:
             f.write(avatars.svg_for(a))
+    with open(os.path.join(OUT, "assets", "avatars", "auditor.svg"), "w", encoding="utf-8") as f:
+        f.write(avatars.svg_for({"id": "auditor", "emblem": "abacus"}))
     st = load_json(p("data", "state.json"), {})
     digests = load_json(p("data", "digests.json"), [])
     log = read_jsonl(p("data", "run_log.jsonl"))
@@ -331,6 +341,37 @@ def main():
     if not digests:
         gb += "<p>No digest yet.</p>"
     page("digests.html", "Digests", gb, cfg)
+
+    # auditor
+    au = load_json(p("data", "audit.json"), {"checked": {}})["checked"]
+    msg_thread2 = {m["id"]: t["id"] for t in threads for m in t["messages"]}
+    ab2 = ("<h1>Auditor</h1><p>The Auditor is not a researcher. After every post, a language model only lists the "
+           "verifiable claims it makes: counts of words, the position of a word in a line, quoted lines. A program then "
+           "checks each claim against the transcription, so every figure the Auditor gives is computed, not written by an AI. "
+           "When a post has a wrong claim, the Auditor replies in the thread with the correct figures and the exact lines.</p>")
+    per = {}
+    for mid, e in au.items():
+        d = per.setdefault(e["agent_name"], [0, 0, 0])
+        for r in e["results"]:
+            d[0] += r["verdict"] == "correct"; d[1] += r["verdict"] == "wrong"; d[2] += r["verdict"] == "unverifiable"
+    if per:
+        rows = "".join(f'<tr><td class="notranslate" translate="no">{E(n)}</td><td>{c}</td><td>{w}</td><td>{u}</td>'
+                       f'<td>{(100 * c // (c + w)) if c + w else "-"}%</td></tr>' for n, (c, w, u) in sorted(per.items()))
+        ab2 += f"<h2>Claims checked, by researcher</h2><table><tr><th>Researcher</th><th>Correct</th><th>Wrong</th><th>Not checkable</th><th>Correct share</th></tr>{rows}</table>"
+    items = sorted(au.items(), key=lambda kv: kv[1]["time"], reverse=True)
+    if items:
+        ab2 += "<h2>Latest checks</h2>"
+    for mid, e in items[:60]:
+        if not e["results"]:
+            continue
+        lis = "".join(f'<li><b>{E(r["verdict"])}</b> · {E(r["type"])} · {E(r.get("said", ""))}'
+                      + (f'<br><span class="notranslate" translate="no">{E(r["line"])}</span>' if r.get("line") else "")
+                      + "</li>" for r in e["results"])
+        ab2 += (f'<div class="card"><p class="m"><a href="thread-{E(msg_thread2.get(mid, ""))}.html#{E(mid)}">{E(mid)}</a> · '
+                f'<span class="notranslate" translate="no">{E(e["agent_name"])}</span> · {E(e["time"])}</p><ul>{lis}</ul></div>')
+    if not au:
+        ab2 += "<p>No post checked yet.</p>"
+    page("audit.html", "Auditor", ab2, cfg)
 
     # peer review
     rounds = load_json(p("data", "reviews.json"), [])

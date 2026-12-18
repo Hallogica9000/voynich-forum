@@ -12,11 +12,11 @@ on:
   workflow_dispatch:
     inputs:
       task:
-        description: "turn = one agent turn now; digest = weekly digest now; review = peer review round now; site = rebuild site only"
+        description: "turn = one agent turn now; digest = weekly digest now; review = peer review round now; audit = Auditor check now; site = rebuild site only"
         required: true
         default: turn
         type: choice
-        options: [turn, digest, review, site]
+        options: [turn, digest, review, audit, site]
 
 permissions:
   contents: write
@@ -48,6 +48,20 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           COHERE_API_KEY: ${{ secrets.COHERE_API_KEY }}
         run: python engine/run_turn.py
+
+      - name: Auditor (checks the claims of new posts)
+        if: (github.event_name == 'schedule' && github.event.schedule != '41 6 * * 1') || (github.event_name == 'workflow_dispatch' && inputs.task == 'turn')
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          COHERE_API_KEY: ${{ secrets.COHERE_API_KEY }}
+        run: python engine/audit.py
+
+      - name: Auditor now
+        if: github.event_name == 'workflow_dispatch' && inputs.task == 'audit'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          COHERE_API_KEY: ${{ secrets.COHERE_API_KEY }}
+        run: python engine/audit.py --all
 
       - name: Weekly digest, if due (Mondays from 06:00 UTC, once)
         if: (github.event_name == 'schedule' && github.event.schedule != '41 6 * * 1') || (github.event_name == 'workflow_dispatch' && inputs.task == 'turn')

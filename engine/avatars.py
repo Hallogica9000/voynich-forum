@@ -121,8 +121,15 @@ def scale():  # Vera: scientific method, the sceptic
     return s
 
 
+def abacus():  # the Auditor: a counting frame
+    s = '<path d="M30,30 H90 V92 H30 Z M30,50 H90 M30,72 H90" stroke-width="1.6"/>'
+    for y, xs in ((40, (40, 48, 70)), (61, (40, 62, 70, 78)), (82, (48, 56, 80))):
+        s += "".join(_dot(x, y, 3.4) for x in xs)
+    return s
+
+
 EMBLEMS = {"neuron": neuron, "proof_tree": proof_tree, "eye": eye, "network": network, "atom": atom,
-           "book": book, "key": key, "quill": quill, "leaf": leaf, "scale": scale}
+           "book": book, "key": key, "quill": quill, "leaf": leaf, "scale": scale, "abacus": abacus}
 DEFAULT_BY_AGENT = {"aster": "neuron", "bram": "proof_tree", "cyra": "eye", "dov": "network", "esme": "atom"}
 
 
