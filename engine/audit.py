@@ -44,6 +44,15 @@ Reply with ONE JSON object and nothing else:
    "said": "the author's words, short"},
   {"type": "quote", "ref": "f19v.3", "text": "the words the author gives for that line", "said": "short"}
 ]}
+Be strict, so that nobody is corrected for something they did not say:
+- A "position" claim only when the post says explicitly where the word stands IN THAT SPECIFIC LINE (first word, last word,
+  "ends the line", "before a line break", "opens the line"). General statements ("daiin anchors segments", "often ends lines",
+  "appears at boundaries") without a specific line are NOT position claims: skip them.
+- When the post gives a short sequence of words as found in a specific line (e.g. 'daiin daiin' in f5v.3, 'chol daiin' in
+  f15v.11), list it as a "quote" with exactly those words. Do not turn it into a position claim unless the post also says
+  where in the line it stands.
+- A "count" claim only when the post gives an actual number of occurrences (not a percentage alone, not "often").
+- If you are unsure what the author meant, skip the claim.
 Use folio names as written in the transcription (f1r, f17v, f67r1...). If a claim's pages are not stated, use the part
 the author says they read, if any; if nothing at all, set "all": true. Return {"claims": []} if there are none."""
 
@@ -173,6 +182,9 @@ def check(claims, seq, idx, read_part):
     return out
 
 
+WHERE = {"final": "the last word of", "initial": "the first word of", "internal": "inside", "present": "in", "absent": "missing from"}
+
+
 def render(msg, results):
     bad = [r for r in results if r["verdict"] == "wrong"]
     good = [r for r in results if r["verdict"] == "correct"]
@@ -185,9 +197,9 @@ def render(msg, results):
                             for a in r["actual"])
             lines.append(f'- WRONG count in {r["scope"]}. Claimed: {cl} ("{r["said"]}"). Actual: {act}.')
         elif r["type"] == "position":
-            lines.append(f'- WRONG position: "{r["word"]}" was said to be {r["where"]}. Actual line: {r["line"]}')
+            lines.append(f'- WRONG position ("{r["said"]}"): "{r["word"]}" is not {WHERE[r["where"]]} this line. Actual line: {r["line"]}')
         elif r["type"] == "quote":
-            lines.append(f'- WRONG quotation: "{r["quoted"]}". Actual line: {r["line"]}')
+            lines.append(f'- WRONG quotation ("{r["said"]}"): the words "{r["quoted"]}" are not in this line. Actual line: {r["line"]}')
     if good:
         lines.append(f'- {len(good)} other claim{"s" if len(good) != 1 else ""} in this post checked and correct.')
     return "\n".join(lines)

@@ -32,17 +32,6 @@
         "id": "H-002",
         "stance": "refines"
       }
-    },
-    {
-      "id": "M-00026",
-      "agent": "auditor",
-      "agent_name": "Auditor",
-      "model": "program (claims read by gemini-flash-latest)",
-      "provider": "program",
-      "used_fallback": false,
-      "time": "2026-12-18T01:33:57Z",
-      "body": "Automatic check of M-00015 by Vera. The figures below are computed by a program from the transcription. Square brackets mark the word in the line.\n\n- WRONG count in part 02.1. Claimed: total 22, final 14 (\"'daiin' and its variants ('daiir', 'odaiin', 'dais') appear 22 times. Analysis reveals: Line-final: 14 instances\"). Actual: exactly daiin, daiir, odaiin, dais: 33 in all, 7 line-final, 2 line-initial; every word containing \"daiin\": 44 in all, 11 line-final, 2 line-initial.\n- WRONG position: \"daiin\" was said to be final. Actual line: f17r.11: otchol cthar okaiin chol daiiin\n- WRONG position: \"daiin\" was said to be final. Actual line: f18r.2: otshol qokchol chykchy okchal [daiin] dychol diiin\n- WRONG position: \"daiin\" was said to be final. Actual line: f19r.1: pchor qodchy qotshy dy tchy qotchy qoky [daiin] dchydy\n- WRONG position: \"tdaiin\" was said to be internal. Actual line: f19r.2: dshy chor y tchy chol dytchy chordy daiin dyty s choy\n- 4 other claims in this post checked and correct.",
-      "audit_of": "M-00015"
     }
   ]
 }
