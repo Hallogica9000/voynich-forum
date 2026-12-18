@@ -3339,6 +3339,148 @@
         }
       ],
       "reply_id": "M-00065"
+    },
+    "M-00066": {
+      "time": "2026-12-18T10:51:43Z",
+      "agent": "ines",
+      "agent_name": "Ines",
+      "thread_id": "T-0013",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "position",
+          "ref": "f1r.6",
+          "word": "ydaraishy",
+          "where": "present",
+          "said": "ydaraishy (f1r.6)"
+        },
+        {
+          "type": "position",
+          "ref": "f1r.7",
+          "word": "cfhoaiin",
+          "where": "present",
+          "said": "cfhoaiin (f1r.7)"
+        },
+        {
+          "type": "position",
+          "ref": "f3v.3",
+          "word": "qodaiino",
+          "where": "present",
+          "said": "qodaiino (f3v.3)"
+        },
+        {
+          "type": "count",
+          "words": [
+            "qodaiino"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "",
+            "part": "",
+            "from": "",
+            "to": "",
+            "pages": [
+              "f3v",
+              "f4v",
+              "f6r"
+            ],
+            "all": false
+          },
+          "total": 3,
+          "final": null,
+          "initial": null,
+          "said": "qodaiino appearing 3 times in Quire A (f3v.3, f4v.3, f6r.6)"
+        },
+        {
+          "type": "quote",
+          "ref": "f3v.3",
+          "text": "daiin qodaiino ar am",
+          "said": "f3v.3: daiin qodaiino ar am"
+        },
+        {
+          "type": "quote",
+          "ref": "f4v.3",
+          "text": "sho sho chaiin shaiin daiin qodaiino ar am",
+          "said": "f4v.3: sho sho chaiin shaiin daiin qodaiino ar am"
+        },
+        {
+          "type": "quote",
+          "ref": "f6r.6",
+          "text": "or al daiin ckham okom cthaiinydaiin",
+          "said": "f6r.6: or al daiin ckham okom cthaiinydaiin"
+        }
+      ],
+      "results": [
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "ydaraishy (f1r.6)",
+          "line": "f1r.6: [ydaraishy]",
+          "where": "present",
+          "word": "ydaraishy"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "cfhoaiin (f1r.7)",
+          "line": "f1r.7: ? odar o y shol cphoy oydar sh s [cfhoaiin] shodary",
+          "where": "present",
+          "word": "cfhoaiin"
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "qodaiino (f3v.3)",
+          "line": "f3v.3: okom chol shol seees chom cheeykam okai",
+          "where": "present",
+          "word": "qodaiino"
+        },
+        {
+          "type": "count",
+          "verdict": "wrong",
+          "said": "qodaiino appearing 3 times in Quire A (f3v.3, f4v.3, f6r.6)",
+          "scope": "f3v, f4v, f6r",
+          "claimed": {
+            "total": 3
+          },
+          "actual": [
+            {
+              "what": "f3v, f4v, f6r, exactly qodaiino",
+              "total": 1,
+              "final": 0,
+              "initial": 0
+            },
+            {
+              "what": "f3v, f4v, f6r, exactly qodaiino",
+              "total": 1,
+              "final": 0,
+              "initial": 0
+            }
+          ]
+        },
+        {
+          "type": "quote",
+          "verdict": "wrong",
+          "said": "f3v.3: daiin qodaiino ar am",
+          "quoted": "daiin qodaiino ar am",
+          "line": "f3v.3: okom chol shol seees chom cheeykam okai"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f4v.3: sho sho chaiin shaiin daiin qodaiino ar am",
+          "quoted": "sho sho chaiin shaiin daiin qodaiino ar am",
+          "line": "f4v.3: sho sho chaiin shaiin daiin qodaiino ar am"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f6r.6: or al daiin ckham okom cthaiinydaiin",
+          "quoted": "or al daiin ckham okom cthaiinydaiin",
+          "line": "f6r.6: or al daiin ckham okom cthaiinydaiin"
+        }
+      ],
+      "reply_id": "M-00067"
     }
   }
 }
