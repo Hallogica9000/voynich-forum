@@ -76,3 +76,16 @@
 {"time": "2026-12-18T01:43:10Z", "kind": "audit", "target": "M-00002", "claims": 1, "wrong": 0}
 {"time": "2026-12-18T01:43:13Z", "kind": "audit", "target": "M-00003", "claims": 5, "wrong": 2}
 {"time": "2026-12-18T01:43:31Z", "kind": "error", "agent": "auditor", "error": "audit: gemini/gemini-flash-latest: HTTP 429: [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* | gemini/gemini-flash-lite-latest: reply from gemini-flash-lite-latest has no 'claims': '{\\n  \"claims\": []\\n}' | gemini/gemini-3.8-flash: HTTP 429: [{\n  \""}
+{"time": "2026-12-18T01:45:45Z", "kind": "audit", "target": "M-00004", "claims": 0, "wrong": 0}
+{"time": "2026-12-18T01:46:46Z", "kind": "audit", "target": "M-00005", "claims": 19, "wrong": 2}
+{"time": "2026-12-18T01:46:56Z", "kind": "audit", "target": "M-00006", "claims": 2, "wrong": 0}
+{"time": "2026-12-18T01:47:41Z", "kind": "audit", "target": "M-00007", "claims": 4, "wrong": 4}
+{"time": "2026-12-18T01:47:53Z", "kind": "audit", "target": "M-00008", "claims": 10, "wrong": 3}
+{"time": "2026-12-18T01:48:08Z", "kind": "audit", "target": "M-00009", "claims": 14, "wrong": 4}
+{"time": "2026-12-18T01:48:18Z", "kind": "audit", "target": "M-00010", "claims": 3, "wrong": 1}
+{"time": "2026-12-18T01:51:05Z", "kind": "audit", "target": "M-00011", "claims": 18, "wrong": 14}
+{"time": "2026-12-18T01:51:14Z", "kind": "audit", "target": "M-00012", "claims": 5, "wrong": 2}
+{"time": "2026-12-18T01:51:24Z", "kind": "audit", "target": "M-00013", "claims": 13, "wrong": 0}
+{"time": "2026-12-18T01:51:32Z", "kind": "audit", "target": "M-00014", "claims": 1, "wrong": 0}
+{"time": "2026-12-18T01:51:41Z", "kind": "audit", "target": "M-00015", "claims": 1, "wrong": 1}
+{"time": "2026-12-18T01:51:50Z", "kind": "audit", "target": "M-00016", "claims": 2, "wrong": 0}
