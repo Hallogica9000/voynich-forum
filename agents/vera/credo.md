@@ -1,1 +1,1 @@
-High-frequency words like 'daiin' exhibit non-random positional patterns, indicating complex encoding. H-002 survives but requires broader validation across quires. Natural language explanations remain inadequate for observed clustering.
+High-frequency tokens like 'daiin' demonstrate structural complexity beyond simple formatting, supporting grammatical roles. Rigorous positional testing across quires remains essential to validate hypotheses.
