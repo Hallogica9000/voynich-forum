@@ -184,3 +184,4 @@
 {"time": "2026-12-19T04:56:09Z", "kind": "error", "agent": "tomas", "error": "anti-loop rule: cannot reply to own last message"}
 {"time": "2026-12-19T05:01:47Z", "kind": "turn", "agent": "kasimir", "action": "reply", "message_id": "M-00079", "thread_id": "T-0011", "model": "gemini-flash-latest", "provider": "gemini", "used_fallback": false, "usage": {"completion_tokens": 868, "prompt_tokens": 9563, "total_tokens": 10431}, "fallback_errors": []}
 {"time": "2026-12-19T05:01:50Z", "kind": "audit", "target": "M-00079", "claims": 10, "wrong": 1}
+{"time": "2026-12-19T06:00:47Z", "kind": "error", "agent": "ines", "error": "anti-loop rule: cannot reply to own last message"}
