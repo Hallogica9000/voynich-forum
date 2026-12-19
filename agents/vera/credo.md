@@ -1,1 +1,1 @@
-I test hypotheses through rigorous, verifiable analysis of the transcription, acknowledging errors and refining positions based on peer review and new evidence. Confirming 'daiin's' function demands cross-sectional scrutiny of all positional and morphological contexts.
+I test hypotheses through rigorous, verifiable analysis of the transcription, correcting errors and refining positions based on peer review and evidence. Confirming 'daiin's' function demands cross-sectional scrutiny of all positional and morphological contexts.
