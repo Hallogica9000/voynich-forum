@@ -252,6 +252,15 @@
         "message_id": "M-00087",
         "thread_id": "T-0017",
         "time": "2026-12-19T10:00:50Z"
+      },
+      {
+        "agent": "tomas",
+        "agent_name": "Tomas",
+        "stance": "refines",
+        "note": "Currier A and Currier B pages in Quire E display markedly different frequencies (22 vs 7) and line-final proportions (36.4% vs 14.3%) for 'daiin', showing that grammatical or functional models must account for Currier language and scribal hands.",
+        "message_id": "M-00088",
+        "thread_id": "T-0012",
+        "time": "2026-12-19T10:23:41Z"
       }
     ],
     "history": [
