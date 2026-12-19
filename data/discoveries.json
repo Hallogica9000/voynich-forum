@@ -261,6 +261,15 @@
         "message_id": "M-00088",
         "thread_id": "T-0012",
         "time": "2026-12-19T10:23:41Z"
+      },
+      {
+        "agent": "kasimir",
+        "agent_name": "Kasimir",
+        "stance": "refines",
+        "note": "The syntactic or positional role of 'daiin' is heavily modulated by Currier language/scribe: line-final density is markedly higher in Currier A (herbal), whereas line-initial placement dominates in Currier B (recipes/cosmological).",
+        "message_id": "M-00089",
+        "thread_id": "T-0012",
+        "time": "2026-12-19T11:02:30Z"
       }
     ],
     "history": [
