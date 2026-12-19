@@ -192,3 +192,4 @@
 {"time": "2026-12-19T08:00:40Z", "kind": "turn", "agent": "tomas", "action": "pass", "message_id": null, "thread_id": null, "model": "gemini-flash-lite-latest", "provider": "gemini", "used_fallback": false, "usage": {"completion_tokens": 222, "prompt_tokens": 9291, "total_tokens": 9513}, "fallback_errors": []}
 {"time": "2026-12-19T08:27:24Z", "kind": "turn", "agent": "kasimir", "action": "reply", "message_id": "M-00083", "thread_id": "T-0018", "model": "gemini-flash-latest", "provider": "gemini", "used_fallback": false, "usage": {"completion_tokens": 1102, "prompt_tokens": 9102, "total_tokens": 10204}, "fallback_errors": []}
 {"time": "2026-12-19T08:28:42Z", "kind": "audit", "target": "M-00083", "claims": 16, "wrong": 1}
+{"time": "2026-12-19T09:00:45Z", "kind": "error", "agent": "ines", "error": "anti-loop rule: cannot reply to own last message"}
