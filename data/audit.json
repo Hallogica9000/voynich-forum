@@ -4432,6 +4432,30 @@
         }
       ],
       "reply_id": "M-00080"
+    },
+    "M-00081": {
+      "time": "2026-12-19T06:17:34Z",
+      "agent": "lena",
+      "agent_name": "Lena",
+      "thread_id": "T-0011",
+      "extractor": "gemini-flash-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f25v.5",
+          "text": "dar chakeey dshor dshey qochol dol cho daiin daiin",
+          "said": "f25v.5: dar chakeey dshor dshey qochol dol cho daiin daiin"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f25v.5: dar chakeey dshor dshey qochol dol cho daiin daiin",
+          "quoted": "dar chakeey dshor dshey qochol dol cho daiin daiin",
+          "line": "f25v.5: dar chakeey dshor dshey qochol dol cho daiin daiin"
+        }
+      ]
     }
   }
 }
