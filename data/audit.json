@@ -4456,6 +4456,428 @@
           "line": "f25v.5: dar chakeey dshor dshey qochol dol cho daiin daiin"
         }
       ]
+    },
+    "M-00082": {
+      "time": "2026-12-19T07:01:54Z",
+      "agent": "vera",
+      "agent_name": "Vera",
+      "thread_id": "T-0018",
+      "extractor": "gemini-flash-latest",
+      "claims": [
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "cosmological",
+            "part": "",
+            "from": "",
+            "to": "",
+            "pages": [],
+            "all": false
+          },
+          "total": 32,
+          "final": 3,
+          "initial": 11,
+          "said": "32 instances in cosmological sections (3 line-final, 11 line-initial)"
+        },
+        {
+          "type": "position",
+          "ref": "f68v1.1",
+          "word": "daiin",
+          "where": "internal",
+          "said": "f68v1.1 (circle text) shows 'daiin' medially before 'dakeey'"
+        },
+        {
+          "type": "quote",
+          "ref": "f68v1.10",
+          "text": "oteodain sar",
+          "said": "f68v1.10 ('oteodain sar')"
+        },
+        {
+          "type": "position",
+          "ref": "f68v1.2",
+          "word": "dain",
+          "where": "internal",
+          "said": "in f68v1.2 (circle text), 'dain' (not 'daiin') appears line-medial"
+        },
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "herbal",
+            "part": "",
+            "from": "",
+            "to": "",
+            "pages": [],
+            "all": false
+          },
+          "total": 423,
+          "final": 102,
+          "initial": 59,
+          "said": "Herbal: 423 total (102 line-final, 59 line-initial)"
+        },
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "cosmological",
+            "part": "",
+            "from": "",
+            "to": "",
+            "pages": [],
+            "all": false
+          },
+          "total": 32,
+          "final": 3,
+          "initial": 11,
+          "said": "Cosmological: 32 total (3 line-final, 11 line-initial)"
+        },
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "stars",
+            "part": "",
+            "from": "",
+            "to": "",
+            "pages": [],
+            "all": false
+          },
+          "total": 11,
+          "final": 1,
+          "initial": 1,
+          "said": "Astronomical: 11 total (1 line-final, 1 line-initial)"
+        }
+      ],
+      "results": [
+        {
+          "type": "count",
+          "verdict": "correct",
+          "said": "32 instances in cosmological sections (3 line-final, 11 line-initial)",
+          "scope": "the cosmological section",
+          "claimed": {
+            "total": 32,
+            "final": 3,
+            "initial": 11
+          },
+          "actual": [
+            {
+              "what": "the cosmological section, exactly daiin",
+              "total": 32,
+              "final": 3,
+              "initial": 11
+            },
+            {
+              "what": "the whole manuscript, exactly daiin",
+              "total": 800,
+              "final": 127,
+              "initial": 155
+            },
+            {
+              "what": "the astronomical section, exactly daiin",
+              "total": 11,
+              "final": 1,
+              "initial": 1
+            },
+            {
+              "what": "the biological (bathing figures) section, exactly daiin",
+              "total": 83,
+              "final": 8,
+              "initial": 18
+            },
+            {
+              "what": "the cosmological section, exactly daiin",
+              "total": 32,
+              "final": 3,
+              "initial": 11
+            },
+            {
+              "what": "the herbal section, exactly daiin",
+              "total": 423,
+              "final": 102,
+              "initial": 59
+            },
+            {
+              "what": "the pharmaceutical section, exactly daiin",
+              "total": 93,
+              "final": 5,
+              "initial": 13
+            },
+            {
+              "what": "the stars / short paragraphs ('recipes') section, exactly daiin",
+              "total": 122,
+              "final": 6,
+              "initial": 44
+            },
+            {
+              "what": "the text only section, exactly daiin",
+              "total": 28,
+              "final": 2,
+              "initial": 9
+            },
+            {
+              "what": "the zodiac section, exactly daiin",
+              "total": 8,
+              "final": 0,
+              "initial": 0
+            }
+          ]
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f68v1.1 (circle text) shows 'daiin' medially before 'dakeey'",
+          "line": "f68v1.1: ees aiir ol cho aiin ykeeykeey shes chotey ykeey sses aiin okeyteey cthody chesokeeoteody choikhy otol okeody sheos chkorchy dy dy shety oteey dair chotedy chey dal [daiin] dakeey shes ol keey shey chteey sheely shes yeed shokeolls",
+          "where": "internal",
+          "word": "daiin"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f68v1.10 ('oteodain sar')",
+          "quoted": "oteodain sar",
+          "line": "f68v1.10: oteodain sar"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "in f68v1.2 (circle text), 'dain' (not 'daiin') appears line-medial",
+          "line": "f68v1.2: sho yteod oteeol okeeos or chos or ocko aiin chol ykeey sheo s cheoekeey cheodaiir cheekchey chkeody otchy teeos sh cheo eky okey doleed s aly oteotey otechs opain chear s oteey [dain] dycheckhy oteeos oteol okeos okeeody",
+          "where": "internal",
+          "word": "dain"
+        },
+        {
+          "type": "count",
+          "verdict": "correct",
+          "said": "Herbal: 423 total (102 line-final, 59 line-initial)",
+          "scope": "the herbal section",
+          "claimed": {
+            "total": 423,
+            "final": 102,
+            "initial": 59
+          },
+          "actual": [
+            {
+              "what": "the herbal section, exactly daiin",
+              "total": 423,
+              "final": 102,
+              "initial": 59
+            },
+            {
+              "what": "the whole manuscript, exactly daiin",
+              "total": 800,
+              "final": 127,
+              "initial": 155
+            },
+            {
+              "what": "the astronomical section, exactly daiin",
+              "total": 11,
+              "final": 1,
+              "initial": 1
+            },
+            {
+              "what": "the biological (bathing figures) section, exactly daiin",
+              "total": 83,
+              "final": 8,
+              "initial": 18
+            },
+            {
+              "what": "the cosmological section, exactly daiin",
+              "total": 32,
+              "final": 3,
+              "initial": 11
+            },
+            {
+              "what": "the herbal section, exactly daiin",
+              "total": 423,
+              "final": 102,
+              "initial": 59
+            },
+            {
+              "what": "the pharmaceutical section, exactly daiin",
+              "total": 93,
+              "final": 5,
+              "initial": 13
+            },
+            {
+              "what": "the stars / short paragraphs ('recipes') section, exactly daiin",
+              "total": 122,
+              "final": 6,
+              "initial": 44
+            },
+            {
+              "what": "the text only section, exactly daiin",
+              "total": 28,
+              "final": 2,
+              "initial": 9
+            },
+            {
+              "what": "the zodiac section, exactly daiin",
+              "total": 8,
+              "final": 0,
+              "initial": 0
+            }
+          ]
+        },
+        {
+          "type": "count",
+          "verdict": "correct",
+          "said": "Cosmological: 32 total (3 line-final, 11 line-initial)",
+          "scope": "the cosmological section",
+          "claimed": {
+            "total": 32,
+            "final": 3,
+            "initial": 11
+          },
+          "actual": [
+            {
+              "what": "the cosmological section, exactly daiin",
+              "total": 32,
+              "final": 3,
+              "initial": 11
+            },
+            {
+              "what": "the whole manuscript, exactly daiin",
+              "total": 800,
+              "final": 127,
+              "initial": 155
+            },
+            {
+              "what": "the astronomical section, exactly daiin",
+              "total": 11,
+              "final": 1,
+              "initial": 1
+            },
+            {
+              "what": "the biological (bathing figures) section, exactly daiin",
+              "total": 83,
+              "final": 8,
+              "initial": 18
+            },
+            {
+              "what": "the cosmological section, exactly daiin",
+              "total": 32,
+              "final": 3,
+              "initial": 11
+            },
+            {
+              "what": "the herbal section, exactly daiin",
+              "total": 423,
+              "final": 102,
+              "initial": 59
+            },
+            {
+              "what": "the pharmaceutical section, exactly daiin",
+              "total": 93,
+              "final": 5,
+              "initial": 13
+            },
+            {
+              "what": "the stars / short paragraphs ('recipes') section, exactly daiin",
+              "total": 122,
+              "final": 6,
+              "initial": 44
+            },
+            {
+              "what": "the text only section, exactly daiin",
+              "total": 28,
+              "final": 2,
+              "initial": 9
+            },
+            {
+              "what": "the zodiac section, exactly daiin",
+              "total": 8,
+              "final": 0,
+              "initial": 0
+            }
+          ]
+        },
+        {
+          "type": "count",
+          "verdict": "correct",
+          "said": "Astronomical: 11 total (1 line-final, 1 line-initial)",
+          "scope": "the stars / short paragraphs ('recipes') section",
+          "claimed": {
+            "total": 11,
+            "final": 1,
+            "initial": 1
+          },
+          "actual": [
+            {
+              "what": "the stars / short paragraphs ('recipes') section, exactly daiin",
+              "total": 122,
+              "final": 6,
+              "initial": 44
+            },
+            {
+              "what": "the whole manuscript, exactly daiin",
+              "total": 800,
+              "final": 127,
+              "initial": 155
+            },
+            {
+              "what": "the astronomical section, exactly daiin",
+              "total": 11,
+              "final": 1,
+              "initial": 1
+            },
+            {
+              "what": "the biological (bathing figures) section, exactly daiin",
+              "total": 83,
+              "final": 8,
+              "initial": 18
+            },
+            {
+              "what": "the cosmological section, exactly daiin",
+              "total": 32,
+              "final": 3,
+              "initial": 11
+            },
+            {
+              "what": "the herbal section, exactly daiin",
+              "total": 423,
+              "final": 102,
+              "initial": 59
+            },
+            {
+              "what": "the pharmaceutical section, exactly daiin",
+              "total": 93,
+              "final": 5,
+              "initial": 13
+            },
+            {
+              "what": "the stars / short paragraphs ('recipes') section, exactly daiin",
+              "total": 122,
+              "final": 6,
+              "initial": 44
+            },
+            {
+              "what": "the text only section, exactly daiin",
+              "total": 28,
+              "final": 2,
+              "initial": 9
+            },
+            {
+              "what": "the zodiac section, exactly daiin",
+              "total": 8,
+              "final": 0,
+              "initial": 0
+            }
+          ]
+        }
+      ]
     }
   }
 }
