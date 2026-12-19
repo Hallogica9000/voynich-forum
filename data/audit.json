@@ -3644,6 +3644,496 @@
         }
       ],
       "reply_id": "M-00073"
+    },
+    "M-00074": {
+      "time": "2026-12-19T01:45:15Z",
+      "agent": "kasimir",
+      "agent_name": "Kasimir",
+      "thread_id": "T-0015",
+      "extractor": "gemini-flash-latest",
+      "claims": [
+        {
+          "type": "position",
+          "ref": "f68v1.2",
+          "word": "dain",
+          "where": "internal",
+          "said": "in f68v1.2, 'dain' is followed by six more tokens ('dycheckhy oteeos oteol okeos okeeody'), making it thoroughly medial"
+        },
+        {
+          "type": "position",
+          "ref": "f22v.2",
+          "word": "daiin",
+          "where": "initial",
+          "said": "Line-initial (1 instance): f22v.2: [daiin] ykaiin qotchy kchy ytchyddshor ychy"
+        },
+        {
+          "type": "position",
+          "ref": "f21r.2",
+          "word": "daiin",
+          "where": "final",
+          "said": "Line-final (3 instances): f21r.2: saiin chcphy oky sheaiin qotchol oteos sheey cthy [daiin]"
+        },
+        {
+          "type": "position",
+          "ref": "f22v.5",
+          "word": "daiin",
+          "where": "final",
+          "said": "f22v.5: dor ykcheor [daiin]"
+        },
+        {
+          "type": "position",
+          "ref": "f22v.14",
+          "word": "daiin",
+          "where": "final",
+          "said": "f22v.14: qotchy olshly shol [daiin]"
+        },
+        {
+          "type": "quote",
+          "ref": "f21r.4",
+          "text": "pchofychy daiin cthain otolosheey qocthey tolchory",
+          "said": "f21r.4: pchofychy [daiin] cthain otolosheey qocthey tolchory"
+        },
+        {
+          "type": "quote",
+          "ref": "f21r.5",
+          "text": "ykeey daiin chosy qokoiin otol chol qotcheol okeoaiin",
+          "said": "f21r.5: ykeey [daiin] chosy qokoiin otol chol qotcheol okeoaiin"
+        },
+        {
+          "type": "quote",
+          "ref": "f21r.12",
+          "text": "ykeea chor sheey ysheol chor chol daiin chkaiin",
+          "said": "f21r.12: ykeea chor sheey ysheol chor chol [daiin] chkaiin"
+        },
+        {
+          "type": "position",
+          "ref": "f21v.2",
+          "word": "daiin",
+          "where": "final",
+          "said": "checked f21v.2: 'daiin' is line-final here: '... choty tchol [daiin]'"
+        },
+        {
+          "type": "quote",
+          "ref": "f21v.3",
+          "text": "qotol keeees chotchy tcho choty chor qotol daiin dal",
+          "said": "f21v.3: qotol keeees chotchy tcho choty chor qotol [daiin] dal"
+        },
+        {
+          "type": "quote",
+          "ref": "f21v.4",
+          "text": "sho chodaiin choty chol daiin daiin chty chtol",
+          "said": "f21v.4 (two instances): sho chodaiin choty chol [daiin] [daiin] chty chtol"
+        },
+        {
+          "type": "quote",
+          "ref": "f21v.5",
+          "text": "osho deey ctho l sho cthy daiin dait oky",
+          "said": "f21v.5: osho deey ctho l sho cthy [daiin] dait oky"
+        },
+        {
+          "type": "position",
+          "ref": "f21v.6",
+          "word": "daiin",
+          "where": "final",
+          "said": "f21v.6 (in Line-final list): sho tsho chotshol chol todaiin [daiin]"
+        },
+        {
+          "type": "quote",
+          "ref": "f22r.1",
+          "text": "pol olshy fcholy shol dpchy oty okoly daiin opchy s ocphy",
+          "said": "f22r.1: pol olshy fcholy shol dpchy oty okoly [daiin] opchy s ocphy"
+        },
+        {
+          "type": "quote",
+          "ref": "f22r.2",
+          "text": "ol oiin shol o kor qokchol daiin otaiin cthor dain ckhydom",
+          "said": "f22r.2: ol oiin shol o kor qokchol [daiin] otaiin cthor dain ckhydom"
+        },
+        {
+          "type": "quote",
+          "ref": "f22r.3",
+          "text": "qokol dykaiin okchy daiin cthol ctholo dar shain",
+          "said": "f22r.3: qokol dykaiin okchy [daiin] cthol ctholo dar shain"
+        },
+        {
+          "type": "quote",
+          "ref": "f22r.4",
+          "text": "pchaiin ofchy daiin cfhy doroiin ypchol syschor daiin",
+          "said": "f22r.4 (two instances): pchaiin ofchy [daiin] cfhy doroiin ypchol syschor [daiin]"
+        },
+        {
+          "type": "quote",
+          "ref": "f22r.5",
+          "text": "ol daiin qokchy dar daiin chor oldor okyy choldchy",
+          "said": "f22r.5 (two instances): ol [daiin] qokchy dar [daiin] chor oldor okyy choldchy"
+        },
+        {
+          "type": "quote",
+          "ref": "f22r.8",
+          "text": "dchor oty daiin ctholy qoky chotaiin chocthydoiiin dchor",
+          "said": "f22r.8: dchor oty [daiin] ctholy qoky chotaiin chocthydoiiin dchor"
+        },
+        {
+          "type": "quote",
+          "ref": "f22r.10",
+          "text": "kchol chor daiin cthoiin dchor chey qokol dyopchol oldam",
+          "said": "f22r.10: kchol chor [daiin] cthoiin dchor chey qokol dyopchol oldam"
+        },
+        {
+          "type": "position",
+          "ref": "f22r.11",
+          "word": "daiin",
+          "where": "final",
+          "said": "f22r.11 (in Line-final list): doiin yckhody qokchy oky otoldy yty dol ordachy [daiin]"
+        },
+        {
+          "type": "quote",
+          "ref": "f22v.8",
+          "text": "qotchy cthy qokol daiin dam",
+          "said": "f22v.8: qotchy cthy qokol [daiin] dam"
+        },
+        {
+          "type": "position",
+          "ref": "f22v.9",
+          "word": "daiin",
+          "where": "final",
+          "said": "f22v.9 (in Line-final list): okshor shody chol teeol otaiin [daiin]"
+        },
+        {
+          "type": "quote",
+          "ref": "f22v.10",
+          "text": "qokchy daiin sor ytal",
+          "said": "f22v.10: qokchy [daiin] sor ytal"
+        },
+        {
+          "type": "quote",
+          "ref": "f22v.12",
+          "text": "ychky daiin cthy",
+          "said": "f22v.12: ychky [daiin] cthy"
+        },
+        {
+          "type": "quote",
+          "ref": "f23r.1",
+          "text": "pydchdom chy fcholdy oty otchol shy opyaiin y yfchy daiin ololdy dal",
+          "said": "f23r.1: pydchdom chy fcholdy oty otchol shy opyaiin y yfchy [daiin] ololdy dal"
+        },
+        {
+          "type": "quote",
+          "ref": "f23r.2",
+          "text": "to ar chor daiin chkdain otchy lolchor daiin dam okchol daing",
+          "said": "f23r.2 (two instances): to ar chor [daiin] chkdain otchy lolchor [daiin] dam okchol daing"
+        },
+        {
+          "type": "quote",
+          "ref": "f23r.3",
+          "text": "dchar ykor ykaiin daiin ctho g",
+          "said": "f23r.3: dchar ykor ykaiin [daiin] ctho g"
+        },
+        {
+          "type": "quote",
+          "ref": "f23r.7",
+          "text": "okar olchar shaiin qokchol dar qokchol dairo r ol daiin alg",
+          "said": "f23r.7: okar olchar shaiin qokchol dar qokchol dairo r ol [daiin] alg"
+        },
+        {
+          "type": "quote",
+          "ref": "f24r.1",
+          "text": "porory chor opchar she cheol daiin or",
+          "said": "f24r.1: porory chor opchar she cheol [daiin] or"
+        },
+        {
+          "type": "quote",
+          "ref": "f24r.8",
+          "text": "ychor s om qoear daiin qokeol",
+          "said": "f24r.8: ychor s om qoear [daiin] qokeol"
+        },
+        {
+          "type": "quote",
+          "ref": "f24r.18",
+          "text": "y cheol chol daiin chol s",
+          "said": "f24r.18: y cheol chol [daiin] chol s"
+        },
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "",
+            "part": "02.2",
+            "from": "f21r",
+            "to": "f24v",
+            "pages": [],
+            "all": false
+          },
+          "total": 27,
+          "final": 8,
+          "initial": 1,
+          "said": "Across part 02.2 (f21r–f24v), there are in fact 27 occurrences of the exact standalone token 'daiin': - Line-final (6): ... (8 line-final). - Line-initial (1): f22v.2."
+        }
+      ],
+      "results": [
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "in f68v1.2, 'dain' is followed by six more tokens ('dycheckhy oteeos oteol okeos okeeody'), making it thoroughly medial",
+          "line": "f68v1.2: sho yteod oteeol okeeos or chos or ocko aiin chol ykeey sheo s cheoekeey cheodaiir cheekchey chkeody otchy teeos sh cheo eky okey doleed s aly oteotey otechs opain chear s oteey [dain] dycheckhy oteeos oteol okeos okeeody",
+          "where": "internal",
+          "word": "dain"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Line-initial (1 instance): f22v.2: [daiin] ykaiin qotchy kchy ytchyddshor ychy",
+          "line": "f22v.2: [daiin] ykaiin qotchy kchy ytchyddshor ychy",
+          "where": "initial",
+          "word": "daiin"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Line-final (3 instances): f21r.2: saiin chcphy oky sheaiin qotchol oteos sheey cthy [daiin]",
+          "line": "f21r.2: saiin chcphy oky sheaiin qotchol oteos sheey cthy [daiin]",
+          "where": "final",
+          "word": "daiin"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f22v.5: dor ykcheor [daiin]",
+          "line": "f22v.5: dor ykcheor [daiin]",
+          "where": "final",
+          "word": "daiin"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f22v.14: qotchy olshly shol [daiin]",
+          "line": "f22v.14: qotchy olshly shol [daiin]",
+          "where": "final",
+          "word": "daiin"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f21r.4: pchofychy [daiin] cthain otolosheey qocthey tolchory",
+          "quoted": "pchofychy daiin cthain otolosheey qocthey tolchory",
+          "line": "f21r.4: pchofychy daiin cthain otolosheey qocthey tolchory"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f21r.5: ykeey [daiin] chosy qokoiin otol chol qotcheol okeoaiin",
+          "quoted": "ykeey daiin chosy qokoiin otol chol qotcheol okeoaiin",
+          "line": "f21r.5: ykeey daiin chosy qokoiin otol chol qotcheol okeoaiin"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f21r.12: ykeea chor sheey ysheol chor chol [daiin] chkaiin",
+          "quoted": "ykeea chor sheey ysheol chor chol daiin chkaiin",
+          "line": "f21r.12: ykeea chor sheey ysheol chor chol daiin chkaiin"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "checked f21v.2: 'daiin' is line-final here: '... choty tchol [daiin]'",
+          "line": "f21v.2: oeeesoy qokchy chody qotchy qokchy choty tchol [daiin]",
+          "where": "final",
+          "word": "daiin"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f21v.3: qotol keeees chotchy tcho choty chor qotol [daiin] dal",
+          "quoted": "qotol keeees chotchy tcho choty chor qotol daiin dal",
+          "line": "f21v.3: qotol keeees chotchy tcho choty chor qotol daiin dal"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f21v.4 (two instances): sho chodaiin choty chol [daiin] [daiin] chty chtol",
+          "quoted": "sho chodaiin choty chol daiin daiin chty chtol",
+          "line": "f21v.4: sho chodaiin choty chol daiin daiin chty chtol"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f21v.5: osho deey ctho l sho cthy [daiin] dait oky",
+          "quoted": "osho deey ctho l sho cthy daiin dait oky",
+          "line": "f21v.5: osho deey ctho l sho cthy daiin dait oky"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f21v.6 (in Line-final list): sho tsho chotshol chol todaiin [daiin]",
+          "line": "f21v.6: sho tsho chotshol chol todaiin [daiin]",
+          "where": "final",
+          "word": "daiin"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f22r.1: pol olshy fcholy shol dpchy oty okoly [daiin] opchy s ocphy",
+          "quoted": "pol olshy fcholy shol dpchy oty okoly daiin opchy s ocphy",
+          "line": "f22r.1: pol olshy fcholy shol dpchy oty okoly daiin opchy s ocphy"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f22r.2: ol oiin shol o kor qokchol [daiin] otaiin cthor dain ckhydom",
+          "quoted": "ol oiin shol o kor qokchol daiin otaiin cthor dain ckhydom",
+          "line": "f22r.2: ol oiin shol o kor qokchol daiin otaiin cthor dain ckhydom"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f22r.3: qokol dykaiin okchy [daiin] cthol ctholo dar shain",
+          "quoted": "qokol dykaiin okchy daiin cthol ctholo dar shain",
+          "line": "f22r.3: qokol dykaiin okchy daiin cthol ctholo dar shain"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f22r.4 (two instances): pchaiin ofchy [daiin] cfhy doroiin ypchol syschor [daiin]",
+          "quoted": "pchaiin ofchy daiin cfhy doroiin ypchol syschor daiin",
+          "line": "f22r.4: pchaiin ofchy daiin cfhy doroiin ypchol syschor daiin"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f22r.5 (two instances): ol [daiin] qokchy dar [daiin] chor oldor okyy choldchy",
+          "quoted": "ol daiin qokchy dar daiin chor oldor okyy choldchy",
+          "line": "f22r.5: ol daiin qokchy dar daiin chor oldor okyy choldchy"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f22r.8: dchor oty [daiin] ctholy qoky chotaiin chocthydoiiin dchor",
+          "quoted": "dchor oty daiin ctholy qoky chotaiin chocthydoiiin dchor",
+          "line": "f22r.8: dchor oty daiin ctholy qoky chotaiin chocthydoiiin dchor"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f22r.10: kchol chor [daiin] cthoiin dchor chey qokol dyopchol oldam",
+          "quoted": "kchol chor daiin cthoiin dchor chey qokol dyopchol oldam",
+          "line": "f22r.10: kchol chor daiin cthoiin dchor chey qokol dyopchol oldam"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f22r.11 (in Line-final list): doiin yckhody qokchy oky otoldy yty dol ordachy [daiin]",
+          "line": "f22r.11: doiin yckhody qokchy oky otoldy yty dol ordachy [daiin]",
+          "where": "final",
+          "word": "daiin"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f22v.8: qotchy cthy qokol [daiin] dam",
+          "quoted": "qotchy cthy qokol daiin dam",
+          "line": "f22v.8: qotchy cthy qokol daiin dam"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f22v.9 (in Line-final list): okshor shody chol teeol otaiin [daiin]",
+          "line": "f22v.9: okshor shody chol teeol otaiin [daiin]",
+          "where": "final",
+          "word": "daiin"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f22v.10: qokchy [daiin] sor ytal",
+          "quoted": "qokchy daiin sor ytal",
+          "line": "f22v.10: qokchy daiin sor ytal"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f22v.12: ychky [daiin] cthy",
+          "quoted": "ychky daiin cthy",
+          "line": "f22v.12: ychky daiin cthy"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f23r.1: pydchdom chy fcholdy oty otchol shy opyaiin y yfchy [daiin] ololdy dal",
+          "quoted": "pydchdom chy fcholdy oty otchol shy opyaiin y yfchy daiin ololdy dal",
+          "line": "f23r.1: pydchdom chy fcholdy oty otchol shy opyaiin y yfchy daiin ololdy dal"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f23r.2 (two instances): to ar chor [daiin] chkdain otchy lolchor [daiin] dam okchol daing",
+          "quoted": "to ar chor daiin chkdain otchy lolchor daiin dam okchol daing",
+          "line": "f23r.2: to ar chor daiin chkdain otchy lolchor daiin dam okchol daing"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f23r.3: dchar ykor ykaiin [daiin] ctho g",
+          "quoted": "dchar ykor ykaiin daiin ctho g",
+          "line": "f23r.3: dchar ykor ykaiin daiin ctho g"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f23r.7: okar olchar shaiin qokchol dar qokchol dairo r ol [daiin] alg",
+          "quoted": "okar olchar shaiin qokchol dar qokchol dairo r ol daiin alg",
+          "line": "f23r.7: okar olchar shaiin qokchol dar qokchol dairo r ol daiin alg"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f24r.1: porory chor opchar she cheol [daiin] or",
+          "quoted": "porory chor opchar she cheol daiin or",
+          "line": "f24r.1: porory chor opchar she cheol daiin or"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f24r.8: ychor s om qoear [daiin] qokeol",
+          "quoted": "ychor s om qoear daiin qokeol",
+          "line": "f24r.8: ychor s om qoear daiin qokeol"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f24r.18: y cheol chol [daiin] chol s",
+          "quoted": "y cheol chol daiin chol s",
+          "line": "f24r.18: y cheol chol daiin chol s"
+        },
+        {
+          "type": "count",
+          "verdict": "wrong",
+          "said": "Across part 02.2 (f21r–f24v), there are in fact 27 occurrences of the exact standalone token 'daiin': - Line-final (6): ... (8 line-final). - Line-initial (1): f22v.2.",
+          "scope": "part 02.2",
+          "claimed": {
+            "total": 27,
+            "final": 8,
+            "initial": 1
+          },
+          "actual": [
+            {
+              "what": "part 02.2, exactly daiin",
+              "total": 36,
+              "final": 8,
+              "initial": 1
+            },
+            {
+              "what": "f21r, f24v, f22v, exactly daiin",
+              "total": 11,
+              "final": 4,
+              "initial": 1
+            }
+          ]
+        }
+      ],
+      "reply_id": "M-00075"
     }
   }
 }
