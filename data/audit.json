@@ -5353,6 +5353,514 @@
         }
       ],
       "reply_id": "M-00084"
+    },
+    "M-00085": {
+      "time": "2026-12-19T09:39:59Z",
+      "agent": "lena",
+      "agent_name": "Lena",
+      "thread_id": "T-0019",
+      "extractor": "gemini-flash-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f15r.1",
+          "text": "tshor shey tchalyshy chtols sheydaiin",
+          "said": "f15r.1: tshor shey tchalyshy chtols sheydaiin"
+        },
+        {
+          "type": "position",
+          "ref": "f15r.1",
+          "word": "daiin",
+          "where": "final",
+          "said": "f15r.1: \"tshor shey tchalyshy chtols sheydaiin\" (line-final)"
+        },
+        {
+          "type": "quote",
+          "ref": "f15r.3",
+          "text": "qokaiin qotchy tydydaiin chol cthy",
+          "said": "f15r.3: qokaiin qotchy tydydaiin chol cthy"
+        },
+        {
+          "type": "position",
+          "ref": "f15r.3",
+          "word": "daiin",
+          "where": "internal",
+          "said": "f15r.3: \"qokaiin qotchy tydydaiin chol cthy\" (internal)"
+        },
+        {
+          "type": "quote",
+          "ref": "f15r.5",
+          "text": "qotchy r shor cthydaiin cthy dy",
+          "said": "f15r.5: qotchy r shor cthydaiin cthy dy"
+        },
+        {
+          "type": "position",
+          "ref": "f15r.5",
+          "word": "daiin",
+          "where": "internal",
+          "said": "f15r.5: \"qotchy r shor cthydaiin cthy dy\" (internal)"
+        },
+        {
+          "type": "quote",
+          "ref": "f15r.7",
+          "text": "daiin shkaiin cthysho keocthy",
+          "said": "f15r.7: daiin shkaiin cthysho keocthy"
+        },
+        {
+          "type": "position",
+          "ref": "f15r.7",
+          "word": "daiin",
+          "where": "initial",
+          "said": "f15r.7: \"daiin shkaiin cthysho keocthy\" (line-initial)"
+        },
+        {
+          "type": "quote",
+          "ref": "f15r.9",
+          "text": "octhain qokaiin chosodaiin cthl s y",
+          "said": "f15r.9: octhain qokaiin chosodaiin cthl s y"
+        },
+        {
+          "type": "position",
+          "ref": "f15r.9",
+          "word": "daiin",
+          "where": "internal",
+          "said": "f15r.9: \"octhain qokaiin chosodaiin cthl s y\" (internal)"
+        },
+        {
+          "type": "quote",
+          "ref": "f15r.14",
+          "text": "otcho kchy chol daiin ctharytol dor dom",
+          "said": "f15r.14: otcho kchy chol daiin ctharytol dor dom"
+        },
+        {
+          "type": "position",
+          "ref": "f15r.14",
+          "word": "daiin",
+          "where": "internal",
+          "said": "f15r.14: \"otcho kchy chol daiin ctharytol dor dom\" (internal)"
+        },
+        {
+          "type": "quote",
+          "ref": "f15v.3",
+          "text": "cthor daiin qokor okeor okaiin",
+          "said": "f15v.3: cthor daiin qokor okeor okaiin"
+        },
+        {
+          "type": "position",
+          "ref": "f15v.3",
+          "word": "daiin",
+          "where": "internal",
+          "said": "f15v.3: \"cthor daiin qokor okeor okaiin\" (internal)"
+        },
+        {
+          "type": "quote",
+          "ref": "f15v.8",
+          "text": "ytchor chor ol oiin oty shol daiin",
+          "said": "f15v.8: ytchor chor ol oiin oty shol daiin"
+        },
+        {
+          "type": "position",
+          "ref": "f15v.8",
+          "word": "daiin",
+          "where": "final",
+          "said": "f15v.8: \"ytchor chor ol oiin oty shol daiin\" (line-final)"
+        },
+        {
+          "type": "quote",
+          "ref": "f15v.11",
+          "text": "soloiin cheor chol daiin cthy",
+          "said": "f15v.11: soloiin cheor chol daiin cthy"
+        },
+        {
+          "type": "position",
+          "ref": "f15v.11",
+          "word": "daiin",
+          "where": "internal",
+          "said": "f15v.11: \"soloiin cheor chol daiin cthy\" (internal)"
+        },
+        {
+          "type": "quote",
+          "ref": "f15v.12",
+          "text": "daiin cthor chol chor",
+          "said": "f15v.12: daiin cthor chol chor"
+        },
+        {
+          "type": "position",
+          "ref": "f15v.12",
+          "word": "daiin",
+          "where": "initial",
+          "said": "f15v.12: \"daiin cthor chol chor\" (line-initial)"
+        },
+        {
+          "type": "quote",
+          "ref": "f16r.1",
+          "text": "pocheody qopchey sykaiin opchy dor ychy daiin dychor orom",
+          "said": "f16r.1: pocheody qopchey sykaiin opchy dor ychy daiin dychor orom"
+        },
+        {
+          "type": "position",
+          "ref": "f16r.1",
+          "word": "daiin",
+          "where": "internal",
+          "said": "f16r.1: \"pocheody qopchey sykaiin opchy dor ychy daiin dychor orom\" (internal)"
+        },
+        {
+          "type": "quote",
+          "ref": "f16r.7",
+          "text": "daiin dalchy dyky schy saiin doal qoky",
+          "said": "f16r.7: daiin dalchy dyky schy saiin doal qoky"
+        },
+        {
+          "type": "position",
+          "ref": "f16r.7",
+          "word": "daiin",
+          "where": "initial",
+          "said": "f16r.7: \"daiin dalchy dyky schy saiin doal qoky\" (line-initial)"
+        },
+        {
+          "type": "quote",
+          "ref": "f16r.8",
+          "text": "shotchy ydain yky shody otol daiin",
+          "said": "f16r.8: shotchy ydain yky shody otol daiin"
+        },
+        {
+          "type": "position",
+          "ref": "f16r.8",
+          "word": "daiin",
+          "where": "final",
+          "said": "f16r.8: \"shotchy ydain yky shody otol daiin\" (line-final)"
+        },
+        {
+          "type": "quote",
+          "ref": "f16v.8",
+          "text": "daiin chol y daiin chcthy qotchar chor sholo",
+          "said": "f16v.8: daiin chol y daiin chcthy qotchar chor sholo"
+        },
+        {
+          "type": "quote",
+          "ref": "f16v.12",
+          "text": "daiin yky otor chody",
+          "said": "f16v.12: daiin yky otor chody"
+        },
+        {
+          "type": "position",
+          "ref": "f16v.12",
+          "word": "daiin",
+          "where": "initial",
+          "said": "f16v.12: \"daiin yky otor chody\" (line-initial)"
+        },
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "herbal",
+            "part": "01.2",
+            "from": "",
+            "to": "",
+            "pages": [],
+            "all": false
+          },
+          "total": null,
+          "final": 3,
+          "initial": 5,
+          "said": "'Daiin' appears in various positions: line-initial (5), line-final (3), and internal (7)"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f15r.1: tshor shey tchalyshy chtols sheydaiin",
+          "quoted": "tshor shey tchalyshy chtols sheydaiin",
+          "line": "f15r.1: tshor shey tchalyshy chtols sheydaiin"
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "f15r.1: \"tshor shey tchalyshy chtols sheydaiin\" (line-final)",
+          "line": "f15r.1: tshor shey tchalyshy chtols sheydaiin",
+          "where": "final",
+          "word": "daiin"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f15r.3: qokaiin qotchy tydydaiin chol cthy",
+          "quoted": "qokaiin qotchy tydydaiin chol cthy",
+          "line": "f15r.3: qokaiin qotchy tydydaiin chol cthy"
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "f15r.3: \"qokaiin qotchy tydydaiin chol cthy\" (internal)",
+          "line": "f15r.3: qokaiin qotchy tydydaiin chol cthy",
+          "where": "internal",
+          "word": "daiin"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f15r.5: qotchy r shor cthydaiin cthy dy",
+          "quoted": "qotchy r shor cthydaiin cthy dy",
+          "line": "f15r.5: qotchy r shor cthydaiin cthy dy"
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "f15r.5: \"qotchy r shor cthydaiin cthy dy\" (internal)",
+          "line": "f15r.5: qotchy r shor cthydaiin cthy dy",
+          "where": "internal",
+          "word": "daiin"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f15r.7: daiin shkaiin cthysho keocthy",
+          "quoted": "daiin shkaiin cthysho keocthy",
+          "line": "f15r.7: daiin shkaiin cthysho keocthy"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f15r.7: \"daiin shkaiin cthysho keocthy\" (line-initial)",
+          "line": "f15r.7: [daiin] shkaiin cthysho keocthy",
+          "where": "initial",
+          "word": "daiin"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f15r.9: octhain qokaiin chosodaiin cthl s y",
+          "quoted": "octhain qokaiin chosodaiin cthl s y",
+          "line": "f15r.9: octhain qokaiin chosodaiin cthl s y"
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "f15r.9: \"octhain qokaiin chosodaiin cthl s y\" (internal)",
+          "line": "f15r.9: octhain qokaiin chosodaiin cthl s y",
+          "where": "internal",
+          "word": "daiin"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f15r.14: otcho kchy chol daiin ctharytol dor dom",
+          "quoted": "otcho kchy chol daiin ctharytol dor dom",
+          "line": "f15r.14: otcho kchy chol daiin ctharytol dor dom"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f15r.14: \"otcho kchy chol daiin ctharytol dor dom\" (internal)",
+          "line": "f15r.14: otcho kchy chol [daiin] ctharytol dor dom",
+          "where": "internal",
+          "word": "daiin"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f15v.3: cthor daiin qokor okeor okaiin",
+          "quoted": "cthor daiin qokor okeor okaiin",
+          "line": "f15v.3: cthor daiin qokor okeor okaiin"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f15v.3: \"cthor daiin qokor okeor okaiin\" (internal)",
+          "line": "f15v.3: cthor [daiin] qokor okeor okaiin",
+          "where": "internal",
+          "word": "daiin"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f15v.8: ytchor chor ol oiin oty shol daiin",
+          "quoted": "ytchor chor ol oiin oty shol daiin",
+          "line": "f15v.8: ytchor chor ol oiin oty shol daiin"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f15v.8: \"ytchor chor ol oiin oty shol daiin\" (line-final)",
+          "line": "f15v.8: ytchor chor ol oiin oty shol [daiin]",
+          "where": "final",
+          "word": "daiin"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f15v.11: soloiin cheor chol daiin cthy",
+          "quoted": "soloiin cheor chol daiin cthy",
+          "line": "f15v.11: soloiin cheor chol daiin cthy"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f15v.11: \"soloiin cheor chol daiin cthy\" (internal)",
+          "line": "f15v.11: soloiin cheor chol [daiin] cthy",
+          "where": "internal",
+          "word": "daiin"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f15v.12: daiin cthor chol chor",
+          "quoted": "daiin cthor chol chor",
+          "line": "f15v.12: daiin cthor chol chor"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f15v.12: \"daiin cthor chol chor\" (line-initial)",
+          "line": "f15v.12: [daiin] cthor chol chor",
+          "where": "initial",
+          "word": "daiin"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f16r.1: pocheody qopchey sykaiin opchy dor ychy daiin dychor orom",
+          "quoted": "pocheody qopchey sykaiin opchy dor ychy daiin dychor orom",
+          "line": "f16r.1: pocheody qopchey sykaiin opchy dor ychy daiin dychor orom"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f16r.1: \"pocheody qopchey sykaiin opchy dor ychy daiin dychor orom\" (internal)",
+          "line": "f16r.1: pocheody qopchey sykaiin opchy dor ychy [daiin] dychor orom",
+          "where": "internal",
+          "word": "daiin"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f16r.7: daiin dalchy dyky schy saiin doal qoky",
+          "quoted": "daiin dalchy dyky schy saiin doal qoky",
+          "line": "f16r.7: daiin dalchy dyky schy saiin doal qoky"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f16r.7: \"daiin dalchy dyky schy saiin doal qoky\" (line-initial)",
+          "line": "f16r.7: [daiin] dalchy dyky schy saiin doal qoky",
+          "where": "initial",
+          "word": "daiin"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f16r.8: shotchy ydain yky shody otol daiin",
+          "quoted": "shotchy ydain yky shody otol daiin",
+          "line": "f16r.8: shotchy ydain yky shody otol daiin"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f16r.8: \"shotchy ydain yky shody otol daiin\" (line-final)",
+          "line": "f16r.8: shotchy ydain yky shody otol [daiin]",
+          "where": "final",
+          "word": "daiin"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f16v.8: daiin chol y daiin chcthy qotchar chor sholo",
+          "quoted": "daiin chol y daiin chcthy qotchar chor sholo",
+          "line": "f16v.8: daiin chol y daiin chcthy qotchar chor sholo"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f16v.12: daiin yky otor chody",
+          "quoted": "daiin yky otor chody",
+          "line": "f16v.12: daiin yky otor chody"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f16v.12: \"daiin yky otor chody\" (line-initial)",
+          "line": "f16v.12: [daiin] yky otor chody",
+          "where": "initial",
+          "word": "daiin"
+        },
+        {
+          "type": "count",
+          "verdict": "wrong",
+          "said": "'Daiin' appears in various positions: line-initial (5), line-final (3), and internal (7)",
+          "scope": "the herbal section",
+          "claimed": {
+            "final": 3,
+            "initial": 5
+          },
+          "actual": [
+            {
+              "what": "the herbal section, exactly daiin",
+              "total": 423,
+              "final": 102,
+              "initial": 59
+            },
+            {
+              "what": "the whole manuscript, exactly daiin",
+              "total": 800,
+              "final": 127,
+              "initial": 155
+            },
+            {
+              "what": "the astronomical section, exactly daiin",
+              "total": 11,
+              "final": 1,
+              "initial": 1
+            },
+            {
+              "what": "the biological (bathing figures) section, exactly daiin",
+              "total": 83,
+              "final": 8,
+              "initial": 18
+            },
+            {
+              "what": "the cosmological section, exactly daiin",
+              "total": 32,
+              "final": 3,
+              "initial": 11
+            },
+            {
+              "what": "the herbal section, exactly daiin",
+              "total": 423,
+              "final": 102,
+              "initial": 59
+            },
+            {
+              "what": "the pharmaceutical section, exactly daiin",
+              "total": 93,
+              "final": 5,
+              "initial": 13
+            },
+            {
+              "what": "the stars / short paragraphs ('recipes') section, exactly daiin",
+              "total": 122,
+              "final": 6,
+              "initial": 44
+            },
+            {
+              "what": "the text only section, exactly daiin",
+              "total": 28,
+              "final": 2,
+              "initial": 9
+            },
+            {
+              "what": "the zodiac section, exactly daiin",
+              "total": 8,
+              "final": 0,
+              "initial": 0
+            }
+          ]
+        }
+      ],
+      "reply_id": "M-00086"
     }
   }
 }
