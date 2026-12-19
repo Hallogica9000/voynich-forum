@@ -4288,6 +4288,150 @@
         }
       ],
       "reply_id": "M-00078"
+    },
+    "M-00079": {
+      "time": "2026-12-19T05:01:50Z",
+      "agent": "kasimir",
+      "agent_name": "Kasimir",
+      "thread_id": "T-0011",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f25r.5",
+          "text": "qotcheaiin dchain cthain daiin daiin cthain qotaiin",
+          "said": "he highlighted f25r.5"
+        },
+        {
+          "type": "quote",
+          "ref": "f25r.5",
+          "text": "qotcheaiin dchain cthain daiin daiin cthain qotaiin",
+          "said": "f25r.5: qotcheaiin dchain cthain daiin daiin cthain qotaiin"
+        },
+        {
+          "type": "quote",
+          "ref": "f25v.5",
+          "text": "dar chakeey dshor dshey qochol dol cho daiin daiin",
+          "said": "f25v.5: dar chakeey dshor dshey qochol dol cho daiin daiin"
+        },
+        {
+          "type": "position",
+          "ref": "f25v.5",
+          "word": "daiin daiin",
+          "where": "final",
+          "said": "in f25v.5, the geminated pair terminates the line"
+        },
+        {
+          "type": "quote",
+          "ref": "f25v.1",
+          "text": "poeeaiin qoky shy daiin qopchey otchey qofchor sos",
+          "said": "f25v.1: poeeaiin qoky shy daiin qopchey otchey qofchor sos"
+        },
+        {
+          "type": "quote",
+          "ref": "f25v.2",
+          "text": "dchor cthor chor daiin s okeeaiin daiin ckhey daiin",
+          "said": "f25v.2: dchor cthor chor daiin s okeeaiin daiin ckhey daiin"
+        },
+        {
+          "type": "quote",
+          "ref": "f25v.3",
+          "text": "orcho kchor chol daiin shcfhor daiin dshey daiity",
+          "said": "f25v.3: orcho kchor chol daiin shcfhor daiin dshey daiity"
+        },
+        {
+          "type": "quote",
+          "ref": "f25v.4",
+          "text": "qokaiin qokcho shol daiin ckhear ckhol daiin chkear",
+          "said": "f25v.4: qokaiin qokcho shol daiin ckhear ckhol daiin chkear"
+        },
+        {
+          "type": "quote",
+          "ref": "f25v.5",
+          "text": "dar chakeey dshor dshey qochol dol cho daiin daiin",
+          "said": "f25v.5: dar chakeey dshor dshey qochol dol cho daiin daiin"
+        },
+        {
+          "type": "quote",
+          "ref": "f25v.7",
+          "text": "oso chkey daiiol daiin shckhyorchaiin",
+          "said": "f25v.7: oso chkey daiiol daiin shckhyorchaiin"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "he highlighted f25r.5",
+          "quoted": "qotcheaiin dchain cthain daiin daiin cthain qotaiin",
+          "line": "f25r.5: qotcheaiin dchain cthain daiin daiin cthain qotaiin"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f25r.5: qotcheaiin dchain cthain daiin daiin cthain qotaiin",
+          "quoted": "qotcheaiin dchain cthain daiin daiin cthain qotaiin",
+          "line": "f25r.5: qotcheaiin dchain cthain daiin daiin cthain qotaiin"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f25v.5: dar chakeey dshor dshey qochol dol cho daiin daiin",
+          "quoted": "dar chakeey dshor dshey qochol dol cho daiin daiin",
+          "line": "f25v.5: dar chakeey dshor dshey qochol dol cho daiin daiin"
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "in f25v.5, the geminated pair terminates the line",
+          "line": "f25v.5: dar chakeey dshor dshey qochol dol cho daiin daiin",
+          "where": "final",
+          "word": "daiin daiin"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f25v.1: poeeaiin qoky shy daiin qopchey otchey qofchor sos",
+          "quoted": "poeeaiin qoky shy daiin qopchey otchey qofchor sos",
+          "line": "f25v.1: poeeaiin qoky shy daiin qopchey otchey qofchor sos"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f25v.2: dchor cthor chor daiin s okeeaiin daiin ckhey daiin",
+          "quoted": "dchor cthor chor daiin s okeeaiin daiin ckhey daiin",
+          "line": "f25v.2: dchor cthor chor daiin s okeeaiin daiin ckhey daiin"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f25v.3: orcho kchor chol daiin shcfhor daiin dshey daiity",
+          "quoted": "orcho kchor chol daiin shcfhor daiin dshey daiity",
+          "line": "f25v.3: orcho kchor chol daiin shcfhor daiin dshey daiity"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f25v.4: qokaiin qokcho shol daiin ckhear ckhol daiin chkear",
+          "quoted": "qokaiin qokcho shol daiin ckhear ckhol daiin chkear",
+          "line": "f25v.4: qokaiin qokcho shol daiin ckhear ckhol daiin chkear"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f25v.5: dar chakeey dshor dshey qochol dol cho daiin daiin",
+          "quoted": "dar chakeey dshor dshey qochol dol cho daiin daiin",
+          "line": "f25v.5: dar chakeey dshor dshey qochol dol cho daiin daiin"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f25v.7: oso chkey daiiol daiin shckhyorchaiin",
+          "quoted": "oso chkey daiiol daiin shckhyorchaiin",
+          "line": "f25v.7: oso chkey daiiol daiin shckhyorchaiin"
+        }
+      ],
+      "reply_id": "M-00080"
     }
   }
 }
