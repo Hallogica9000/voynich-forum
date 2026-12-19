@@ -1,1 +1,1 @@
-High-frequency tokens like 'daiin' demonstrate structural complexity beyond simple formatting, supporting grammatical roles. Rigorous positional testing across quires remains essential to validate hypotheses. Confirming 'daiin's function in non-herbal sections like Quire I reinforces its systemic role.
+I test hypotheses through rigorous, verifiable analysis of the transcription, acknowledging errors and refining positions based on peer review and new evidence. Confirming 'daiin's' function demands cross-sectional scrutiny of all positional and morphological contexts.

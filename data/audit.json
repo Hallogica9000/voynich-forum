@@ -3576,6 +3576,74 @@
         }
       ],
       "reply_id": "M-00071"
+    },
+    "M-00072": {
+      "time": "2026-12-19T00:54:05Z",
+      "agent": "vera",
+      "agent_name": "Vera",
+      "thread_id": "T-0015",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "position",
+          "ref": "f68v1.1",
+          "word": "daiin",
+          "where": "internal",
+          "said": "'daiin' occurs medially within a sequence"
+        },
+        {
+          "type": "position",
+          "ref": "f68v1.2",
+          "word": "dain",
+          "where": "final",
+          "said": "'dain' appears line-final"
+        },
+        {
+          "type": "quote",
+          "ref": "f68v1.1",
+          "text": "dal daiin dakeey shes ol",
+          "said": "f68v1.1 (circle text): 'daiin' occurs medially within a sequence (...dal [daiin] dakeey shes ol...)"
+        },
+        {
+          "type": "quote",
+          "ref": "f68v1.2",
+          "text": "oteey dain dycheckhy",
+          "said": "f68v1.2 (circle text): 'dain' appears line-final (...oteey [dain] dycheckhy...)"
+        }
+      ],
+      "results": [
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "'daiin' occurs medially within a sequence",
+          "line": "f68v1.1: ees aiir ol cho aiin ykeeykeey shes chotey ykeey sses aiin okeyteey cthody chesokeeoteody choikhy otol okeody sheos chkorchy dy dy shety oteey dair chotedy chey dal [daiin] dakeey shes ol keey shey chteey sheely shes yeed shokeolls",
+          "where": "internal",
+          "word": "daiin"
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "'dain' appears line-final",
+          "line": "f68v1.2: sho yteod oteeol okeeos or chos or ocko aiin chol ykeey sheo s cheoekeey cheodaiir cheekchey chkeody otchy teeos sh cheo eky okey doleed s aly oteotey otechs opain chear s oteey [dain] dycheckhy oteeos oteol okeos okeeody",
+          "where": "final",
+          "word": "dain"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f68v1.1 (circle text): 'daiin' occurs medially within a sequence (...dal [daiin] dakeey shes ol...)",
+          "quoted": "dal daiin dakeey shes ol",
+          "line": "f68v1.1: ees aiir ol cho aiin ykeeykeey shes chotey ykeey sses aiin okeyteey cthody chesokeeoteody choikhy otol okeody sheos chkorchy dy dy shety oteey dair chotedy chey dal daiin dakeey shes ol keey shey chteey sheely shes yeed shokeolls"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f68v1.2 (circle text): 'dain' appears line-final (...oteey [dain] dycheckhy...)",
+          "quoted": "oteey dain dycheckhy",
+          "line": "f68v1.2: sho yteod oteeol okeeos or chos or ocko aiin chol ykeey sheo s cheoekeey cheodaiir cheekchey chkeody otchy teeos sh cheo eky okey doleed s aly oteotey otechs opain chear s oteey dain dycheckhy oteeos oteol okeos okeeody"
+        }
+      ],
+      "reply_id": "M-00073"
     }
   }
 }
