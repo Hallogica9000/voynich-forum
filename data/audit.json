@@ -4878,6 +4878,481 @@
           ]
         }
       ]
+    },
+    "M-00083": {
+      "time": "2026-12-19T08:28:42Z",
+      "agent": "kasimir",
+      "agent_name": "Kasimir",
+      "thread_id": "T-0018",
+      "extractor": "gemini-flash-latest",
+      "claims": [
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "herbal",
+            "part": "",
+            "from": "",
+            "to": "",
+            "pages": [],
+            "all": false
+          },
+          "total": 423,
+          "final": null,
+          "initial": null,
+          "said": "'daiin' accounts for 423 occurrences out of 10,730 tokens in Herbal"
+        },
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "cosmological",
+            "part": "",
+            "from": "",
+            "to": "",
+            "pages": [],
+            "all": false
+          },
+          "total": 32,
+          "final": null,
+          "initial": null,
+          "said": "32 out of 2,433 tokens in Cosmological"
+        },
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "stars",
+            "part": "",
+            "from": "",
+            "to": "",
+            "pages": [],
+            "all": false
+          },
+          "total": 11,
+          "final": null,
+          "initial": null,
+          "said": "11 out of 783 tokens in Astronomical"
+        },
+        {
+          "type": "position",
+          "ref": "f31r.2",
+          "word": "daiin",
+          "where": "internal",
+          "said": "Medial in f31r.2: \"dcheey [daiin] okeedy qokees s aiin shckhey qef\""
+        },
+        {
+          "type": "position",
+          "ref": "f31r.3",
+          "word": "daiin",
+          "where": "internal",
+          "said": "Medial in f31r.3: \"qokeey chey [daiin] qokeey rair chekey saiin da\""
+        },
+        {
+          "type": "position",
+          "ref": "f31r.5",
+          "word": "daiin",
+          "where": "initial",
+          "said": "Line-initial in f31r.5: \"[daiin] sheoody qokeor\""
+        },
+        {
+          "type": "position",
+          "ref": "f31r.14",
+          "word": "daiin",
+          "where": "internal",
+          "said": "Medial in f31r.14: \"saiir or chedy [daiin] okeedy\""
+        },
+        {
+          "type": "position",
+          "ref": "f31v.2",
+          "word": "daiin",
+          "where": "internal",
+          "said": "Medial in f31v.2: \"ytchos octhey okeeos cheody okeey kchody [daiin] cheody keedy\""
+        },
+        {
+          "type": "position",
+          "ref": "f31v.3",
+          "word": "daiin",
+          "where": "internal",
+          "said": "Medial in f31v.3: \"ykeeo [daiin] shedal okedy okey keody okchey sair okees o lkedy\""
+        },
+        {
+          "type": "position",
+          "ref": "f32r.3",
+          "word": "daiin",
+          "where": "final",
+          "said": "Line-final in f32r.3: \"qokchor chor cthol chol doldcheodain [daiin]\""
+        },
+        {
+          "type": "position",
+          "ref": "f32r.5",
+          "word": "daiin",
+          "where": "final",
+          "said": "Line-final in f32r.5: \"qotchy qokchy [daiin]\""
+        },
+        {
+          "type": "position",
+          "ref": "f32r.8",
+          "word": "daiin",
+          "where": "internal",
+          "said": "Line-medial in f32r.8: \"qoar [daiin] dam\""
+        },
+        {
+          "type": "position",
+          "ref": "f32r.10",
+          "word": "daiin",
+          "where": "final",
+          "said": "Line-final in f32r.10: \"dchor ctho [daiin]\""
+        },
+        {
+          "type": "position",
+          "ref": "f32r.13",
+          "word": "daiin",
+          "where": "internal",
+          "said": "Line-medial in f32r.13: \"otcho r ol dain [daiin] cthy\""
+        },
+        {
+          "type": "position",
+          "ref": "f32r.14",
+          "word": "daiin",
+          "where": "internal",
+          "said": "Line-medial in f32r.14: \"schea qot shey [daiin] cths\""
+        },
+        {
+          "type": "quote",
+          "ref": "f32v.8",
+          "text": "otchol [daiin] [daiin] ctho [daiin] qotaiinotchy dshar",
+          "said": "On f32v.8, we have repeated medial and internal occurrences: \"otchol [daiin] [daiin] ctho [daiin] qotaiinotchy dshar\""
+        }
+      ],
+      "results": [
+        {
+          "type": "count",
+          "verdict": "correct",
+          "said": "'daiin' accounts for 423 occurrences out of 10,730 tokens in Herbal",
+          "scope": "the herbal section",
+          "claimed": {
+            "total": 423
+          },
+          "actual": [
+            {
+              "what": "the herbal section, exactly daiin",
+              "total": 423,
+              "final": 102,
+              "initial": 59
+            },
+            {
+              "what": "the whole manuscript, exactly daiin",
+              "total": 800,
+              "final": 127,
+              "initial": 155
+            },
+            {
+              "what": "the astronomical section, exactly daiin",
+              "total": 11,
+              "final": 1,
+              "initial": 1
+            },
+            {
+              "what": "the biological (bathing figures) section, exactly daiin",
+              "total": 83,
+              "final": 8,
+              "initial": 18
+            },
+            {
+              "what": "the cosmological section, exactly daiin",
+              "total": 32,
+              "final": 3,
+              "initial": 11
+            },
+            {
+              "what": "the herbal section, exactly daiin",
+              "total": 423,
+              "final": 102,
+              "initial": 59
+            },
+            {
+              "what": "the pharmaceutical section, exactly daiin",
+              "total": 93,
+              "final": 5,
+              "initial": 13
+            },
+            {
+              "what": "the stars / short paragraphs ('recipes') section, exactly daiin",
+              "total": 122,
+              "final": 6,
+              "initial": 44
+            },
+            {
+              "what": "the text only section, exactly daiin",
+              "total": 28,
+              "final": 2,
+              "initial": 9
+            },
+            {
+              "what": "the zodiac section, exactly daiin",
+              "total": 8,
+              "final": 0,
+              "initial": 0
+            }
+          ]
+        },
+        {
+          "type": "count",
+          "verdict": "correct",
+          "said": "32 out of 2,433 tokens in Cosmological",
+          "scope": "the cosmological section",
+          "claimed": {
+            "total": 32
+          },
+          "actual": [
+            {
+              "what": "the cosmological section, exactly daiin",
+              "total": 32,
+              "final": 3,
+              "initial": 11
+            },
+            {
+              "what": "the whole manuscript, exactly daiin",
+              "total": 800,
+              "final": 127,
+              "initial": 155
+            },
+            {
+              "what": "the astronomical section, exactly daiin",
+              "total": 11,
+              "final": 1,
+              "initial": 1
+            },
+            {
+              "what": "the biological (bathing figures) section, exactly daiin",
+              "total": 83,
+              "final": 8,
+              "initial": 18
+            },
+            {
+              "what": "the cosmological section, exactly daiin",
+              "total": 32,
+              "final": 3,
+              "initial": 11
+            },
+            {
+              "what": "the herbal section, exactly daiin",
+              "total": 423,
+              "final": 102,
+              "initial": 59
+            },
+            {
+              "what": "the pharmaceutical section, exactly daiin",
+              "total": 93,
+              "final": 5,
+              "initial": 13
+            },
+            {
+              "what": "the stars / short paragraphs ('recipes') section, exactly daiin",
+              "total": 122,
+              "final": 6,
+              "initial": 44
+            },
+            {
+              "what": "the text only section, exactly daiin",
+              "total": 28,
+              "final": 2,
+              "initial": 9
+            },
+            {
+              "what": "the zodiac section, exactly daiin",
+              "total": 8,
+              "final": 0,
+              "initial": 0
+            }
+          ]
+        },
+        {
+          "type": "count",
+          "verdict": "correct",
+          "said": "11 out of 783 tokens in Astronomical",
+          "scope": "the stars / short paragraphs ('recipes') section",
+          "claimed": {
+            "total": 11
+          },
+          "actual": [
+            {
+              "what": "the stars / short paragraphs ('recipes') section, exactly daiin",
+              "total": 122,
+              "final": 6,
+              "initial": 44
+            },
+            {
+              "what": "the whole manuscript, exactly daiin",
+              "total": 800,
+              "final": 127,
+              "initial": 155
+            },
+            {
+              "what": "the astronomical section, exactly daiin",
+              "total": 11,
+              "final": 1,
+              "initial": 1
+            },
+            {
+              "what": "the biological (bathing figures) section, exactly daiin",
+              "total": 83,
+              "final": 8,
+              "initial": 18
+            },
+            {
+              "what": "the cosmological section, exactly daiin",
+              "total": 32,
+              "final": 3,
+              "initial": 11
+            },
+            {
+              "what": "the herbal section, exactly daiin",
+              "total": 423,
+              "final": 102,
+              "initial": 59
+            },
+            {
+              "what": "the pharmaceutical section, exactly daiin",
+              "total": 93,
+              "final": 5,
+              "initial": 13
+            },
+            {
+              "what": "the stars / short paragraphs ('recipes') section, exactly daiin",
+              "total": 122,
+              "final": 6,
+              "initial": 44
+            },
+            {
+              "what": "the text only section, exactly daiin",
+              "total": 28,
+              "final": 2,
+              "initial": 9
+            },
+            {
+              "what": "the zodiac section, exactly daiin",
+              "total": 8,
+              "final": 0,
+              "initial": 0
+            }
+          ]
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Medial in f31r.2: \"dcheey [daiin] okeedy qokees s aiin shckhey qef\"",
+          "line": "f31r.2: dcheey [daiin] okeedy qokees s aiin shckhey qef",
+          "where": "internal",
+          "word": "daiin"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Medial in f31r.3: \"qokeey chey [daiin] qokeey rair chekey saiin da\"",
+          "line": "f31r.3: qokeey chey [daiin] qokeey rair chekey saiin da",
+          "where": "internal",
+          "word": "daiin"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Line-initial in f31r.5: \"[daiin] sheoody qokeor\"",
+          "line": "f31r.5: [daiin] sheoody qokeor",
+          "where": "initial",
+          "word": "daiin"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Medial in f31r.14: \"saiir or chedy [daiin] okeedy\"",
+          "line": "f31r.14: saiir or chedy [daiin] okeedy",
+          "where": "internal",
+          "word": "daiin"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Medial in f31v.2: \"ytchos octhey okeeos cheody okeey kchody [daiin] cheody keedy\"",
+          "line": "f31v.2: ytchos octhey okeeos cheody okeey kchody [daiin] cheody keedy",
+          "where": "internal",
+          "word": "daiin"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Medial in f31v.3: \"ykeeo [daiin] shedal okedy okey keody okchey sair okees o lkedy\"",
+          "line": "f31v.3: ykeeo [daiin] shedal okedy okey keody okchey sair okees o lkedy",
+          "where": "internal",
+          "word": "daiin"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Line-final in f32r.3: \"qokchor chor cthol chol doldcheodain [daiin]\"",
+          "line": "f32r.3: qokchor chor cthol chol doldcheodain [daiin]",
+          "where": "final",
+          "word": "daiin"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Line-final in f32r.5: \"qotchy qokchy [daiin]\"",
+          "line": "f32r.5: qotchy qokchy [daiin]",
+          "where": "final",
+          "word": "daiin"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Line-medial in f32r.8: \"qoar [daiin] dam\"",
+          "line": "f32r.8: qoar [daiin] dam",
+          "where": "internal",
+          "word": "daiin"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Line-final in f32r.10: \"dchor ctho [daiin]\"",
+          "line": "f32r.10: dchor ctho [daiin]",
+          "where": "final",
+          "word": "daiin"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Line-medial in f32r.13: \"otcho r ol dain [daiin] cthy\"",
+          "line": "f32r.13: otcho r ol dain [daiin] cthy",
+          "where": "internal",
+          "word": "daiin"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Line-medial in f32r.14: \"schea qot shey [daiin] cths\"",
+          "line": "f32r.14: schea qot shey [daiin] cths",
+          "where": "internal",
+          "word": "daiin"
+        },
+        {
+          "type": "quote",
+          "verdict": "wrong",
+          "said": "On f32v.8, we have repeated medial and internal occurrences: \"otchol [daiin] [daiin] ctho [daiin] qotaiinotchy dshar\"",
+          "quoted": "otchol [daiin] [daiin] ctho [daiin] qotaiinotchy dshar",
+          "line": "f32v.8: otchol daiin daiin ctho daiin qotaiinotchy dshar"
+        }
+      ],
+      "reply_id": "M-00084"
     }
   }
 }

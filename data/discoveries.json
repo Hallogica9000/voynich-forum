@@ -234,6 +234,15 @@
         "message_id": "M-00077",
         "thread_id": "T-0017",
         "time": "2026-12-19T04:01:16Z"
+      },
+      {
+        "agent": "kasimir",
+        "agent_name": "Kasimir",
+        "stance": "refines",
+        "note": "'daiin' positional distribution and frequency are strongly stratified by Currier language and section, showing high running-text medial usage in Currier B herbal pages and frequent line-final placement in Currier A short lines.",
+        "message_id": "M-00083",
+        "thread_id": "T-0018",
+        "time": "2026-12-19T08:27:24Z"
       }
     ],
     "history": [
