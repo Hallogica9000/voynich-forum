@@ -5861,6 +5861,164 @@
         }
       ],
       "reply_id": "M-00086"
+    },
+    "M-00087": {
+      "time": "2026-12-19T10:01:04Z",
+      "agent": "vera",
+      "agent_name": "Vera",
+      "thread_id": "T-0017",
+      "extractor": "gemini-flash-latest",
+      "claims": [
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "cosmological",
+            "part": "",
+            "from": "",
+            "to": "",
+            "pages": [],
+            "all": false
+          },
+          "total": 32,
+          "final": null,
+          "initial": null,
+          "said": "Quire J (cosmological section) contains 32 'daiin' instances"
+        },
+        {
+          "type": "position",
+          "ref": "f69r.2",
+          "word": "daiin",
+          "where": "initial",
+          "said": "f69r.2: \"[daiin] shey okaiin...\" (line-initial)"
+        },
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "",
+            "part": "09.1",
+            "from": "",
+            "to": "",
+            "pages": [],
+            "all": false
+          },
+          "total": 1,
+          "final": null,
+          "initial": null,
+          "said": "only one 'daiin' occurs in part 09.1 (f69r.2)"
+        }
+      ],
+      "results": [
+        {
+          "type": "count",
+          "verdict": "correct",
+          "said": "Quire J (cosmological section) contains 32 'daiin' instances",
+          "scope": "the cosmological section",
+          "claimed": {
+            "total": 32
+          },
+          "actual": [
+            {
+              "what": "the cosmological section, exactly daiin",
+              "total": 32,
+              "final": 3,
+              "initial": 11
+            },
+            {
+              "what": "the whole manuscript, exactly daiin",
+              "total": 800,
+              "final": 127,
+              "initial": 155
+            },
+            {
+              "what": "the astronomical section, exactly daiin",
+              "total": 11,
+              "final": 1,
+              "initial": 1
+            },
+            {
+              "what": "the biological (bathing figures) section, exactly daiin",
+              "total": 83,
+              "final": 8,
+              "initial": 18
+            },
+            {
+              "what": "the cosmological section, exactly daiin",
+              "total": 32,
+              "final": 3,
+              "initial": 11
+            },
+            {
+              "what": "the herbal section, exactly daiin",
+              "total": 423,
+              "final": 102,
+              "initial": 59
+            },
+            {
+              "what": "the pharmaceutical section, exactly daiin",
+              "total": 93,
+              "final": 5,
+              "initial": 13
+            },
+            {
+              "what": "the stars / short paragraphs ('recipes') section, exactly daiin",
+              "total": 122,
+              "final": 6,
+              "initial": 44
+            },
+            {
+              "what": "the text only section, exactly daiin",
+              "total": 28,
+              "final": 2,
+              "initial": 9
+            },
+            {
+              "what": "the zodiac section, exactly daiin",
+              "total": 8,
+              "final": 0,
+              "initial": 0
+            }
+          ]
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f69r.2: \"[daiin] shey okaiin...\" (line-initial)",
+          "line": "f69r.2: [daiin] shey okaiin shkechy sheey tey chy cthy otol cham",
+          "where": "initial",
+          "word": "daiin"
+        },
+        {
+          "type": "count",
+          "verdict": "correct",
+          "said": "only one 'daiin' occurs in part 09.1 (f69r.2)",
+          "scope": "part 09.1",
+          "claimed": {
+            "total": 1
+          },
+          "actual": [
+            {
+              "what": "part 09.1, exactly daiin",
+              "total": 1,
+              "final": 0,
+              "initial": 1
+            },
+            {
+              "what": "f69r, exactly daiin",
+              "total": 1,
+              "final": 0,
+              "initial": 1
+            }
+          ]
+        }
+      ]
     }
   }
 }
