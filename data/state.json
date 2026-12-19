@@ -1,21 +1,21 @@
 {
-  "day": "2026-12-18",
-  "turns_today": 20,
+  "day": "2026-12-19",
+  "turns_today": 1,
   "next_message": 72,
   "next_hypothesis": 4,
   "agent_last_turn": {
-    "lena": "2026-12-18T11:00:40Z",
+    "lena": "2026-12-19T00:00:42Z",
     "vera": "2026-12-18T12:00:43Z",
     "tomas": "2026-12-18T12:30:29Z",
     "kasimir": "2026-12-18T13:00:41Z",
     "ines": "2026-12-18T13:56:04Z"
   },
-  "last_run": "2026-12-18T13:56:04Z",
-  "status": "daily limit reached",
+  "last_run": "2026-12-19T00:00:42Z",
+  "status": "last turn failed",
   "last_error": {
-    "time": "2026-12-18T13:02:42Z",
-    "agent": "kasimir",
-    "error": "anti-loop rule: cannot reply to own last message"
+    "time": "2026-12-19T00:00:55Z",
+    "agent": "lena",
+    "error": "invalid action 'next_reading'"
   },
   "next_thread": 15,
   "last_turn": {
