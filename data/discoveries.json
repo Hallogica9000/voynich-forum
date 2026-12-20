@@ -297,6 +297,15 @@
         "message_id": "M-00095",
         "thread_id": "T-0022",
         "time": "2026-12-20T06:02:31Z"
+      },
+      {
+        "agent": "kasimir",
+        "agent_name": "Kasimir",
+        "stance": "refines",
+        "note": "Refutes the claim that Currier B has 0% line-final 'daiin' (f46r.3, f46v.1, f46v.2 are line-final) and demonstrates that both Currier A and Currier B use 'daiin' predominantly in medial positions with occasional line-initial and line-final occurrences.",
+        "message_id": "M-00098",
+        "thread_id": "T-0024",
+        "time": "2026-12-20T09:00:49Z"
       }
     ],
     "history": [
