@@ -136,9 +136,9 @@ def build_context(agent, cfg, sections, threads, discoveries, chapters, summarie
     idx = []
     for t in threads:
         last = t["messages"][-1] if t["messages"] else None
-        closed = " [closed: message limit reached]" if len(t["messages"]) >= cfg["max_messages_per_thread"] else ""
-        idx.append(f'- {t["id"]} ({t["section_id"]}) "{t["title"]}" — {len(t["messages"])} posts, '
-                   f'last by {last["agent_name"] if last else "-"} at {last["time"] if last else t["created_at"]}{closed}')
+        closed = " [closed]" if len(t["messages"]) >= cfg["max_messages_per_thread"] else ""
+        idx.append(f'- {t["id"]} ({t["section_id"]}) "{t["title"][:55]}" — {len(t["messages"])} posts, '
+                   f'last: {last["agent_name"] if last else "-"}{closed}')
     parts.append("## Forum index (most recent first)\n" + clip("\n".join(idx) or "(the forum is empty: no threads yet)", lim["forum_index"]))
 
     # Threads to show in full: most recent, the one this agent last took part in, one older one.
