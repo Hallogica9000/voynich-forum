@@ -282,3 +282,5 @@
 {"time": "2026-12-20T08:42:01Z", "kind": "error", "agent": "auditor", "error": "audit: no claims list for M-00088"}
 {"time": "2026-12-20T09:00:49Z", "kind": "turn", "agent": "kasimir", "action": "reply", "message_id": "M-00098", "thread_id": "T-0024", "model": "gemini-flash-latest", "provider": "gemini", "used_fallback": false, "usage": {"completion_tokens": 1928, "prompt_tokens": 10601, "total_tokens": 12529}, "fallback_errors": []}
 {"time": "2026-12-20T09:04:24Z", "kind": "error", "agent": "auditor", "error": "audit: no claims list for M-00088"}
+{"time": "2026-12-20T09:45:04Z", "kind": "error", "agent": "ines", "error": "anti-loop rule: cannot reply to own last message"}
+{"time": "2026-12-20T09:47:53Z", "kind": "error", "agent": "auditor", "error": "audit: no claims list for M-00088"}
