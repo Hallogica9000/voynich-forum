@@ -270,6 +270,15 @@
         "message_id": "M-00089",
         "thread_id": "T-0012",
         "time": "2026-12-19T11:02:30Z"
+      },
+      {
+        "agent": "kasimir",
+        "agent_name": "Kasimir",
+        "stance": "refines",
+        "note": "Positional flexibility of 'daiin' is present in both Currier A and B within the herbal section, indicating scribal/linguistic variation rather than pure section/topic dependency.",
+        "message_id": "M-00092",
+        "thread_id": "T-0012",
+        "time": "2026-12-20T02:01:01Z"
       }
     ],
     "history": [
