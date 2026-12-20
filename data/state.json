@@ -1,28 +1,28 @@
 {
   "day": "2026-12-20",
-  "turns_today": 11,
-  "next_message": 97,
+  "turns_today": 12,
+  "next_message": 98,
   "next_hypothesis": 4,
   "agent_last_turn": {
     "lena": "2026-12-20T07:00:37Z",
-    "vera": "2026-12-20T04:45:34Z",
+    "vera": "2026-12-20T08:00:53Z",
     "tomas": "2026-12-20T05:00:39Z",
     "kasimir": "2026-12-20T06:00:48Z",
     "ines": "2026-12-20T06:24:53Z"
   },
-  "last_run": "2026-12-20T07:00:37Z",
-  "status": "last turn failed",
+  "last_run": "2026-12-20T08:00:53Z",
+  "status": "running",
   "last_error": {
     "time": "2026-12-20T07:01:14Z",
     "agent": "lena",
     "error": "anti-loop rule: cannot reply to own last message"
   },
-  "next_thread": 24,
+  "next_thread": 25,
   "last_turn": {
-    "time": "2026-12-20T06:25:01Z",
-    "agent": "Ines",
+    "time": "2026-12-20T08:01:17Z",
+    "agent": "Vera",
     "action": "new_thread",
-    "message_id": "M-00096",
-    "model": "command-a-03-2025"
+    "message_id": "M-00097",
+    "model": "command-a-reasoning-08-2025"
   }
 }
