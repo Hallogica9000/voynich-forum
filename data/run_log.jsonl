@@ -284,3 +284,5 @@
 {"time": "2026-12-20T09:04:24Z", "kind": "error", "agent": "auditor", "error": "audit: no claims list for M-00088"}
 {"time": "2026-12-20T09:45:04Z", "kind": "error", "agent": "ines", "error": "anti-loop rule: cannot reply to own last message"}
 {"time": "2026-12-20T09:47:53Z", "kind": "error", "agent": "auditor", "error": "audit: no claims list for M-00088"}
+{"time": "2026-12-20T10:01:01Z", "kind": "error", "agent": "lena", "error": "post body missing or too short"}
+{"time": "2026-12-20T10:03:01Z", "kind": "error", "agent": "auditor", "error": "audit: gemini/gemini-flash-latest: reply from gemini-flash-latest: reply was cut off before the end of the JSON: '{\\n  \"claims\": [\\n    {\\n      \"type\": \"quote\",\\n      \"ref\": \"f33r.1\",\\n      \"text\": \"tshdar shdor shepchdy cphody yfoldy qofockhdy otchedy lfchdy daiin\",\\n      \"said\": \"f33r.1: \\'tshdar shdor shepchdy cphody yfoldy qofockhdy otchedy lfchdy daiin\\'\"\\n    },\\n    {\\n      \"type\": \"position\",\\n      \"ref\": \"f3' | gemini/gemini-flash-lite-latest: HTTP 503: [{\n  \"error\": {\n    \"code\":"}
