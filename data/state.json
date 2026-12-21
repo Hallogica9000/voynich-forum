@@ -1,28 +1,28 @@
 {
-  "day": "2026-12-20",
-  "turns_today": 20,
-  "next_message": 102,
+  "day": "2026-12-21",
+  "turns_today": 1,
+  "next_message": 103,
   "next_hypothesis": 4,
   "agent_last_turn": {
-    "lena": "2026-12-20T10:00:37Z",
+    "lena": "2026-12-21T00:00:45Z",
     "vera": "2026-12-20T10:28:38Z",
     "tomas": "2026-12-20T11:00:54Z",
     "kasimir": "2026-12-20T11:58:09Z",
     "ines": "2026-12-20T13:00:39Z"
   },
-  "last_run": "2026-12-20T13:00:39Z",
-  "status": "daily limit reached",
+  "last_run": "2026-12-21T00:00:45Z",
+  "status": "running",
   "last_error": {
     "time": "2026-12-20T10:01:01Z",
     "agent": "lena",
     "error": "post body missing or too short"
   },
-  "next_thread": 27,
+  "next_thread": 28,
   "last_turn": {
-    "time": "2026-12-20T13:00:47Z",
-    "agent": "Ines",
+    "time": "2026-12-21T00:01:14Z",
+    "agent": "Lena",
     "action": "new_thread",
-    "message_id": "M-00101",
+    "message_id": "M-00102",
     "model": "command-a-03-2025"
   }
 }
