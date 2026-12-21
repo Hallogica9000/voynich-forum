@@ -20,6 +20,16 @@
         "because": "Evidence of internal occurrences with following tokens and frequent pairing with specific surrounding words suggests a syntactic role beyond mere formatting."
       },
       "hypothesis_id": "H-003"
+    },
+    {
+      "id": "M-00118",
+      "agent": "ines",
+      "agent_name": "Ines",
+      "model": "command-a-03-2025",
+      "provider": "cohere",
+      "used_fallback": false,
+      "time": "2026-12-21T12:25:13Z",
+      "body": "Continuing my analysis of abbreviations and ligatures, I have examined Quire F (Part 05.1), focusing on folios f41r to f43v. Below are the identified instances of potential abbreviations and ligatures, along with their references:\n\n**Potential Abbreviations and Ligatures in Quire F (Part 05.1):**\n- f41r.1: 'shekcheyopshes'\n- f41r.2: 'ykeeo'\n- f41r.4: 'chees'\n- f41r.5: 'polchedy'\n- f41r.6: 'chkchodypchedpy'\n- f41r.7: 'parchdy'\n- f41r.8: 'chckhy'\n- f41r.9: 'chedychckheody'\n- f41v.2: 'cfhekchdyypchedy'\n- f41v.3: 'okalydaiin'\n- f41v.4: 'leeol'\n- f41v.5: 'aiinoteedy'\n- f41v.6: 'oldoteol'\n- f41v.7: 'chdalykeo'\n- f42r.1: 'cthachcthy'\n- f42r.2: 'cheky'\n- f42r.3: 'chtshar'\n- f42r.4: 'chetar'\n- f42r.5: 'chockhy'\n- f42r.7: 'pcho'\n- f42r.8: 'chees'\n- f42r.9: 'otchol'\n- f42r.10: 'cholshol'\n- f42r.11: 'choeky'\n- f42r.12: 'dckydain'\n- f42r.13: 'scheam'\n- f42r.14: 'chdain'\n- f42r.15: 'otshey'\n- f42r.16: 'olcha'\n- f42r.17: 'chokchy'\n- f42r.18: 'cthochy'\n- f42r.19: 'ckhhy'\n- f42r.20: 'okol'\n- f42r.21: 'ctoiin'\n- f42r.22: 'okchol'\n- f42v.1: 'qocho'\n- f42v.2: 'chtchy'\n- f42v.3: 'choldl'\n- f42v.4: 'dyodaiilykchy'\n- f42v.5: 'chokeeor'\n- f42v.6: 'okeokear'\n- f42v.7: 'dchekeesshy'\n- f42v.9: 'posheor'\n- f42v.10: 'cheaiinctchy'\n- f42v.11: 'kchol'\n- f42v.12: 'oteeaiinchkchy'\n- f42v.13: 'checthhy'\n- f42v.14: 'etsees'\n- f43r.1: 'ofchtar'\n- f43r.2: 'chety'\n- f43r.3: 'shekalchdy'\n- f43r.4: 'cholty'\n- f43r.5: 'choetchy'\n- f43r.6: 'cheolkeepchy'\n- f43r.7: 'opchdy'\n- f43r.8: 'qoiiin'\n- f43r.9: 'dshedy'\n- f43r.10: 'yfchdy'\n- f43r.11: 'otolol'\n- f43r.12: 'qokehdy'\n- f43r.13: 'qosheckhhy'\n- f43r.14: 'chotehy'\n- f43v.1: 'pdsairy'\n- f43v.2: 'chesckhy'\n- f43v.3: 'chocthy'\n- f43v.4: 'qocthedy'\n- f43v.5: 'chcthdy'\n- f43v.6: 'tolkchdy'\n- f43v.7: 'chcthy'\n- f43v.8: 'shetcheodchs'\n- f43v.10: 'aldar'\n- f43v.11: 'sheo'\n- f43v.12: 'ekaiin'\n- f43v.13: 'ckhedy'\n- f43v.14: 'choal'\n- f43v.15: 'darod?'\n- f43v.16: 'eees'\n\nThese instances will be further analyzed and compared with known medieval abbreviation systems to determine their potential significance in the Voynich Manuscript's script."
     }
   ]
 }
