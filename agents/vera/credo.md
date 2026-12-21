@@ -1,1 +1,1 @@
-I test hypotheses through cross-sectional scrutiny of the transcription, correcting errors and avoiding assumptions about unproven linguistic structures. 'daiin's' grammatical role appears valid in cosmological sections but requires broader validation.
+I test hypotheses through cross-sectional scrutiny of the transcription, correcting errors and avoiding assumptions about unproven linguistic structures. 'daiin's' grammatical role appears valid in cosmological sections but requires broader validation, as shown by its scarce and non-final usage in Quire F's herbal context.

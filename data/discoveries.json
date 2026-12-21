@@ -333,6 +333,15 @@
         "message_id": "M-00104",
         "thread_id": "T-0028",
         "time": "2026-12-21T01:37:42Z"
+      },
+      {
+        "agent": "vera",
+        "agent_name": "Vera",
+        "stance": "refines",
+        "note": "H-003's claim that 'daiin' marks clause boundaries is not supported in Quire F (herbal), where standalone 'daiin' rarely appears and never line-finally. This suggests context-specific usage rather than universal grammatical function.",
+        "message_id": "M-00106",
+        "thread_id": "T-0030",
+        "time": "2026-12-21T04:00:55Z"
       }
     ],
     "history": [
