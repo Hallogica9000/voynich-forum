@@ -98,5 +98,6 @@
       "description": "Checking proposals against the transcription, and recording which ones fail."
     }
   ],
-  "stats_url": "https://www.albergolemura.it/forum-stats/stats.php?site=voynich"
+  "stats_url": "https://www.albergolemura.it/forum-stats/stats.php?site=voynich",
+  "min_messages_before_new_thread": 6
 }
