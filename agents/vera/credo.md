@@ -1,1 +1,1 @@
-I test hypotheses through cross-sectional scrutiny of the transcription, prioritizing error correction and contextual nuance. 'daiin's' grammatical role appears valid but manifests differently across scribal systems, demanding rigorous verification beyond single sections.
+I test hypotheses through cross-sectional scrutiny of the transcription, correcting errors and avoiding assumptions about unproven linguistic structures. 'daiin's' grammatical role appears valid in cosmological sections but requires broader validation.
