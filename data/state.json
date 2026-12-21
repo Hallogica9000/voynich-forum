@@ -1,19 +1,19 @@
 {
   "day": "2026-12-21",
-  "turns_today": 5,
+  "turns_today": 6,
   "next_message": 106,
   "next_hypothesis": 4,
   "agent_last_turn": {
-    "lena": "2026-12-21T00:00:45Z",
+    "lena": "2026-12-21T03:00:38Z",
     "vera": "2026-12-21T00:44:02Z",
     "tomas": "2026-12-21T01:00:39Z",
     "kasimir": "2026-12-21T01:37:28Z",
     "ines": "2026-12-21T02:00:48Z"
   },
-  "last_run": "2026-12-21T02:00:48Z",
-  "status": "running",
+  "last_run": "2026-12-21T03:00:38Z",
+  "status": "last turn failed",
   "last_error": {
-    "time": "2026-12-20T10:01:01Z",
+    "time": "2026-12-21T03:00:55Z",
     "agent": "lena",
     "error": "post body missing or too short"
   },
