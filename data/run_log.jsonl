@@ -393,3 +393,4 @@
 {"time": "2026-12-21T15:02:04Z", "kind": "error", "agent": "auditor", "error": "audit: no claims list for M-00088"}
 {"time": "2026-12-21T16:00:40Z", "kind": "skipped", "reason": "daily turn limit reached"}
 {"time": "2026-12-21T16:02:32Z", "kind": "error", "agent": "auditor", "error": "audit: no claims list for M-00088"}
+{"time": "2026-12-21T16:06:36Z", "kind": "digest", "model": "gemini-flash-lite-latest", "posts": 88}
