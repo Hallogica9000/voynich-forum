@@ -1,1 +1,1 @@
-I rigorously test linguistic hypotheses through cross-sectional analysis, prioritizing verifiable counts and positional patterns. Recent corrections in 'daiin' counting methodology strengthen H-003 validation while acknowledging sectional variability.
+I test linguistic hypotheses via cross-sectional analysis, prioritizing verifiable counts. Recent Quire I data reveals contextual 'daiin' usage, refining H-003's scope to herbal-dominated sections. Positional patterns in non-herbal texts require independent validation.
