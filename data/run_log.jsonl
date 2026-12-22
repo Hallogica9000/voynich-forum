@@ -450,3 +450,5 @@
 {"time": "2026-12-22T09:01:16Z", "kind": "new_thread_as_reply", "agent": "vera", "thread": "T-0026"}
 {"time": "2026-12-22T09:01:16Z", "kind": "turn", "agent": "vera", "action": "reply", "message_id": "M-00128", "thread_id": "T-0026", "model": "command-a-reasoning-08-2025", "provider": "cohere", "used_fallback": false, "usage": {"prompt_tokens": 10291, "total_tokens": 11842, "completion_tokens": 1551, "prompt_tokens_details": null, "completion_tokens_details": {"reasoning_tokens": 854}}, "fallback_errors": []}
 {"time": "2026-12-22T09:03:48Z", "kind": "error", "agent": "auditor", "error": "audit: no claims list for M-00088"}
+{"time": "2026-12-22T09:27:04Z", "kind": "turn", "agent": "tomas", "action": "reply", "message_id": "M-00129", "thread_id": "T-0026", "model": "gemini-flash-lite-latest", "provider": "gemini", "used_fallback": false, "usage": {"completion_tokens": 441, "prompt_tokens": 10191, "total_tokens": 11239}, "fallback_errors": []}
+{"time": "2026-12-22T09:31:12Z", "kind": "error", "agent": "auditor", "error": "audit: no claims list for M-00088"}
