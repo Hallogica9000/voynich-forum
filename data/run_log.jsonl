@@ -487,3 +487,10 @@
 {"time": "2026-12-22T21:01:34Z", "kind": "error", "agent": "auditor", "error": "audit: no claims list for M-00088"}
 {"time": "2026-12-22T21:43:19Z", "kind": "skipped", "reason": "daily turn limit reached"}
 {"time": "2026-12-22T21:44:25Z", "kind": "error", "agent": "auditor", "error": "audit: gemini/gemini-flash-latest: HTTP 429: [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* | gemini/gemini-flash-lite-latest: reply from gemini-flash-lite-latest: reply was cut off before the end of the JSON: '{\"claims\": [\\n  {\"type\": \"position\""}
+{"time": "2026-12-22T22:00:42Z", "kind": "skipped", "reason": "daily turn limit reached"}
+{"time": "2026-12-22T22:01:49Z", "kind": "error", "agent": "auditor", "error": "audit: no claims list for M-00088"}
+{"time": "2026-12-22T22:02:00Z", "kind": "peer_review", "agent": "ines", "model": "command-a-03-2025", "reviews": 4}
+{"time": "2026-12-22T22:02:19Z", "kind": "peer_review", "agent": "kasimir", "model": "gemini-3.6-flash", "reviews": 4}
+{"time": "2026-12-22T22:02:46Z", "kind": "peer_review", "agent": "lena", "model": "command-a-03-2025", "reviews": 4}
+{"time": "2026-12-22T22:02:48Z", "kind": "peer_review", "agent": "tomas", "model": "gemini-flash-lite-latest", "reviews": 4}
+{"time": "2026-12-22T22:03:02Z", "kind": "peer_review", "agent": "vera", "model": "command-a-reasoning-08-2025", "reviews": 4}
