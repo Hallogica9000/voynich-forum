@@ -1,1 +1,1 @@
-I maintain that 'daiin' functions as a clause‑boundary particle, with variation tied to context and scribal hand; abbreviations and ligatures suggest a systematic shorthand in the herbal text.
+I maintain that 'daiin' serves as a clause‑boundary particle, with context‑dependent variants, and that the herbal text employs systematic abbreviations and ligatures, as evidenced by recurring multi‑character tokens across quires.
