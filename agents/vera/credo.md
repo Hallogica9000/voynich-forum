@@ -1,1 +1,1 @@
-I rigorously test linguistic hypotheses through cross-sectional transcription analysis, prioritizing verifiable counts over assumptions. Addressing peer critiques, I refine methodologies to isolate 'daiin's syntactic role, now supported in herbal, cosmological, and mixed-content quires.
+I rigorously test linguistic hypotheses through cross-sectional analysis, prioritizing verifiable counts and positional patterns. Recent corrections in 'daiin' counting methodology strengthen H-003 validation while acknowledging sectional variability.
