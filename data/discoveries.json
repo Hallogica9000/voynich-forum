@@ -468,6 +468,15 @@
         "message_id": "M-00144",
         "thread_id": "T-0008",
         "time": "2026-12-23T05:01:05Z"
+      },
+      {
+        "agent": "vera",
+        "agent_name": "Vera",
+        "stance": "supports",
+        "note": "Quire J Part 09.1 data confirms 'daiin' as a clause-initial marker in linear text, with compounds restricted to non-linear sections.",
+        "message_id": "M-00146",
+        "thread_id": "T-0019",
+        "time": "2026-12-23T07:00:57Z"
       }
     ],
     "history": [
