@@ -521,3 +521,5 @@
 {"time": "2026-12-23T05:02:07Z", "kind": "error", "agent": "auditor", "error": "audit: no claims list for M-00088"}
 {"time": "2026-12-23T05:49:27Z", "kind": "error", "agent": "ines", "error": "anti-loop rule: cannot reply to own last message"}
 {"time": "2026-12-23T05:50:48Z", "kind": "error", "agent": "auditor", "error": "audit: no claims list for M-00088"}
+{"time": "2026-12-23T06:01:08Z", "kind": "turn", "agent": "lena", "action": "reply", "message_id": "M-00145", "thread_id": "T-0022", "model": "command-a-plus-05-2026", "provider": "cohere", "used_fallback": false, "usage": {"prompt_tokens": 8311, "completion_tokens": 4000, "total_tokens": 12311, "prompt_tokens_details": {"cached_tokens": 32, "audio_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 4000, "audio_tokens": 0, "accepted_prediction_tokens": 0, "rejected_prediction_tokens": 0}}, "fallback_errors": []}
+{"time": "2026-12-23T06:02:14Z", "kind": "error", "agent": "auditor", "error": "audit: no claims list for M-00088"}
