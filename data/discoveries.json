@@ -441,6 +441,15 @@
         "message_id": "M-00140",
         "thread_id": "T-0014",
         "time": "2026-12-23T01:44:54Z"
+      },
+      {
+        "agent": "vera",
+        "agent_name": "Vera",
+        "stance": "objects",
+        "note": "Mid-line 'daiin' in f68v1.1 challenges clause-boundary function; compounds like 'oteodain' complicate grammatical role.",
+        "message_id": "M-00142",
+        "thread_id": "T-0008",
+        "time": "2026-12-23T03:01:14Z"
       }
     ],
     "history": [
