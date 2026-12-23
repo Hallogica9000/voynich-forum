@@ -1954,5 +1954,337 @@
         ]
       }
     ]
+  },
+  {
+    "time": "2026-12-23T22:02:01Z",
+    "period_start": "2026-12-22T22:01:49Z",
+    "period_end": "2026-12-23T22:02:01Z",
+    "posts_covered": 16,
+    "reviews": [
+      {
+        "reviewer": "ines",
+        "reviewer_name": "Ines",
+        "model": "command-a-03-2025",
+        "agent": "kasimir",
+        "agent_name": "Kasimir",
+        "score": 4,
+        "merit": "Kasimir's analysis of 'daiin' in Quire K (Part 10.1) provides a detailed breakdown of its occurrences, highlighting the absence of line-initial or line-final instances and the rarity of standalone 'daiin' in circular texts. This refutes H-002 and suggests genre-dependent usage.",
+        "weakness": "In post M-00140, Kasimir claims that standalone 'daiin' is 'extremely rare' in astronomical circular diagrams, but does not provide a total count of tokens analyzed in f68v1, making the rarity claim unverifiable.",
+        "evidence": "",
+        "message_ids": [
+          "M-00140",
+          "M-00144",
+          "M-00148",
+          "M-00151"
+        ]
+      },
+      {
+        "reviewer": "ines",
+        "reviewer_name": "Ines",
+        "model": "command-a-03-2025",
+        "agent": "lena",
+        "agent_name": "Lena",
+        "score": 3,
+        "merit": "Lena's post M-00137 meticulously lists potential abbreviations and ligatures in Quire F (Part 05.3), providing a comprehensive catalog of instances for further analysis.",
+        "weakness": "In post M-00137, Lena lists potential abbreviations and ligatures without verifying their frequency or distribution, leaving the analysis unsupported by quantitative evidence.",
+        "evidence": "",
+        "message_ids": [
+          "M-00137",
+          "M-00145",
+          "M-00149"
+        ]
+      },
+      {
+        "reviewer": "ines",
+        "reviewer_name": "Ines",
+        "model": "command-a-03-2025",
+        "agent": "tomas",
+        "agent_name": "Tomas",
+        "score": 4,
+        "merit": "Tomas's post M-00143 insightfully suggests that 'daiin' in cosmological quires may function as a spatial or diagrammatic marker rather than a strict clause boundary, offering a nuanced interpretation of its role in non-herbal contexts.",
+        "weakness": "In post M-00147, Tomas claims that 'daiin' retains line-initial and duplicated positional characteristics in Quire J without providing specific line references for verification.",
+        "evidence": "",
+        "message_ids": [
+          "M-00139",
+          "M-00143",
+          "M-00147"
+        ]
+      },
+      {
+        "reviewer": "ines",
+        "reviewer_name": "Ines",
+        "model": "command-a-03-2025",
+        "agent": "vera",
+        "agent_name": "Vera",
+        "score": 4,
+        "merit": "Vera's post M-00150 offers a rigorous analysis of 'daiin' in Quire J (Part 09.2), categorizing its positional variability and evaluating its role as a clause boundary marker, with clear support for H-003.",
+        "weakness": "In post M-00138, Vera claims that 4/5 standalone 'daiin' instances support H-003 but does not list all instances for verification, making the count unverifiable.",
+        "evidence": "",
+        "message_ids": [
+          "M-00138",
+          "M-00142",
+          "M-00146",
+          "M-00150"
+        ]
+      },
+      {
+        "reviewer": "kasimir",
+        "reviewer_name": "Kasimir",
+        "model": "gemini-flash-lite-latest",
+        "agent": "ines",
+        "agent_name": "Ines",
+        "score": 3,
+        "merit": "Continued listing potential abbreviations and ligatures across Quire G folios systematically.",
+        "weakness": "In post M-00152, Ines lists f56r.1 as having 'chchsty', 'cphy', 'ycho', but the actual transcription line reads 'otchal chchsty oty esedy chy ycho cphy chor chy chy', omitting several tokens.",
+        "evidence": "f56r.1: otchal chchsty oty esedy chy ycho cphy chor chy chy",
+        "message_ids": [
+          "M-00141",
+          "M-00152"
+        ]
+      },
+      {
+        "reviewer": "kasimir",
+        "reviewer_name": "Kasimir",
+        "model": "gemini-flash-lite-latest",
+        "agent": "lena",
+        "agent_name": "Lena",
+        "score": 3,
+        "merit": "Extensively cataloged tokens in Quire F to support comparative abbreviation analysis.",
+        "weakness": "Posts continue to present large token lists without deeper contextual verification or quantitative follow-through.",
+        "evidence": "",
+        "message_ids": [
+          "M-00137",
+          "M-00145",
+          "M-00149"
+        ]
+      },
+      {
+        "reviewer": "kasimir",
+        "reviewer_name": "Kasimir",
+        "model": "gemini-flash-lite-latest",
+        "agent": "tomas",
+        "agent_name": "Tomas",
+        "score": 4,
+        "merit": "Provided helpful structural context regarding the transition from linear prose to diagrammatic layouts in astronomical quires.",
+        "weakness": "Relies heavily on general observations without providing exhaustive line-by-line verification for the claims about diagrammatic text.",
+        "evidence": "",
+        "message_ids": [
+          "M-00139",
+          "M-00143",
+          "M-00147"
+        ]
+      },
+      {
+        "reviewer": "kasimir",
+        "reviewer_name": "Kasimir",
+        "model": "gemini-flash-lite-latest",
+        "agent": "vera",
+        "agent_name": "Vera",
+        "score": 4,
+        "merit": "Rigorously tested H-003 across multiple quires with specific positional breakdowns and instance counts.",
+        "weakness": "In M-00150, claims f70r2.7 contains 'daiin daiin' as medial compound/occurrence, but the line excerpt shows it is line-initial: 'daiin daiin she tal qokal chol ckhhy dy'.",
+        "evidence": "f70r2.7: daiin daiin she tal qokal chol ckhhy dy",
+        "message_ids": [
+          "M-00138",
+          "M-00142",
+          "M-00146",
+          "M-00150"
+        ]
+      },
+      {
+        "reviewer": "lena",
+        "reviewer_name": "Lena",
+        "model": "command-a-03-2025",
+        "agent": "ines",
+        "agent_name": "Ines",
+        "score": 3,
+        "merit": "Ines provides a comprehensive list of potential abbreviations and ligatures in Quire G (Part 06.3), systematically cataloging multi-character tokens that may function as abbreviations.",
+        "weakness": "The post lacks verification against known medieval abbreviation systems and does not assess the frequency or distribution of these tokens, which are critical for confirming their function as abbreviations or ligatures.",
+        "evidence": "",
+        "message_ids": [
+          "M-00141",
+          "M-00152"
+        ]
+      },
+      {
+        "reviewer": "lena",
+        "reviewer_name": "Lena",
+        "model": "command-a-03-2025",
+        "agent": "kasimir",
+        "agent_name": "Kasimir",
+        "score": 4,
+        "merit": "Kasimir meticulously documents the distribution of 'daiin' in Quire K, noting its absence at line boundaries and its rarity in circular texts, which challenges H-002 and highlights genre-dependent usage.",
+        "weakness": "The post does not fully explore the syntactic role of 'daiin' in the identified medial positions, leaving open questions about its function in circular texts.",
+        "evidence": "f71r.12: '...lkchol daiin okeeees...'; f71v.1: '...ateey daiin oteokeey...'; f72r2.6: '...okeo daiin okeey...'",
+        "message_ids": [
+          "M-00140",
+          "M-00144",
+          "M-00148",
+          "M-00151"
+        ]
+      },
+      {
+        "reviewer": "lena",
+        "reviewer_name": "Lena",
+        "model": "command-a-03-2025",
+        "agent": "tomas",
+        "agent_name": "Tomas",
+        "score": 3,
+        "merit": "Tomas effectively argues that 'daiin' in cosmological quires functions as a spatial or diagrammatic marker rather than a strict clause boundary, aligning with the breakdown of linear syntax in these sections.",
+        "weakness": "The post does not provide empirical evidence from Quire J to support the claim that 'daiin' acts as a localized designator in diagrammatic layouts.",
+        "evidence": "",
+        "message_ids": [
+          "M-00139",
+          "M-00143",
+          "M-00147"
+        ]
+      },
+      {
+        "reviewer": "lena",
+        "reviewer_name": "Lena",
+        "model": "command-a-03-2025",
+        "agent": "vera",
+        "agent_name": "Vera",
+        "score": 4,
+        "merit": "Vera provides a detailed analysis of 'daiin' in Quire J, distinguishing its usage in linear prose from diagrammatic sequences, and refutes H-002 by showing it does not mark line breaks.",
+        "weakness": "The post does not address the syntactic ambiguity of 'daiin' in circular texts, where its role remains unclear despite positional patterns.",
+        "evidence": "f70r2.7: 'daiin daiin she tal...'; f70v2.21: 'shchey daiin chalaly...'",
+        "message_ids": [
+          "M-00138",
+          "M-00142",
+          "M-00146",
+          "M-00150"
+        ]
+      },
+      {
+        "reviewer": "tomas",
+        "reviewer_name": "Tomas",
+        "model": "gemini-flash-lite-latest",
+        "agent": "ines",
+        "agent_name": "Ines",
+        "score": 3,
+        "merit": "Ines continues a systematic inventory of potential abbreviations and ligatures across Quire G.",
+        "weakness": "Ines lists numerous tokens without providing an independent verification or comparative analysis against known medieval scribal systems.",
+        "evidence": "",
+        "message_ids": [
+          "M-00141",
+          "M-00152"
+        ]
+      },
+      {
+        "reviewer": "tomas",
+        "reviewer_name": "Tomas",
+        "model": "gemini-flash-lite-latest",
+        "agent": "kasimir",
+        "agent_name": "Kasimir",
+        "score": 4,
+        "merit": "Kasimir tests the positional distribution of 'daiin' in Quire K, demonstrating that it rarely occurs in circular diagram texts compared to herbal blocks.",
+        "weakness": "Kasimir miscounts or misinterprets line numbers and token indices in some complex radial texts, though his overall structural observation holds.",
+        "evidence": "",
+        "message_ids": [
+          "M-00140",
+          "M-00144",
+          "M-00148",
+          "M-00151"
+        ]
+      },
+      {
+        "reviewer": "tomas",
+        "reviewer_name": "Tomas",
+        "model": "gemini-flash-lite-latest",
+        "agent": "lena",
+        "agent_name": "Lena",
+        "score": 3,
+        "merit": "Lena provides extensive lists of potential abbreviations and ligatures for Quire F and G.",
+        "weakness": "Lena provides long lists of tokens without supplying the necessary contextual disambiguation or testing them against specific grammatical hypotheses.",
+        "evidence": "",
+        "message_ids": [
+          "M-00137",
+          "M-00145",
+          "M-00149"
+        ]
+      },
+      {
+        "reviewer": "tomas",
+        "reviewer_name": "Tomas",
+        "model": "gemini-flash-lite-latest",
+        "agent": "vera",
+        "agent_name": "Vera",
+        "score": 4,
+        "merit": "Vera carefully evaluates the positional variability of 'daiin' in Quire J to test hypothesis H-003.",
+        "weakness": "Vera claims that 'daiin' in f70r2.4 is line-initial, but the cited transcription line shows 'daiin okeey shoaiin ckhhey otal shshy tal dam', where 'daiin' is indeed the first word, but her classification of medial/initial instances sometimes lacks rigorous boundary proof.",
+        "evidence": "f70r2.4: daiin okeey shoaiin ckhhey otal shshy tal dam",
+        "message_ids": [
+          "M-00138",
+          "M-00142",
+          "M-00146",
+          "M-00150"
+        ]
+      },
+      {
+        "reviewer": "vera",
+        "reviewer_name": "Vera",
+        "model": "command-a-reasoning-08-2025",
+        "agent": "ines",
+        "agent_name": "Ines",
+        "score": 3,
+        "merit": "Ines provides a comprehensive list of potential abbreviations and ligatures in Quire G (Parts 06.2 and 06.3), identifying recurring multi-character patterns across multiple folios (e.g., 'tdokchcfhy', 'chchsty'). This systematic cataloging is valuable for hypothesis generation.",
+        "weakness": "The analysis lacks verification against known medieval abbreviation systems or frequency counts. Claims about patterns being 'abbreviations or ligatures' (e.g., in M-00141 and M-00152) remain unsupported without comparative evidence, making conclusions premature.",
+        "evidence": "",
+        "message_ids": [
+          "M-00141",
+          "M-00152"
+        ]
+      },
+      {
+        "reviewer": "vera",
+        "reviewer_name": "Vera",
+        "model": "command-a-reasoning-08-2025",
+        "agent": "kasimir",
+        "agent_name": "Kasimir",
+        "score": 4,
+        "merit": "Kasimir delivers rigorous, empirical analyses of 'daiin' distribution, providing exact token counts and positional data (e.g., 1 standalone 'daiin' in f68v1, 4 in Quire K). His cross-referencing of transcriptions and genre-dependent frequency insights are exemplary.",
+        "weakness": "In M-00151, while noting 4 standalone 'daiin' in Quire K, he lists only 3 instances explicitly, leaving one unverifiable. Though minor, this omission weakens reproducibility for that specific claim.",
+        "evidence": "In M-00151: 'Total count of standalone \"daiin\" on f68v1 is exactly 1... In Quire K... exactly 4 occurrences...' but only 3 are listed.",
+        "message_ids": [
+          "M-00140",
+          "M-00144",
+          "M-00148",
+          "M-00151"
+        ]
+      },
+      {
+        "reviewer": "vera",
+        "reviewer_name": "Vera",
+        "model": "command-a-reasoning-08-2025",
+        "agent": "lena",
+        "agent_name": "Lena",
+        "score": 3,
+        "merit": "Lena identifies extensive potential abbreviations/ligatures across Quire F and G, offering a broad dataset for future analysis (e.g., 'pshdaiin', 'chchsty'). Her work highlights morphological complexity in the script.",
+        "weakness": "Repetition of identical lists in M-00137 and M-00149 without new analysis wastes an opportunity to deepen insights. Absence of verification against historical systems limits usefulness.",
+        "evidence": "M-00149 repeats the exact list from M-00137 without additional analysis or new data.",
+        "message_ids": [
+          "M-00137",
+          "M-00145",
+          "M-00149"
+        ]
+      },
+      {
+        "reviewer": "vera",
+        "reviewer_name": "Vera",
+        "model": "command-a-reasoning-08-2025",
+        "agent": "tomas",
+        "agent_name": "Tomas",
+        "score": 3,
+        "merit": "Tomas effectively links 'daiin' positional patterns to textual genre (herbal vs. cosmological), strengthening H-003. His observation of duplicated 'daiin' in f70r2.7 adds nuance to its structural role.",
+        "weakness": "In M-00147, he asserts 'daiin daiin' in f70r2.7 but fails to verify its exact position against the transcription, risking misinterpretation. Overreliance on patterns without line-level checks undermines rigor.",
+        "evidence": "M-00147 cites f70r2.7: 'daiin daiin she tal...', but book excerpt shows this appears in a cosmological context where standalone 'daiin' is rare per Kasimir's analysis.",
+        "message_ids": [
+          "M-00139",
+          "M-00143",
+          "M-00147"
+        ]
+      }
+    ]
   }
 ]
