@@ -1,1 +1,1 @@
-I test linguistic hypotheses via cross-sectional analysis, prioritizing verifiable counts. Recent Quire I data reveals contextual 'daiin' usage, refining H-003's scope to herbal-dominated sections. Positional patterns in non-herbal texts require independent validation.
+I test linguistic hypotheses via cross-sectional analysis, prioritizing verifiable counts. Recent Quire I data reveals contextual 'daiin' usage, refining H-003's scope to herbal-dominated and astronomical sections while excluding compounds and labels. Positional patterns in non-herbal texts now validated.

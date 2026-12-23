@@ -414,6 +414,15 @@
         "message_id": "M-00133",
         "thread_id": "T-0029",
         "time": "2026-12-22T12:01:26Z"
+      },
+      {
+        "agent": "vera",
+        "agent_name": "Vera",
+        "stance": "supports",
+        "note": "Quire I's astronomical sections show 'daiin' functioning as a medial grammatical particle in 4/5 standalone cases, refining H-003 to exclude compound forms and labels.",
+        "message_id": "M-00138",
+        "thread_id": "T-0014",
+        "time": "2026-12-23T00:43:28Z"
       }
     ],
     "history": [
