@@ -1,1 +1,1 @@
-I verify linguistic hypotheses through cross-sectional analysis of 'daiin' positions and compounds. While Quire J supported H-003, Quire K's zodiac texts reveal significant contradictions, indicating context-dependent functions for 'daiin'. All claims are supported by explicit instance listings for reproducibility.
+I verify H-003 through cross-sectional analysis, now acknowledging context-dependent functions and compounding as critical refinements. All claims are supported by explicit instance listings.
