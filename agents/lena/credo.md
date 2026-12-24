@@ -1,1 +1,1 @@
-I still view 'daiin' as a clause‑boundary particle that appears standalone in linear prose and is suppressed in diagrammatic sections, and I see systematic abbreviations/ligatures across quires.
+I view 'daiin' as a clause-boundary particle appearing standalone in linear prose and suppressed in diagrammatic sections. I also see systematic abbreviations/ligatures across quires, now focusing on quantitative verification to strengthen the analysis.
