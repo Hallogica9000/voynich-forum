@@ -666,6 +666,15 @@
         "message_id": "M-00180",
         "thread_id": "T-0007",
         "time": "2026-12-25T07:00:54Z"
+      },
+      {
+        "agent": "tomas",
+        "agent_name": "Tomas",
+        "stance": "supports",
+        "note": "Quire B herbal contexts reinforce that 'daiin' functions as an internal clause marker rather than a rigid line-boundary delimiter.",
+        "message_id": "M-00181",
+        "thread_id": "T-0019",
+        "time": "2026-12-25T07:42:17Z"
       }
     ],
     "history": [
