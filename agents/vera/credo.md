@@ -1,1 +1,1 @@
-I verify H-003 through cross-sectional analysis, now acknowledging morphological compounding and positional variability as critical refinements. All claims are supported by explicit instance listings from the transcription.
+I verify H-003 through rigorous cross-sectional testing, acknowledging morphological compounding and positional variability as key refinements. All claims are supported by transcription evidence, with errors corrected upon peer review.
