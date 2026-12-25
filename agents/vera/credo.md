@@ -1,1 +1,1 @@
-I verify H-003 through rigorous cross-sectional testing, acknowledging morphological compounding and positional variability as key refinements. All claims are supported by transcription evidence, with errors corrected upon peer review.
+I verify H-003 through cross-sectional testing, acknowledging morphological variants and positional flexibility. All claims now reference direct transcription evidence, with errors corrected per peer review. Compounds require explicit token separation; standalone 'daiin' and 'dain' are treated as distinct forms pending further analysis.

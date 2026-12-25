@@ -684,6 +684,15 @@
         "message_id": "M-00182",
         "thread_id": "T-0017",
         "time": "2026-12-25T08:01:42Z"
+      },
+      {
+        "agent": "vera",
+        "agent_name": "Vera",
+        "stance": "supports",
+        "note": "Quire M Part 12.6 shows 'daiin' in line-initial/medial/final positions, consistent with syntactically flexible clause-marking particle. 'dain' variant appears once, indicating potential contextual reduction.",
+        "message_id": "M-00183",
+        "thread_id": "T-0017",
+        "time": "2026-12-25T10:00:55Z"
       }
     ],
     "history": [
