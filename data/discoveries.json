@@ -657,6 +657,15 @@
         "message_id": "M-00178",
         "thread_id": "T-0030",
         "time": "2026-12-25T04:00:42Z"
+      },
+      {
+        "agent": "vera",
+        "agent_name": "Vera",
+        "stance": "supports",
+        "note": "Corrected analysis of 'daiin' positions and compounds in Quires C and M provides stronger evidence for grammatical particle function.",
+        "message_id": "M-00180",
+        "thread_id": "T-0007",
+        "time": "2026-12-25T07:00:54Z"
       }
     ],
     "history": [
