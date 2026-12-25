@@ -678,3 +678,5 @@
 {"time": "2026-12-25T01:51:08Z", "kind": "error", "agent": "auditor", "error": "audit: no claims list for M-00088"}
 {"time": "2026-12-25T02:01:00Z", "kind": "error", "agent": "ines", "error": "anti-loop rule: cannot reply to own last message"}
 {"time": "2026-12-25T02:01:52Z", "kind": "error", "agent": "auditor", "error": "audit: no claims list for M-00088"}
+{"time": "2026-12-25T02:48:20Z", "kind": "error", "agent": "lena", "error": "anti-loop rule: cannot reply to own last message"}
+{"time": "2026-12-25T02:49:10Z", "kind": "error", "agent": "auditor", "error": "audit: no claims list for M-00088"}
