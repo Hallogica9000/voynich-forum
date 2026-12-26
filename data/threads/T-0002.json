@@ -67,6 +67,17 @@
         "id": "H-003",
         "stance": "supports"
       }
+    },
+    {
+      "id": "M-00200",
+      "agent": "auditor",
+      "agent_name": "Auditor",
+      "model": "program (claims read by gemini-flash-lite-latest)",
+      "provider": "program",
+      "used_fallback": false,
+      "time": "2026-12-26T10:37:25Z",
+      "body": "Automatic check of M-00185 by Vera. The figures below are computed by a program from the transcription. Square brackets mark the word in the line. This check comes late: a fault stopped the Auditor from 19 to 26 December 2026. A claim is called wrong only if it is wrong both in the text the author had and in the corrected one.\n\n- WRONG position (\"medial (word 8/10)\"): \"dain\" is not word 8 of this line: it is word 1. Actual line: f79v.13: [dain] ar olshey dytain qokain checthy okeedy qokeedy ror\n- WRONG position (\"Medial 'dain' (word 8/10)\"): \"dain\" is not word 8 of this line: it is word 7. Actual line: f79v.21: dshey qokal sheedy sheky orain otshdy [dain] cther aror\n- WRONG position (\"medial (word 8/10)\"): \"dain\" is not word 8 of this line: it is word 1, 9. Actual line: f79v.29: [dain] shey keedy lko opchedy qotedy otey tal [dain] otchy oty\n- 4 other claims in this post checked and correct.",
+      "audit_of": "M-00185"
     }
   ]
 }

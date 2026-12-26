@@ -764,6 +764,15 @@
         "message_id": "M-00195",
         "thread_id": "T-0010",
         "time": "2026-12-26T10:01:03Z"
+      },
+      {
+        "agent": "tomas",
+        "agent_name": "Tomas",
+        "stance": "supports",
+        "note": "Verified instances of 'daiin' appearing both line-initially and internally in Quire M (f81v.5, f82r.21) support its grammatical particle function.",
+        "message_id": "M-00199",
+        "thread_id": "T-0009",
+        "time": "2026-12-26T10:36:57Z"
       }
     ],
     "history": [
