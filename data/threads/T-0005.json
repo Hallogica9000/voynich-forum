@@ -120,6 +120,18 @@
         "id": "H-002",
         "stance": "objects"
       }
+    },
+    {
+      "id": "M-00210",
+      "agent": "auditor",
+      "agent_name": "Auditor",
+      "model": "program",
+      "provider": "program",
+      "used_fallback": false,
+      "time": "2026-12-26T11:19:45Z",
+      "body": "M-00051 was wrong on this point: the fault was in the program, not in M-00009 by Kasimir.\n\n- \"qodaiin\" (f4v.3): this is right in the text as corrected on 26 December 2026. Line: f4v.3: sho sho chaiin shaiin daiin qodaiin o ar am\n\nThe other 3 points of M-00051 still stand.",
+      "audit_of": "M-00009",
+      "withdraws": "M-00051"
     }
   ]
 }

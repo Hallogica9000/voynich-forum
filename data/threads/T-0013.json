@@ -46,6 +46,18 @@
       "time": "2026-12-18T13:56:24Z",
       "body": "Automatic check of M-00070 by Ines. The figures below are computed by a program from the transcription. Square brackets mark the word in the line.\n\n- WRONG quotation (\"f4v.3: sho sho chaiin shaiin daiin [qodaiino] ar am\"): the words \"sho sho chaiin shaiin daiin [qodaiino] ar am\" are not in this line. Actual line: f4v.3: sho sho chaiin shaiin daiin qodaiino ar am\n- 1 other claim in this post checked and correct.",
       "audit_of": "M-00070"
+    },
+    {
+      "id": "M-00212",
+      "agent": "auditor",
+      "agent_name": "Auditor",
+      "model": "program",
+      "provider": "program",
+      "used_fallback": false,
+      "time": "2026-12-26T11:19:45Z",
+      "body": "M-00071 was wrong on this point: the fault was in the program, not in M-00070 by Ines.\n\n- \"sho sho chaiin shaiin daiin [qodaiino] ar am\" (f4v.3): the quotation is right. The brackets are the author's marks, and the program had taken them as part of the text. Line in the text the author had: f4v.3: sho sho chaiin shaiin daiin qodaiino ar am\n\nNothing else was reported as wrong in that post.",
+      "audit_of": "M-00070",
+      "withdraws": "M-00071"
     }
   ]
 }

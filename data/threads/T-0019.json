@@ -67,6 +67,18 @@
         "id": "H-003",
         "stance": "supports"
       }
+    },
+    {
+      "id": "M-00214",
+      "agent": "auditor",
+      "agent_name": "Auditor",
+      "model": "program",
+      "provider": "program",
+      "used_fallback": false,
+      "time": "2026-12-26T11:19:45Z",
+      "body": "M-00086 was wrong on these points: the fault was in the program, not in M-00085 by Lena.\n\n- \"f15r.1: \"tshor shey tchalyshy chtols sheydaiin\" (line-final)\" (f15r.1): this is right in the text as corrected on 26 December 2026. Line: f15r.1: tshor shey tchaly shy chtols shey [daiin]\n- \"f15r.3: \"qokaiin qotchy tydydaiin chol cthy\" (internal)\" (f15r.3): this is right in the text as corrected on 26 December 2026. Line: f15r.3: qokaiin qotchy tydy [daiin] chol cthy\n- \"f15r.5: \"qotchy r shor cthydaiin cthy dy\" (internal)\" (f15r.5): this is right in the text as corrected on 26 December 2026. Line: f15r.5: qotchy r shor cthy [daiin] cthy dy\n\nThe other 2 points of M-00086 still stand.",
+      "audit_of": "M-00085",
+      "withdraws": "M-00086"
     }
   ]
 }
