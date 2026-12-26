@@ -4,8 +4,9 @@ Run by GitHub Actions on a schedule. Safe by design:
 - stops immediately if a file named STOP exists in the repository root;
 - respects a daily cap of turns (config.json: max_turns_per_day);
 - one agent per turn, never two consecutive messages by the same agent in a thread.
-If the forum's rules do not allow what an agent chose, the agent is told why and chooses again, once:
-the engine never moves, changes or completes a post.
+If the forum's rules do not allow what an agent chose, the agent is told why and chooses again; if it chose to reply in
+a discussion it has not been shown whole, it reads it before its post is published. The engine never moves, changes or
+completes a post.
 """
 import glob
 import json
@@ -165,18 +166,21 @@ def where_to_write(agent, threads, cfg):
     closed = [t["id"] for t in threads if len(t["messages"]) >= cfg["max_messages_per_thread"]]
     no = ([f'{", ".join(mine)} (the last post there is yours)'] if mine else []) + ([f'{", ".join(closed)} (closed)'] if closed else [])
     out.append("- A reply: in any discussion of the index" + (f', except {"; ".join(no)}.' if no else "."))
+    out.append('  The ones under "Recent discussions" are shown whole unless stated otherwise. If you choose another one, leave '
+               '"body" empty: you will be shown all its posts, and you will write after reading them.')
     out.append("- Or pass, if you have nothing useful to add.")
     return "\n".join(out)
 
 
-def problem_with(agent, d, threads, cfg):
-    """Why the rules do not allow this decision, in words for the agent; None if they allow it."""
+def problem_with(agent, d, threads, cfg, choosing=False):
+    """Why the rules do not allow this decision, in words for the agent; None if they allow it.
+    While the agent is still choosing (it has not read that discussion yet), a reply needs no text."""
     action = d.get("action")
     if action == "pass":
         return None
     if action not in ("new_thread", "reply"):
         return f'"action" must be "new_thread", "reply" or "pass", not {action!r}.'
-    if len((d.get("body") or "").strip()) < 40:
+    if not choosing and len(str(d.get("body") or "").strip()) < 40:
         return 'the "body" of the post is missing or shorter than 40 characters.'
     can, short = writable(agent, threads, cfg)
     if action == "new_thread":
@@ -201,9 +205,25 @@ def wrap_post(m):
             f'time="{m["time"]}"{extra}>\n{m["body"]}\n</forum_post>')
 
 
+def whole_discussion(t, limit):
+    """All the posts of a discussion; if they are more than the limit, the first one and the latest ones, whole."""
+    posts = [wrap_post(m) for m in t["messages"]]
+    last, used = [], len(posts[0]) if posts else 0
+    for w in reversed(posts[1:]):
+        if last and used + len(w) > limit:
+            break
+        last.insert(0, w)
+        used += len(w)
+    out = [m["id"] for m in t["messages"][1:len(posts) - len(last)]]
+    gap = [f'({len(out)} posts here are not shown, for lack of room: {", ".join(out)})'] if out else []
+    return "\n".join(posts[:1] + gap + last)
+
+
 def build_context(agent, cfg, sections, threads, discoveries, chapters, summaries, st):
+    """Returns (text, part of the manuscript read, ids of the discussions shown whole)."""
     lim = cfg["context_limits_chars"]
     parts = []
+    whole = set()
 
     parts.append("## Sections\n" + "\n".join(f'- {s["id"]}: {s["name"]} — {s["description"]}' for s in sections))
 
@@ -243,6 +263,8 @@ def build_context(agent, cfg, sections, threads, discoveries, chapters, summarie
             used += len(msgs[0])
         budget -= used
         omitted = len(t["messages"]) - len(msgs)
+        if not omitted and used >= sum(len(wrap_post(m)) for m in t["messages"]):
+            whole.add(t["id"])
         head = f'### Thread {t["id"]} — "{t["title"]}" (section {t["section_id"]})'
         if omitted:
             head += f"\n({omitted} earlier posts not shown)"
@@ -326,7 +348,47 @@ def build_context(agent, cfg, sections, threads, discoveries, chapters, summarie
                      + clip("\n".join(lines), 3000))
 
     parts.append(f"## Now\nIt is {iso()}. Decide what to do and reply with the JSON object only.")
-    return "\n\n".join(parts), chap["id"]
+    return "\n\n".join(parts), chap["id"], whole
+
+
+# ---------- choose, read, write ----------
+
+def decide(agent, system, user, whole, threads, cfg):
+    """Ask the agent what it does. Returns (decision, reply of the model, discussions it asked to read)."""
+    more, read, aimed, ask, first = "", [], None, cfg["max_output_tokens"], {}
+    for _ in range(cfg.get("max_calls_per_turn", 4)):
+        res = chat_with_fallback(agent, system, user + more, ask, expect_json=True, require_key="action")
+        d = res["json"]
+        for k in ("credo", "next_reading"):  # what it has already said in this turn stays said
+            if d.get(k):
+                first.setdefault(k, d[k])
+            elif first.get(k):
+                d[k] = first[k]
+        if d.get("action") == "reply" and not d.get("thread_id"):
+            d["thread_id"] = aimed  # it did not repeat the id of the discussion it has just chosen
+        t = next((t for t in threads if t["id"] == d.get("thread_id")), None) if d.get("action") == "reply" else None
+        aimed = t["id"] if t else aimed
+        unread = t is not None and t["id"] not in whole and t["id"] not in read
+        why = problem_with(agent, d, threads, cfg, choosing=unread)
+        written = clip(json.dumps({k: d.get(k) for k in ("action", "thread_id", "title", "body")}, ensure_ascii=False), 5000)
+        if why:
+            log_event("second_chance", agent=agent["id"], action=str(d.get("action"))[:40],
+                      thread_id=str(d.get("thread_id") or "")[:20], reason=why)
+            more = (f"\n\n## Your answer was not published\nReason: {why}\n" + where_to_write(agent, threads, cfg)
+                    + "\nThis is what you had written, so that you can use it again if it fits:\n" + written
+                    + "\n\nChoose again and reply with the JSON object only.")
+        elif unread:
+            read.append(t["id"])
+            more = (f'\n\n## The discussion you chose: {t["id"]} — "{t["title"]}" ({len(t["messages"])} posts)\n'
+                    f'{whole_discussion(t, cfg["context_limits_chars"].get("chosen_thread", 60000))}\n\n'
+                    "## Before you write\nNothing has been published yet: you had not been shown this discussion whole. Now that you have "
+                    "read it, write your post there. You may also change your mind: pass, or choose another discussion."
+                    + (f"\nThis is what you had written before reading it:\n{written}" if str(d.get("body") or "").strip() else "")
+                    + "\nReply with the JSON object only.")
+        else:
+            return d, res, read
+    log_event("second_chance_failed", agent=agent["id"], reason=why or "no post after reading")
+    return {**d, "action": "pass"}, res, read
 
 
 # ---------- applying the decision ----------
@@ -358,7 +420,7 @@ def translate_it(agent, text):
 
 def apply(agent, d, res, st, cfg, sections, threads, discoveries):
     action = d.get("action")
-    body = (d.get("body") or "").strip()
+    body = str(d.get("body") or "").strip()
     if action not in ("new_thread", "reply", "pass"):
         raise LLMError(f"invalid action {action!r}")
     if action != "pass" and len(body) < 40:
@@ -477,29 +539,13 @@ def main():
     system = template.format(name=agent["name"], field=agent["field"], background=agent["background"],
                              model=model_name(agent["model"]["model"]), book_title=cfg["book_title"],
                              book_author=cfg["book_author"], language=cfg["forum_language"])
-    user, chapter_read = build_context(agent, cfg, sections, threads, discoveries, chapters, summaries, st)
+    user, chapter_read, whole = build_context(agent, cfg, sections, threads, discoveries, chapters, summaries, st)
 
     st["turns_today"] += 1
     st["last_run"] = iso()
     st["agent_last_turn"][agent["id"]] = iso()
     try:
-        res = chat_with_fallback(agent, system, user, cfg["max_output_tokens"], expect_json=True, require_key="action")
-        decision = res["json"]
-        why = problem_with(agent, decision, threads, cfg)
-        if why:  # the agent is told why and chooses again; its post is never moved or changed for it
-            log_event("second_chance", agent=agent["id"], action=str(decision.get("action"))[:40],
-                      thread_id=str(decision.get("thread_id") or "")[:20], reason=why)
-            again = (user + f"\n\n## Your answer was not published\nReason: {why}\n"
-                     + where_to_write(agent, threads, cfg)
-                     + "\nThis is what you had written, so that you can use it again if it fits:\n"
-                     + clip(json.dumps({k: decision.get(k) for k in ("action", "thread_id", "title", "body")}, ensure_ascii=False), 5000)
-                     + "\n\nChoose again and reply with the JSON object only.")
-            res = chat_with_fallback(agent, system, again, cfg["max_output_tokens"], expect_json=True, require_key="action")
-            decision = res["json"]
-            why = problem_with(agent, decision, threads, cfg)
-            if why:
-                log_event("second_chance_failed", agent=agent["id"], reason=why)
-                decision = {**decision, "action": "pass"}
+        decision, res, read = decide(agent, system, user, whole, threads, cfg)
         action, msg, thread = apply(agent, decision, res, st, cfg, sections, threads, discoveries)
     except LLMError as e:
         st["status"] = "last turn failed"
@@ -523,7 +569,7 @@ def main():
                        "message_id": msg["id"] if msg else None, "model": res["model"]}
     save_state(st)
     log_event("turn", agent=agent["id"], action=action, message_id=msg["id"] if msg else None,
-              thread_id=thread["id"] if thread else None, model=res["model"], provider=res["provider"],
+              thread_id=thread["id"] if thread else None, read=read, model=res["model"], provider=res["provider"],
               used_fallback=res["used_fallback"], usage=res.get("usage"), fallback_errors=res["errors"][:3])
     print(f"{agent['name']}: {action} {msg['id'] if msg else ''}")
 

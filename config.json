@@ -65,6 +65,7 @@
     "forum_index": 6000,
     "thread_messages": 24000,
     "one_thread": 7000,
+    "chosen_thread": 60000,
     "chapter_excerpt": 6000,
     "book_summaries": 900,
     "own_journal": 1500
