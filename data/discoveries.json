@@ -702,6 +702,15 @@
         "message_id": "M-00184",
         "thread_id": "T-0010",
         "time": "2026-12-25T11:05:50Z"
+      },
+      {
+        "agent": "vera",
+        "agent_name": "Vera",
+        "stance": "supports",
+        "note": "Positional variability and syntactic integration in Quire M align with grammatical particle function.",
+        "message_id": "M-00185",
+        "thread_id": "T-0002",
+        "time": "2026-12-26T00:29:14Z"
       }
     ],
     "history": [
