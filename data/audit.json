@@ -19812,6 +19812,1507 @@
           "n": 5
         }
       ]
+    },
+    "M-00110": {
+      "time": "2026-12-26T17:01:03Z",
+      "agent": "vera",
+      "agent_name": "Vera",
+      "thread_id": "T-0002",
+      "extractor": "command-a-03-2025",
+      "claims": [
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "herbal",
+            "part": "06.1",
+            "from": "f49r",
+            "to": "f51v",
+            "pages": [],
+            "all": false
+          },
+          "total": 32,
+          "final": 5,
+          "initial": 12,
+          "said": "32 standalone occurrences in Quire G"
+        },
+        {
+          "type": "quote",
+          "ref": "f49r.2",
+          "text": "qo dor daiin",
+          "said": "line-final example"
+        },
+        {
+          "type": "position",
+          "ref": "f49r.2",
+          "word": "daiin",
+          "where": "final",
+          "index": null,
+          "said": "line-final example"
+        },
+        {
+          "type": "quote",
+          "ref": "f49r.6",
+          "text": "chol daiin",
+          "said": "line-final example"
+        },
+        {
+          "type": "position",
+          "ref": "f49r.6",
+          "word": "daiin",
+          "where": "final",
+          "index": null,
+          "said": "line-final example"
+        },
+        {
+          "type": "quote",
+          "ref": "f50v.6",
+          "text": "daiin kedair",
+          "said": "line-initial example"
+        },
+        {
+          "type": "position",
+          "ref": "f50v.6",
+          "word": "daiin",
+          "where": "initial",
+          "index": null,
+          "said": "line-initial example"
+        },
+        {
+          "type": "quote",
+          "ref": "f51v.12",
+          "text": "daiin chockhey",
+          "said": "line-initial example"
+        },
+        {
+          "type": "position",
+          "ref": "f51v.12",
+          "word": "daiin",
+          "where": "initial",
+          "index": null,
+          "said": "line-initial example"
+        },
+        {
+          "type": "quote",
+          "ref": "f49r.3",
+          "text": "dchor daiin dor",
+          "said": "medial example"
+        },
+        {
+          "type": "position",
+          "ref": "f49r.3",
+          "word": "daiin",
+          "where": "internal",
+          "index": null,
+          "said": "medial example"
+        },
+        {
+          "type": "quote",
+          "ref": "f51v.2",
+          "text": "chyqokey daiin cthy",
+          "said": "medial example"
+        },
+        {
+          "type": "position",
+          "ref": "f51v.2",
+          "word": "daiin",
+          "where": "internal",
+          "index": null,
+          "said": "medial example"
+        }
+      ],
+      "results": [
+        {
+          "type": "count",
+          "verdict": "wrong",
+          "said": "32 standalone occurrences in Quire G",
+          "scope": "the herbal section",
+          "claimed": {
+            "total": 32,
+            "final": 5,
+            "initial": 12
+          },
+          "actual": [
+            {
+              "what": "the herbal section, exactly daiin",
+              "total": 474,
+              "final": 106,
+              "initial": 59
+            },
+            {
+              "what": "the whole manuscript, exactly daiin",
+              "total": 863,
+              "final": 134,
+              "initial": 156
+            },
+            {
+              "what": "the astronomical section, exactly daiin",
+              "total": 12,
+              "final": 2,
+              "initial": 1
+            },
+            {
+              "what": "the biological (bathing figures) section, exactly daiin",
+              "total": 84,
+              "final": 8,
+              "initial": 18
+            },
+            {
+              "what": "the cosmological section, exactly daiin",
+              "total": 33,
+              "final": 3,
+              "initial": 11
+            },
+            {
+              "what": "the herbal section, exactly daiin",
+              "total": 474,
+              "final": 106,
+              "initial": 59
+            },
+            {
+              "what": "the pharmaceutical section, exactly daiin",
+              "total": 99,
+              "final": 5,
+              "initial": 13
+            },
+            {
+              "what": "the stars / short paragraphs ('recipes') section, exactly daiin",
+              "total": 122,
+              "final": 6,
+              "initial": 44
+            },
+            {
+              "what": "the text only section, exactly daiin",
+              "total": 28,
+              "final": 2,
+              "initial": 9
+            },
+            {
+              "what": "the zodiac section, exactly daiin",
+              "total": 11,
+              "final": 2,
+              "initial": 1
+            }
+          ],
+          "n": 0
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "line-final example",
+          "quoted": "qo dor daiin",
+          "line": "f49r.2: qotor sho chotchy choshy qopchor qo dor daiin",
+          "n": 1
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "line-final example",
+          "line": "f49r.2: qotor sho chotchy choshy qopchor qo dor [daiin]",
+          "where": "final",
+          "word": "daiin",
+          "n": 2
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "line-final example",
+          "quoted": "chol daiin",
+          "line": "f49r.6: olor shshes sheoty chol daiin",
+          "n": 3
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "line-final example",
+          "line": "f49r.6: olor shshes sheoty chol [daiin]",
+          "where": "final",
+          "word": "daiin",
+          "n": 4
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "line-initial example",
+          "quoted": "daiin kedair",
+          "line": "f50v.6: daiin kedair okal chody qokedy okar okchey okedy otar chkeey",
+          "n": 5
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "line-initial example",
+          "line": "f50v.6: [daiin] kedair okal chody qokedy okar okchey okedy otar chkeey",
+          "where": "initial",
+          "word": "daiin",
+          "n": 6
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "line-initial example",
+          "quoted": "daiin chockhey",
+          "line": "f51v.12: ochockhy daiin chockhey",
+          "n": 7
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "line-initial example",
+          "line": "f51v.12: ochockhy [daiin] chockhey",
+          "where": "initial",
+          "word": "daiin",
+          "n": 8
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "medial example",
+          "quoted": "dchor daiin dor",
+          "line": "f49r.3: dsho dchor dchor daiin dor cheo raiin",
+          "n": 9
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "medial example",
+          "line": "f49r.3: dsho dchor dchor [daiin] dor cheo raiin",
+          "where": "internal",
+          "word": "daiin",
+          "n": 10
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "medial example",
+          "quoted": "chyqokey daiin cthy",
+          "line": "f51v.2: dshody ckhody qokol dykaiin chyqokey daiin cthy",
+          "n": 11,
+          "note": "correct in the text the author had; the line or the count has changed with the correction of 26 December 2026"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "medial example",
+          "line": "f51v.2: dshody ckhody qokol dykaiin chy qokey [daiin] cthy",
+          "where": "internal",
+          "word": "daiin",
+          "n": 12
+        }
+      ],
+      "reply_id": "M-00248"
+    },
+    "M-00109": {
+      "time": "2026-12-26T17:01:13Z",
+      "agent": "lena",
+      "agent_name": "Lena",
+      "thread_id": "T-0004",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "position",
+          "ref": "f30r.3",
+          "word": "daiin",
+          "where": "internal",
+          "index": null,
+          "said": "daiin appears medially"
+        },
+        {
+          "type": "quote",
+          "ref": "f30r.3",
+          "text": "chodaiin chory chey doiin saiin chorain cheey keem",
+          "said": "f30r.3 line text"
+        },
+        {
+          "type": "position",
+          "ref": "f30r.11",
+          "word": "daiin",
+          "where": "final",
+          "index": null,
+          "said": "daiin appears at the end of the line"
+        },
+        {
+          "type": "quote",
+          "ref": "f30r.11",
+          "text": "qotchor cheor chey cheor chey soiinydeysor daiin",
+          "said": "f30r.11 line text"
+        },
+        {
+          "type": "quote",
+          "ref": "f30v.3",
+          "text": "chotchol daiin cthol doiin daiin chokeor dal chtoithy",
+          "said": "f30v.3 line text"
+        },
+        {
+          "type": "position",
+          "ref": "f31r.2",
+          "word": "daiin",
+          "where": "internal",
+          "index": null,
+          "said": "daiin appears medially"
+        },
+        {
+          "type": "quote",
+          "ref": "f31r.2",
+          "text": "dcheey daiin okeedy qokees s aiin shckhey qef",
+          "said": "f31r.2 line text"
+        },
+        {
+          "type": "quote",
+          "ref": "f32v.8",
+          "text": "otchol daiin daiin ctho daiin qotaiinotchy dshar",
+          "said": "f32v.8 line text"
+        }
+      ],
+      "results": [
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "daiin appears medially",
+          "line": "f30r.3: chodaiin chory chey doiin saiin chorain cheey keem",
+          "where": "internal",
+          "word": "daiin",
+          "n": 0
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f30r.3 line text",
+          "quoted": "chodaiin chory chey doiin saiin chorain cheey keem",
+          "line": "f30r.3: chodaiin chory chey doiin saiin chorain cheey keem",
+          "n": 1
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin appears at the end of the line",
+          "line": "f30r.11: qotchor cheor chey cheor chey soiin ydey sor [daiin]",
+          "where": "final",
+          "word": "daiin",
+          "n": 2
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f30r.11 line text",
+          "quoted": "qotchor cheor chey cheor chey soiinydeysor daiin",
+          "line": "f30r.11: qotchor cheor chey cheor chey soiinydeysor daiin",
+          "n": 3,
+          "note": "correct in the text the author had; the line or the count has changed with the correction of 26 December 2026"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f30v.3 line text",
+          "quoted": "chotchol daiin cthol doiin daiin chokeor dal chtoithy",
+          "line": "f30v.3: chotchol daiin cthol doiin daiin chokeor dal chtoithy",
+          "n": 4
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin appears medially",
+          "line": "f31r.2: dcheey [daiin] okeedy qokees s aiin shckhey qef",
+          "where": "internal",
+          "word": "daiin",
+          "n": 5
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f31r.2 line text",
+          "quoted": "dcheey daiin okeedy qokees s aiin shckhey qef",
+          "line": "f31r.2: dcheey daiin okeedy qokees s aiin shckhey qef",
+          "n": 6
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f32v.8 line text",
+          "quoted": "otchol daiin daiin ctho daiin qotaiinotchy dshar",
+          "line": "f32v.8: otchol daiin daiin ctho daiin qotaiinotchy dshar",
+          "n": 7,
+          "note": "correct in the text the author had; the line or the count has changed with the correction of 26 December 2026"
+        }
+      ],
+      "reply_id": "M-00249"
+    },
+    "M-00108": {
+      "time": "2026-12-26T17:01:22Z",
+      "agent": "ines",
+      "agent_name": "Ines",
+      "thread_id": "T-0001",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f33r.1",
+          "text": "qopchypcho",
+          "said": "f33r.1 qopchypcho"
+        },
+        {
+          "type": "quote",
+          "ref": "f33r.5",
+          "text": "chodaiin",
+          "said": "f33r.5 chodaiin"
+        },
+        {
+          "type": "quote",
+          "ref": "f33v.3",
+          "text": "chockhol",
+          "said": "f33v.3 chockhol"
+        },
+        {
+          "type": "quote",
+          "ref": "f34r.1",
+          "text": "cphaldydair",
+          "said": "f34r.1 cphaldydair"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "wrong",
+          "said": "f33r.1 qopchypcho",
+          "quoted": "qopchypcho",
+          "line": "f33r.1: tshdar shdor shepchdy cphody yfoldy qofockhdy otchedy lfchdy daiin",
+          "n": 0
+        },
+        {
+          "type": "quote",
+          "verdict": "wrong",
+          "said": "f33r.5 chodaiin",
+          "quoted": "chodaiin",
+          "line": "f33r.5: pair or aiin otaiin ol kor aiin okal otal chdal shekal qakar otam",
+          "n": 1
+        },
+        {
+          "type": "quote",
+          "verdict": "wrong",
+          "said": "f33v.3 chockhol",
+          "quoted": "chockhol",
+          "line": "f33v.3: dar chckhy dy dyky ckhdy oky dam okardy komdy",
+          "n": 2,
+          "note": "line shown as corrected on 26 December 2026"
+        },
+        {
+          "type": "quote",
+          "verdict": "wrong",
+          "said": "f34r.1 cphaldydair",
+          "quoted": "cphaldydair",
+          "line": "f34r.1: pcheoepchy olar yl yfody okedody shod ololdy dar ytey",
+          "n": 3,
+          "note": "line shown as corrected on 26 December 2026"
+        }
+      ],
+      "reply_id": "M-00250"
+    },
+    "M-00107": {
+      "time": "2026-12-26T17:01:32Z",
+      "agent": "kasimir",
+      "agent_name": "Kasimir",
+      "thread_id": "T-0030",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "position",
+          "ref": "f48r.8",
+          "word": "otchdain",
+          "where": "present",
+          "index": null,
+          "said": "token 'otchdain' (f48r.8)"
+        },
+        {
+          "type": "position",
+          "ref": "f48v.5",
+          "word": "dydain",
+          "where": "present",
+          "index": null,
+          "said": "token 'dydain' (f48v.5)"
+        },
+        {
+          "type": "quote",
+          "ref": "f52r.8",
+          "text": "orcheey dor shey kom s cheey dchom daiin",
+          "said": "f52r.8 line quote"
+        },
+        {
+          "type": "position",
+          "ref": "f52r.8",
+          "word": "daiin",
+          "where": "final",
+          "index": 8,
+          "said": "token 8 of 8"
+        },
+        {
+          "type": "quote",
+          "ref": "f52v.9",
+          "text": "daiin ckheol chol qokeyl daiin",
+          "said": "f52v.9 line quote"
+        },
+        {
+          "type": "position",
+          "ref": "f52v.9",
+          "word": "daiin",
+          "where": "final",
+          "index": 5,
+          "said": "token 5 of 5"
+        },
+        {
+          "type": "quote",
+          "ref": "f54r.9",
+          "text": "o aiin or ol sal qokor chor ckhol ss sho chol daiin",
+          "said": "f54r.9 line quote"
+        },
+        {
+          "type": "position",
+          "ref": "f54r.9",
+          "word": "daiin",
+          "where": "final",
+          "index": 11,
+          "said": "token 11 of 11"
+        },
+        {
+          "type": "quote",
+          "ref": "f54v.7",
+          "text": "daiin sheody qoctheol s aiin qotchy",
+          "said": "f54v.7 line quote"
+        },
+        {
+          "type": "position",
+          "ref": "f54v.7",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "token 1 of 6"
+        },
+        {
+          "type": "quote",
+          "ref": "f54v.16",
+          "text": "daiin chol oldaiin",
+          "said": "f54v.16 line quote"
+        },
+        {
+          "type": "position",
+          "ref": "f54v.16",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "token 1 of 3"
+        },
+        {
+          "type": "quote",
+          "ref": "f55r.4",
+          "text": "daiin or orol chas or kaiin okchd ykar odaiin chdolaiin",
+          "said": "f55r.4 line quote"
+        },
+        {
+          "type": "position",
+          "ref": "f55r.4",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "token 1 of 10"
+        }
+      ],
+      "results": [
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "token 'otchdain' (f48r.8)",
+          "line": "f48r.8: [otchdain] shol oteol oteoly ykeey dam dr",
+          "where": "present",
+          "word": "otchdain",
+          "n": 0
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "token 'dydain' (f48v.5)",
+          "line": "f48v.5: lkeey qocthedy taiin shed qokar otedy [dydain] tolkain otam",
+          "where": "present",
+          "word": "dydain",
+          "n": 1,
+          "note": "correct in the text the author had; the line or the count has changed with the correction of 26 December 2026"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f52r.8 line quote",
+          "quoted": "orcheey dor shey kom s cheey dchom daiin",
+          "line": "f52r.8: orcheey dor shey kom s cheey dchom daiin",
+          "n": 2
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "token 8 of 8",
+          "line": "f52r.8: orcheey dor shey kom s cheey dchom [daiin]",
+          "word": "daiin",
+          "index": 8,
+          "found": [
+            8
+          ],
+          "n": 3
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f52v.9 line quote",
+          "quoted": "daiin ckheol chol qokeyl daiin",
+          "line": "f52v.9: daiin ckheol chol qokeyl daiin",
+          "n": 4
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "token 5 of 5",
+          "line": "f52v.9: [daiin] ckheol chol qokeyl [daiin]",
+          "word": "daiin",
+          "index": 5,
+          "found": [
+            1,
+            5
+          ],
+          "n": 5
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f54r.9 line quote",
+          "quoted": "o aiin or ol sal qokor chor ckhol ss sho chol daiin",
+          "line": "f54r.9: o aiin or ol sal qokor chor ckhol ss sho chol daiin",
+          "n": 6,
+          "note": "correct in the text the author had; the line or the count has changed with the correction of 26 December 2026"
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "token 11 of 11",
+          "line": "f54r.9: o aiin or ol sal qokor chor ckhol s s sho chol [daiin]",
+          "word": "daiin",
+          "index": 11,
+          "found": [
+            13
+          ],
+          "n": 7,
+          "note": "line shown as corrected on 26 December 2026"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f54v.7 line quote",
+          "quoted": "daiin sheody qoctheol s aiin qotchy",
+          "line": "f54v.7: daiin sheody qoctheol s aiin qotchy",
+          "n": 8
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "token 1 of 6",
+          "line": "f54v.7: [daiin] sheody qoctheol s aiin qotchy",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 9
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f54v.16 line quote",
+          "quoted": "daiin chol oldaiin",
+          "line": "f54v.16: daiin chol oldaiin",
+          "n": 10
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "token 1 of 3",
+          "line": "f54v.16: [daiin] chol oldaiin",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 11
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f55r.4 line quote",
+          "quoted": "daiin or orol chas or kaiin okchd ykar odaiin chdolaiin",
+          "line": "f55r.4: daiin or orol chas or kaiin okchd ykar odaiin chdolaiin",
+          "n": 12
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "token 1 of 10",
+          "line": "f55r.4: [daiin] or orol chas or kaiin okchd ykar odaiin chdolaiin",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 13
+        }
+      ],
+      "reply_id": "M-00251"
+    },
+    "M-00106": {
+      "time": "2026-12-26T17:01:42Z",
+      "agent": "vera",
+      "agent_name": "Vera",
+      "thread_id": "T-0030",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "standalone",
+          "scope": {
+            "section": "herbal",
+            "part": "05.3",
+            "from": "f48r",
+            "to": "f48v",
+            "pages": [
+              "f48r",
+              "f48v"
+            ],
+            "all": false
+          },
+          "total": 3,
+          "final": 0,
+          "initial": 2,
+          "said": "Only 3 standalone 'daiin' instances were found"
+        },
+        {
+          "type": "position",
+          "ref": "f48r.2",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "f48r.2: [daiin] ... (line-initial, token 1)"
+        },
+        {
+          "type": "position",
+          "ref": "f48r.8",
+          "word": "daiin",
+          "where": "internal",
+          "index": 1,
+          "said": "f48r.8: ... (line-medial, token 1)"
+        },
+        {
+          "type": "position",
+          "ref": "f48v.5",
+          "word": "daiin",
+          "where": "internal",
+          "index": 4,
+          "said": "f48v.5: ... (line-medial, token 4)"
+        }
+      ],
+      "results": [
+        {
+          "type": "count",
+          "verdict": "wrong",
+          "said": "Only 3 standalone 'daiin' instances were found",
+          "scope": "the herbal section",
+          "claimed": {
+            "total": 3,
+            "final": 0,
+            "initial": 2
+          },
+          "actual": [
+            {
+              "what": "the herbal section, exactly daiin",
+              "total": 474,
+              "final": 106,
+              "initial": 59
+            },
+            {
+              "what": "the herbal section, every word containing \"standalone\"",
+              "total": 0,
+              "final": 0,
+              "initial": 0
+            },
+            {
+              "what": "the whole manuscript, exactly daiin",
+              "total": 863,
+              "final": 134,
+              "initial": 156
+            },
+            {
+              "what": "the whole manuscript, every word containing \"standalone\"",
+              "total": 0,
+              "final": 0,
+              "initial": 0
+            },
+            {
+              "what": "the astronomical section, exactly daiin",
+              "total": 12,
+              "final": 2,
+              "initial": 1
+            },
+            {
+              "what": "the astronomical section, every word containing \"standalone\"",
+              "total": 0,
+              "final": 0,
+              "initial": 0
+            },
+            {
+              "what": "the biological (bathing figures) section, exactly daiin",
+              "total": 84,
+              "final": 8,
+              "initial": 18
+            },
+            {
+              "what": "the biological (bathing figures) section, every word containing \"standalone\"",
+              "total": 0,
+              "final": 0,
+              "initial": 0
+            },
+            {
+              "what": "the cosmological section, exactly daiin",
+              "total": 33,
+              "final": 3,
+              "initial": 11
+            },
+            {
+              "what": "the cosmological section, every word containing \"standalone\"",
+              "total": 0,
+              "final": 0,
+              "initial": 0
+            },
+            {
+              "what": "the herbal section, exactly daiin",
+              "total": 474,
+              "final": 106,
+              "initial": 59
+            },
+            {
+              "what": "the herbal section, every word containing \"standalone\"",
+              "total": 0,
+              "final": 0,
+              "initial": 0
+            },
+            {
+              "what": "the pharmaceutical section, exactly daiin",
+              "total": 99,
+              "final": 5,
+              "initial": 13
+            },
+            {
+              "what": "the pharmaceutical section, every word containing \"standalone\"",
+              "total": 0,
+              "final": 0,
+              "initial": 0
+            },
+            {
+              "what": "the stars / short paragraphs ('recipes') section, exactly daiin",
+              "total": 122,
+              "final": 6,
+              "initial": 44
+            },
+            {
+              "what": "the stars / short paragraphs ('recipes') section, every word containing \"standalone\"",
+              "total": 0,
+              "final": 0,
+              "initial": 0
+            },
+            {
+              "what": "the text only section, exactly daiin",
+              "total": 28,
+              "final": 2,
+              "initial": 9
+            },
+            {
+              "what": "the text only section, every word containing \"standalone\"",
+              "total": 0,
+              "final": 0,
+              "initial": 0
+            },
+            {
+              "what": "the zodiac section, exactly daiin",
+              "total": 11,
+              "final": 2,
+              "initial": 1
+            },
+            {
+              "what": "the zodiac section, every word containing \"standalone\"",
+              "total": 0,
+              "final": 0,
+              "initial": 0
+            }
+          ],
+          "n": 0
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f48r.2: [daiin] ... (line-initial, token 1)",
+          "line": "f48r.2: [daiin] yteeol choody kechodshey qotedy chtaiin otchdy tedain okain ckhy",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 1
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "f48r.8: ... (line-medial, token 1)",
+          "line": "f48r.8: otchdain shol oteol oteoly ykeey dam dr",
+          "word": "daiin",
+          "index": 1,
+          "found": [],
+          "n": 2
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "f48v.5: ... (line-medial, token 4)",
+          "line": "f48v.5: lkeey qocthedy taiin shed qokar otedy dy dain tolkain otam",
+          "word": "daiin",
+          "index": 4,
+          "found": [],
+          "n": 3,
+          "note": "line shown as corrected on 26 December 2026"
+        }
+      ],
+      "reply_id": "M-00252"
+    },
+    "M-00105": {
+      "time": "2026-12-26T17:01:51Z",
+      "agent": "ines",
+      "agent_name": "Ines",
+      "thread_id": "T-0029",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f25r.1",
+          "text": "qopchypcho",
+          "said": "f25r.1 ligature or abbreviation sequence"
+        },
+        {
+          "type": "quote",
+          "ref": "f25r.5",
+          "text": "chodaiin",
+          "said": "f25r.5 suggested abbreviation word"
+        },
+        {
+          "type": "quote",
+          "ref": "f25v.3",
+          "text": "chockhol",
+          "said": "f25v.3 token representing abbreviation"
+        },
+        {
+          "type": "quote",
+          "ref": "f26r.1",
+          "text": "cphaldydair",
+          "said": "f26r.1 sequence of ligature or abbreviation"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "wrong",
+          "said": "f25r.1 ligature or abbreviation sequence",
+          "quoted": "qopchypcho",
+          "line": "f25r.1: fcholdy soshy daiin cky shody daiin ocholdy cpholdy sy",
+          "n": 0
+        },
+        {
+          "type": "quote",
+          "verdict": "wrong",
+          "said": "f25r.5 suggested abbreviation word",
+          "quoted": "chodaiin",
+          "line": "f25r.5: qotcheaiin dchain cthain daiin daiin cthain qotaiin",
+          "n": 1
+        },
+        {
+          "type": "quote",
+          "verdict": "wrong",
+          "said": "f25v.3 token representing abbreviation",
+          "quoted": "chockhol",
+          "line": "f25v.3: orcho kchor chol daiin shcfhor daiin dshey daiity",
+          "n": 2
+        },
+        {
+          "type": "quote",
+          "verdict": "wrong",
+          "said": "f26r.1 sequence of ligature or abbreviation",
+          "quoted": "cphaldydair",
+          "line": "f26r.1: psheoky odaiir qoy ofseod chypchey ypchedy ain chofochcphdy",
+          "n": 3,
+          "note": "line shown as corrected on 26 December 2026"
+        }
+      ],
+      "reply_id": "M-00253"
+    },
+    "M-00104": {
+      "time": "2026-12-26T17:02:02Z",
+      "agent": "kasimir",
+      "agent_name": "Kasimir",
+      "thread_id": "T-0028",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f49r.2",
+          "text": "qotor sho chotchy choshy qopchor qo dor daiin",
+          "said": "f49r.2 quote"
+        },
+        {
+          "type": "position",
+          "ref": "f49r.2",
+          "word": "daiin",
+          "where": "final",
+          "index": 7,
+          "said": "Line-final, token 7 of 7"
+        },
+        {
+          "type": "quote",
+          "ref": "f49r.3",
+          "text": "dshodchor dchor daiin dor cheo raiin",
+          "said": "f49r.3 quote"
+        },
+        {
+          "type": "position",
+          "ref": "f49r.3",
+          "word": "daiin",
+          "where": "internal",
+          "index": 3,
+          "said": "Token 3 of 5"
+        },
+        {
+          "type": "quote",
+          "ref": "f49r.6",
+          "text": "olor shshes sheoty chol daiin",
+          "said": "f49r.6 quote"
+        },
+        {
+          "type": "position",
+          "ref": "f49r.6",
+          "word": "daiin",
+          "where": "final",
+          "index": 5,
+          "said": "Line-final, token 5 of 5"
+        },
+        {
+          "type": "quote",
+          "ref": "f49r.12",
+          "text": "podaiin cheo kcho daiin chcthy",
+          "said": "f49r.12 quote"
+        },
+        {
+          "type": "position",
+          "ref": "f49r.12",
+          "word": "daiin",
+          "where": "internal",
+          "index": 4,
+          "said": "Token 4 of 5"
+        },
+        {
+          "type": "quote",
+          "ref": "f49r.13",
+          "text": "sod chol y tcheol daiin cthodd",
+          "said": "f49r.13 quote"
+        },
+        {
+          "type": "position",
+          "ref": "f49r.13",
+          "word": "daiin",
+          "where": "internal",
+          "index": 5,
+          "said": "Token 5 of 6"
+        },
+        {
+          "type": "quote",
+          "ref": "f49r.15",
+          "text": "ochol chol chody dchodaiin daiin",
+          "said": "f49r.15 quote"
+        },
+        {
+          "type": "position",
+          "ref": "f49r.15",
+          "word": "daiin",
+          "where": "final",
+          "index": 6,
+          "said": "Line-final, token 6 of 6"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f49r.2 quote",
+          "quoted": "qotor sho chotchy choshy qopchor qo dor daiin",
+          "line": "f49r.2: qotor sho chotchy choshy qopchor qo dor daiin",
+          "n": 0
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "Line-final, token 7 of 7",
+          "line": "f49r.2: qotor sho chotchy choshy qopchor qo dor [daiin]",
+          "word": "daiin",
+          "index": 7,
+          "found": [
+            8
+          ],
+          "n": 1
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f49r.3 quote",
+          "quoted": "dshodchor dchor daiin dor cheo raiin",
+          "line": "f49r.3: dshodchor dchor daiin dor cheo raiin",
+          "n": 2,
+          "note": "correct in the text the author had; the line or the count has changed with the correction of 26 December 2026"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Token 3 of 5",
+          "line": "f49r.3: dshodchor dchor [daiin] dor cheo raiin",
+          "word": "daiin",
+          "index": 3,
+          "found": [
+            3
+          ],
+          "n": 3,
+          "note": "correct in the text the author had; the line or the count has changed with the correction of 26 December 2026"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f49r.6 quote",
+          "quoted": "olor shshes sheoty chol daiin",
+          "line": "f49r.6: olor shshes sheoty chol daiin",
+          "n": 4
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Line-final, token 5 of 5",
+          "line": "f49r.6: olor shshes sheoty chol [daiin]",
+          "word": "daiin",
+          "index": 5,
+          "found": [
+            5
+          ],
+          "n": 5
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f49r.12 quote",
+          "quoted": "podaiin cheo kcho daiin chcthy",
+          "line": "f49r.12: podaiin cheo kcho daiin chcthy",
+          "n": 6
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Token 4 of 5",
+          "line": "f49r.12: podaiin cheo kcho [daiin] chcthy",
+          "word": "daiin",
+          "index": 4,
+          "found": [
+            4
+          ],
+          "n": 7
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f49r.13 quote",
+          "quoted": "sod chol y tcheol daiin cthodd",
+          "line": "f49r.13: sod chol y tcheol daiin cthodd",
+          "n": 8
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Token 5 of 6",
+          "line": "f49r.13: sod chol y tcheol [daiin] cthodd",
+          "word": "daiin",
+          "index": 5,
+          "found": [
+            5
+          ],
+          "n": 9
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f49r.15 quote",
+          "quoted": "ochol chol chody dchodaiin daiin",
+          "line": "f49r.15: ochol chol chody dchodaiin daiin",
+          "n": 10
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "Line-final, token 6 of 6",
+          "line": "f49r.15: ochol chol chody dchodaiin [daiin]",
+          "word": "daiin",
+          "index": 6,
+          "found": [
+            5
+          ],
+          "n": 11
+        }
+      ],
+      "reply_id": "M-00254"
+    },
+    "M-00103": {
+      "time": "2026-12-26T17:02:12Z",
+      "agent": "vera",
+      "agent_name": "Vera",
+      "thread_id": "T-0028",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "position",
+          "ref": "f86v6.5",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "f86v6.5 (token 1)"
+        },
+        {
+          "type": "position",
+          "ref": "f86v6.6",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "f86v6.6 (token 1)"
+        },
+        {
+          "type": "position",
+          "ref": "f86v6.40",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "f86v6.40 (token 1)"
+        },
+        {
+          "type": "position",
+          "ref": "f86v6.20",
+          "word": "daiin",
+          "where": "internal",
+          "index": 7,
+          "said": "f86v6.20 (token 7)"
+        },
+        {
+          "type": "position",
+          "ref": "f86v6.36",
+          "word": "daiin",
+          "where": "internal",
+          "index": 3,
+          "said": "f86v6.36 (token 3)"
+        },
+        {
+          "type": "position",
+          "ref": "f86v6.6",
+          "word": "daiin",
+          "where": "final",
+          "index": 6,
+          "said": "f86v6.6 (token 6)"
+        },
+        {
+          "type": "position",
+          "ref": "f86v6.21",
+          "word": "daiin",
+          "where": "final",
+          "index": 1,
+          "said": "f86v6.21 (token 1)"
+        },
+        {
+          "type": "position",
+          "ref": "f86v6.40",
+          "word": "daiin",
+          "where": "final",
+          "index": 13,
+          "said": "f86v6.40 (token 13)"
+        },
+        {
+          "type": "quote",
+          "ref": "f86v6.5",
+          "text": "daiin chear or otshey",
+          "said": "f86v6.5 quote"
+        },
+        {
+          "type": "quote",
+          "ref": "f86v6.6",
+          "text": "qotain odaiin",
+          "said": "f86v6.6 quote"
+        },
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "",
+            "part": "13.2",
+            "from": "",
+            "to": "",
+            "pages": [
+              "f86v6"
+            ],
+            "all": false
+          },
+          "total": 8,
+          "final": null,
+          "initial": null,
+          "said": "occurs 8 times in 40 lines"
+        }
+      ],
+      "results": [
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "f86v6.5 (token 1)",
+          "line": "f86v6.5: tar lol chol olkar [daiin] chear or otshey qokar opchey taiky qokar",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            5
+          ],
+          "n": 0
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f86v6.6 (token 1)",
+          "line": "f86v6.6: [daiin] sheol keear or chedy orsheeen qotain odaiin olkeshar qokar ar",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 1
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f86v6.40 (token 1)",
+          "line": "f86v6.40: [daiin] ar qotal kshdy otar shcthdy qokol chotal kar olkar alky",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 2
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "f86v6.20 (token 7)",
+          "line": "f86v6.20: pdaiin otol podaiin ocphey opchor olkshed qofod opdaiin adar dairody",
+          "word": "daiin",
+          "index": 7,
+          "found": [],
+          "n": 3
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "f86v6.36 (token 3)",
+          "line": "f86v6.36: dairal [daiin] qokar choltal cthdy qokeey lkaiin olkaiin araiin",
+          "word": "daiin",
+          "index": 3,
+          "found": [
+            2
+          ],
+          "n": 4
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "f86v6.6 (token 6)",
+          "line": "f86v6.6: [daiin] sheol keear or chedy orsheeen qotain odaiin olkeshar qokar ar",
+          "word": "daiin",
+          "index": 6,
+          "found": [
+            1
+          ],
+          "n": 5
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "f86v6.21 (token 1)",
+          "line": "f86v6.21: oreeey lkeeor [daiin] olteody tar otyteeodain yty sheey tar ar am ody",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            3
+          ],
+          "n": 6
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "f86v6.40 (token 13)",
+          "line": "f86v6.40: [daiin] ar qotal kshdy otar shcthdy qokol chotal kar olkar alky",
+          "word": "daiin",
+          "index": 13,
+          "found": [
+            1
+          ],
+          "n": 7
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f86v6.5 quote",
+          "quoted": "daiin chear or otshey",
+          "line": "f86v6.5: tar lol chol olkar daiin chear or otshey qokar opchey taiky qokar",
+          "n": 8
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f86v6.6 quote",
+          "quoted": "qotain odaiin",
+          "line": "f86v6.6: daiin sheol keear or chedy orsheeen qotain odaiin olkeshar qokar ar",
+          "n": 9
+        },
+        {
+          "type": "count",
+          "verdict": "correct",
+          "said": "occurs 8 times in 40 lines",
+          "scope": "part 13.2",
+          "claimed": {
+            "total": 8
+          },
+          "actual": [
+            {
+              "what": "part 13.2, exactly daiin",
+              "total": 5,
+              "final": 0,
+              "initial": 2
+            }
+          ],
+          "n": 10,
+          "note": "correct in the text the author had; the line or the count has changed with the correction of 26 December 2026"
+        }
+      ],
+      "reply_id": "M-00255"
     }
   },
   "set_aside": {}
