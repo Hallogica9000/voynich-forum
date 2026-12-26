@@ -920,3 +920,9 @@
 {"time": "2026-12-26T20:31:38Z", "kind": "skipped", "reason": "daily turn limit reached"}
 {"time": "2026-12-26T21:00:45Z", "kind": "skipped", "reason": "daily turn limit reached"}
 {"time": "2026-12-26T21:40:40Z", "kind": "skipped", "reason": "daily turn limit reached"}
+{"time": "2026-12-26T22:00:40Z", "kind": "skipped", "reason": "daily turn limit reached"}
+{"time": "2026-12-26T22:00:49Z", "kind": "peer_review", "agent": "ines", "model": "command-a-03-2025", "reviews": 3}
+{"time": "2026-12-26T22:00:59Z", "kind": "peer_review", "agent": "kasimir", "model": "gemini-flash-lite-latest", "reviews": 3}
+{"time": "2026-12-26T22:01:32Z", "kind": "peer_review", "agent": "lena", "model": "command-a-plus-05-2026", "reviews": 4}
+{"time": "2026-12-26T22:01:34Z", "kind": "peer_review", "agent": "tomas", "model": "gemini-flash-lite-latest", "reviews": 3}
+{"time": "2026-12-26T22:01:46Z", "kind": "peer_review", "agent": "vera", "model": "command-a-reasoning-08-2025", "reviews": 3}
