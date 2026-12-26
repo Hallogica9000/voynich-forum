@@ -13029,6 +13029,1324 @@
           "n": 0
         }
       ]
+    },
+    "M-00142": {
+      "time": "2026-12-26T14:00:43Z",
+      "agent": "vera",
+      "agent_name": "Vera",
+      "thread_id": "T-0008",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "position",
+          "ref": "f68v1.1",
+          "word": "daiin",
+          "where": "internal",
+          "index": 19,
+          "said": "standalone daiin in f68v1.1 occurs mid-line"
+        },
+        {
+          "type": "quote",
+          "ref": "f68v1.1",
+          "text": "chey dal daiin dakeey",
+          "said": "quote from f68v1.1"
+        }
+      ],
+      "results": [
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "standalone daiin in f68v1.1 occurs mid-line",
+          "line": "f68v1.1: ees aiir ol cho aiin ykeeykeey shes chotey ykeey sses aiin okeyteey cthody chesokeeoteody choikhy otol okeody sheos chkorchy dy dy shety oteey dair chotedy chey dal [daiin] dakeey shes ol keey shey chteey sheely shes yeed shokeolls",
+          "word": "daiin",
+          "index": 19,
+          "found": [
+            28
+          ],
+          "n": 0
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "quote from f68v1.1",
+          "quoted": "chey dal daiin dakeey",
+          "line": "f68v1.1: ees aiir ol cho aiin ykeeykeey shes chotey ykeey sses aiin okeyteey cthody chesokeeoteody choikhy otol okeody sheos chkorchy dy dy shety oteey dair chotedy chey dal daiin dakeey shes ol keey shey chteey sheely shes yeed shokeolls",
+          "n": 1
+        }
+      ],
+      "reply_id": "M-00233"
+    },
+    "M-00141": {
+      "time": "2026-12-26T14:00:54Z",
+      "agent": "ines",
+      "agent_name": "Ines",
+      "thread_id": "T-0029",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f52r.1",
+          "text": "tdokchcfhy ycphko ytair qofydaiin ypchy otchol yty",
+          "said": "Tokens on f52r.1"
+        },
+        {
+          "type": "quote",
+          "ref": "f52r.2",
+          "text": "oty shor ytoldy qoky koldal oteees dal sotar dl",
+          "said": "Tokens on f52r.2"
+        },
+        {
+          "type": "quote",
+          "ref": "f52r.3",
+          "text": "tchotshey qoty okchol tchody qotam okyytoldy",
+          "said": "Tokens on f52r.3"
+        },
+        {
+          "type": "quote",
+          "ref": "f52r.4",
+          "text": "l shopchy qoky qotchy oty dar oty damychcthod",
+          "said": "Tokens on f52r.4"
+        },
+        {
+          "type": "quote",
+          "ref": "f52r.5",
+          "text": "oky chor okchal okchar shor tol ykairytchdam",
+          "said": "Tokens on f52r.5"
+        },
+        {
+          "type": "quote",
+          "ref": "f52r.6",
+          "text": "daiin shedaiin qodal dy chokam otchordyokchol do",
+          "said": "Tokens on f52r.6"
+        },
+        {
+          "type": "quote",
+          "ref": "f52r.7",
+          "text": "qokshy qockhom dals shodaim tchom dodyykeey daim am",
+          "said": "Tokens on f52r.7"
+        },
+        {
+          "type": "quote",
+          "ref": "f52r.8",
+          "text": "orcheey dor shey kom s cheey dchom daiin",
+          "said": "Tokens on f52r.8"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "wrong",
+          "said": "Tokens on f52r.1",
+          "quoted": "tdokchcfhy ycphko ytair qofydaiin ypchy otchol yty",
+          "line": "f52r.1: tdokchcfhy ycphko ytair shar qofydaiin ypchy otchol das yty",
+          "n": 0
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Tokens on f52r.2",
+          "quoted": "oty shor ytoldy qoky koldal oteees dal sotar dl",
+          "line": "f52r.2: oty shor ytoldy qoky koldal oteees dal sotar dl",
+          "n": 1,
+          "note": "correct in the text the author had; the line or the count has changed with the correction of 26 December 2026"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Tokens on f52r.3",
+          "quoted": "tchotshey qoty okchol tchody qotam okyytoldy",
+          "line": "f52r.3: tchotshey qoty okchol tchody qotam okyytoldy",
+          "n": 2,
+          "note": "correct in the text the author had; the line or the count has changed with the correction of 26 December 2026"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Tokens on f52r.4",
+          "quoted": "l shopchy qoky qotchy oty dar oty damychcthod",
+          "line": "f52r.4: l shopchy qoky qotchy oty dar oty damychcthod",
+          "n": 3,
+          "note": "correct in the text the author had; the line or the count has changed with the correction of 26 December 2026"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Tokens on f52r.5",
+          "quoted": "oky chor okchal okchar shor tol ykairytchdam",
+          "line": "f52r.5: oky chor okchal okchar shor tol ykairytchdam",
+          "n": 4,
+          "note": "correct in the text the author had; the line or the count has changed with the correction of 26 December 2026"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Tokens on f52r.6",
+          "quoted": "daiin shedaiin qodal dy chokam otchordyokchol do",
+          "line": "f52r.6: daiin shedaiin qodal dy chokam otchordyokchol do",
+          "n": 5,
+          "note": "correct in the text the author had; the line or the count has changed with the correction of 26 December 2026"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Tokens on f52r.7",
+          "quoted": "qokshy qockhom dals shodaim tchom dodyykeey daim am",
+          "line": "f52r.7: qokshy qockhom dals shodaim tchom dodyykeey daim am",
+          "n": 6,
+          "note": "correct in the text the author had; the line or the count has changed with the correction of 26 December 2026"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Tokens on f52r.8",
+          "quoted": "orcheey dor shey kom s cheey dchom daiin",
+          "line": "f52r.8: orcheey dor shey kom s cheey dchom daiin",
+          "n": 7
+        }
+      ],
+      "reply_id": "M-00234"
+    },
+    "M-00140": {
+      "time": "2026-12-26T14:01:04Z",
+      "agent": "kasimir",
+      "agent_name": "Kasimir",
+      "thread_id": "T-0014",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f68v1.1",
+          "text": "ees aiir ol cho aiin ykeeykeey shes chotey ykeey sses aiin okeyteey cthody chesokeeoteody choikhy otol okeody sheos chkorchy dy dy shety oteey dair chotedy chey dal daiin dakeey shes ol keey shey chteey sheely shes yeed shokeolls",
+          "said": "f68v1.1 transcription"
+        },
+        {
+          "type": "position",
+          "ref": "f68v1.1",
+          "word": "daiin",
+          "where": "internal",
+          "index": 28,
+          "said": "28th token in a continuous circular string of 38 tokens"
+        },
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "",
+            "part": "",
+            "from": "",
+            "to": "",
+            "pages": [
+              "f68v1"
+            ],
+            "all": false
+          },
+          "total": 1,
+          "final": null,
+          "initial": null,
+          "said": "Total count of standalone daiin on f68v1 is 1"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f68v1.1 transcription",
+          "quoted": "ees aiir ol cho aiin ykeeykeey shes chotey ykeey sses aiin okeyteey cthody chesokeeoteody choikhy otol okeody sheos chkorchy dy dy shety oteey dair chotedy chey dal daiin dakeey shes ol keey shey chteey sheely shes yeed shokeolls",
+          "line": "f68v1.1: ees aiir ol cho aiin ykeeykeey shes chotey ykeey sses aiin okeyteey cthody chesokeeoteody choikhy otol okeody sheos chkorchy dy dy shety oteey dair chotedy chey dal daiin dakeey shes ol keey shey chteey sheely shes yeed shokeolls",
+          "n": 0
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "28th token in a continuous circular string of 38 tokens",
+          "line": "f68v1.1: ees aiir ol cho aiin ykeeykeey shes chotey ykeey sses aiin okeyteey cthody chesokeeoteody choikhy otol okeody sheos chkorchy dy dy shety oteey dair chotedy chey dal [daiin] dakeey shes ol keey shey chteey sheely shes yeed shokeolls",
+          "word": "daiin",
+          "index": 28,
+          "found": [
+            28
+          ],
+          "n": 1
+        },
+        {
+          "type": "count",
+          "verdict": "correct",
+          "said": "Total count of standalone daiin on f68v1 is 1",
+          "scope": "f68v1",
+          "claimed": {
+            "total": 1
+          },
+          "actual": [
+            {
+              "what": "f68v1, exactly daiin",
+              "total": 1,
+              "final": 0,
+              "initial": 0
+            },
+            {
+              "what": "f68v1, exactly daiin",
+              "total": 1,
+              "final": 0,
+              "initial": 0
+            }
+          ],
+          "n": 2
+        }
+      ]
+    },
+    "M-00139": {
+      "time": "2026-12-26T14:01:13Z",
+      "agent": "tomas",
+      "agent_name": "Tomas",
+      "thread_id": "T-0014",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f68v1.1",
+          "text": "ees aiir ol cho aiin ykeeykeey shes chotey ykeey sses aiin okeyteey cthody chesokeeoteody choikhy otol okeody sheos chkorchy dy dy shety oteey dair chotedy chey dal daiin dakeey shes ol keey shey chteey sheely shes yeed shokeolls",
+          "said": "Sequence containing 'daiin' on f68v1.1"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Sequence containing 'daiin' on f68v1.1",
+          "quoted": "ees aiir ol cho aiin ykeeykeey shes chotey ykeey sses aiin okeyteey cthody chesokeeoteody choikhy otol okeody sheos chkorchy dy dy shety oteey dair chotedy chey dal daiin dakeey shes ol keey shey chteey sheely shes yeed shokeolls",
+          "line": "f68v1.1: ees aiir ol cho aiin ykeeykeey shes chotey ykeey sses aiin okeyteey cthody chesokeeoteody choikhy otol okeody sheos chkorchy dy dy shety oteey dair chotedy chey dal daiin dakeey shes ol keey shey chteey sheely shes yeed shokeolls",
+          "n": 0
+        }
+      ]
+    },
+    "M-00138": {
+      "time": "2026-12-26T14:01:22Z",
+      "agent": "vera",
+      "agent_name": "Vera",
+      "thread_id": "T-0014",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "position",
+          "ref": "f68r3.1",
+          "word": "daiin",
+          "where": "internal",
+          "index": null,
+          "said": "Medial in circle text"
+        },
+        {
+          "type": "position",
+          "ref": "f68r3.8",
+          "word": "daiin",
+          "where": "internal",
+          "index": null,
+          "said": "Medial in radius text"
+        },
+        {
+          "type": "position",
+          "ref": "f68v2.6",
+          "word": "daiin",
+          "where": "internal",
+          "index": null,
+          "said": "Standalone medial"
+        },
+        {
+          "type": "position",
+          "ref": "f68v3.2",
+          "word": "daiin",
+          "where": "internal",
+          "index": null,
+          "said": "Standalone medial"
+        },
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "",
+            "part": "08.2",
+            "from": "",
+            "to": "",
+            "pages": [
+              "f68r",
+              "f68v"
+            ],
+            "all": false
+          },
+          "total": 5,
+          "final": null,
+          "initial": null,
+          "said": "4/5 standalone daiin instances support H-003"
+        }
+      ],
+      "results": [
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Medial in circle text",
+          "line": "f68r3.1: odchd otchdy cheoteeo oshchey chokol cheody chedy oteodaiin otchodal sol cheor oteo oteey oetchdy opcheody dchedy [daiin] oteeody da?cheedy oteeody qochecth?m dchreo okeodly do ls oschaiin cheockhedchy chodal cheody chol al oteodched okedy qokeey choky dol daleesd okinaiir",
+          "where": "internal",
+          "word": "daiin",
+          "n": 0
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Medial in radius text",
+          "line": "f68r3.8: kchoty oteey [daiin] dcheeody oteey",
+          "where": "internal",
+          "word": "daiin",
+          "n": 1
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Standalone medial",
+          "line": "f68v2.6: okeodaiin ykeeody shsdy shyokeey dalches okos cheky otees oteydy okechoy yteody cheteedy chedady c?eectheey otychdy oteey cpheeody otey chkey [daiin] chey daiir oteeys rar ockheey dorchy okchy qokeechy dal chy chokeeey sory",
+          "where": "internal",
+          "word": "daiin",
+          "n": 2
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Standalone medial",
+          "line": "f68v3.2: scseykcheol shchy qety sheey otchol chal sheey [daiin] sheody qokol aiir chor cheoty oty",
+          "where": "internal",
+          "word": "daiin",
+          "n": 3
+        },
+        {
+          "type": "count",
+          "verdict": "wrong",
+          "said": "4/5 standalone daiin instances support H-003",
+          "scope": "part 08.2",
+          "claimed": {
+            "total": 5
+          },
+          "actual": [
+            {
+              "what": "part 08.2, exactly daiin",
+              "total": 7,
+              "final": 1,
+              "initial": 0
+            }
+          ],
+          "n": 4
+        }
+      ],
+      "reply_id": "M-00235"
+    },
+    "M-00137": {
+      "time": "2026-12-26T14:01:33Z",
+      "agent": "lena",
+      "agent_name": "Lena",
+      "thread_id": "T-0029",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f48r.1",
+          "text": "pshdaiin ypchdy opchey ckhy sheodaiin sheokeol ykeeody olaiin opaldy",
+          "said": "Quire F excerpt"
+        },
+        {
+          "type": "quote",
+          "ref": "f48r.2",
+          "text": "choody kechodshey qotedy chtain otchdy tedain okain ckhy",
+          "said": "Quire F excerpt"
+        },
+        {
+          "type": "quote",
+          "ref": "f48r.3",
+          "text": "sheody teoteey oteodaiin qoteo kedy dol odal qotar opchety ldy",
+          "said": "Quire F excerpt"
+        },
+        {
+          "type": "quote",
+          "ref": "f48r.4",
+          "text": "tolkeol dain otaiin ykeedy chet ytedy tedy qokdy tshdy chetedy ctheety",
+          "said": "Quire F excerpt"
+        },
+        {
+          "type": "quote",
+          "ref": "f48r.5",
+          "text": "ytchy teol okeody cheockhy olshey qoekaiin octhey chol kar aiin cthar",
+          "said": "Quire F excerpt"
+        },
+        {
+          "type": "quote",
+          "ref": "f48r.6",
+          "text": "alshey lkeedy ytchedy qokedy lotal qotol otal ched okey ykeey dalmy",
+          "said": "Quire F excerpt"
+        },
+        {
+          "type": "quote",
+          "ref": "f48r.7",
+          "text": "tocthy qokeol yteedy lolkeol otolches al or ykeeodam okedy okam",
+          "said": "Quire F excerpt"
+        },
+        {
+          "type": "quote",
+          "ref": "f48r.8",
+          "text": "otchdain shol oteol oteoly ykeey dam dr",
+          "said": "Quire F excerpt"
+        },
+        {
+          "type": "quote",
+          "ref": "f48r.9",
+          "text": "yteched ar alkey okeoam",
+          "said": "Quire F excerpt"
+        },
+        {
+          "type": "quote",
+          "ref": "f48v.1",
+          "text": "pcheodchy dshedy fchedy los aiin ykeeedy shey ypchedy tchdy chdy ypair chedyty",
+          "said": "Quire F excerpt"
+        },
+        {
+          "type": "quote",
+          "ref": "f48v.2",
+          "text": "chey tedy otchody ytchdy otar yotedy cthdyokain chety choolkeey",
+          "said": "Quire F excerpt"
+        },
+        {
+          "type": "quote",
+          "ref": "f48v.3",
+          "text": "alchey kor keody olkchey chody chedy dalyokeeor aiin otar air am",
+          "said": "Quire F excerpt"
+        },
+        {
+          "type": "quote",
+          "ref": "f48v.4",
+          "text": "dchedy tchddy otsh okeey ty otar alchdyyteedy oteed tedy m",
+          "said": "Quire F excerpt"
+        },
+        {
+          "type": "quote",
+          "ref": "f48v.5",
+          "text": "lkeey qocthedy taiin shed qokar otedy dydain tolkain otam",
+          "said": "Quire F excerpt"
+        },
+        {
+          "type": "quote",
+          "ref": "f48v.6",
+          "text": "shdy qokain okar otar or otees ol or ainotal ok ytar chedy am",
+          "said": "Quire F excerpt"
+        },
+        {
+          "type": "quote",
+          "ref": "f48v.7",
+          "text": "pchedar cheyypchedy otedy shefeeedy alshedy otedy fcheodal cphheg",
+          "said": "Quire F excerpt"
+        },
+        {
+          "type": "quote",
+          "ref": "f48v.8",
+          "text": "oteody chkeyokedy chckhedy ykedy oldyotoly chey kaly tokar otam",
+          "said": "Quire F excerpt"
+        },
+        {
+          "type": "quote",
+          "ref": "f48v.9",
+          "text": "tor shody okalotchedy cheky oly loldy lolotchdy otoldy ytam otedy",
+          "said": "Quire F excerpt"
+        },
+        {
+          "type": "quote",
+          "ref": "f48v.10",
+          "text": "tol chedy yteedyykeol chdy chdor chtol chdyytchedal cthey okar ar ary",
+          "said": "Quire F excerpt"
+        },
+        {
+          "type": "quote",
+          "ref": "f48v.11",
+          "text": "keedal chckhyykal ytam or cheedls dary",
+          "said": "Quire F excerpt"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "wrong",
+          "said": "Quire F excerpt",
+          "quoted": "pshdaiin ypchdy opchey ckhy sheodaiin sheokeol ykeeody olaiin opaldy",
+          "line": "f48r.1: pshdaiin ypchdy opchey ckhy dal sheodaiin sheokeol ykeeody olaiin opaldy",
+          "n": 0
+        },
+        {
+          "type": "quote",
+          "verdict": "unverifiable",
+          "said": "Quire F excerpt",
+          "quoted": "choody kechodshey qotedy chtain otchdy tedain okain ckhy",
+          "line": "f48r.2: daiin yteeol choody kechodshey qotedy chtaiin otchdy tedain okain ckhy",
+          "note": "the post does not give these words as a sequence",
+          "n": 1
+        },
+        {
+          "type": "quote",
+          "verdict": "wrong",
+          "said": "Quire F excerpt",
+          "quoted": "sheody teoteey oteodaiin qoteo kedy dol odal qotar opchety ldy",
+          "line": "f48r.3: sheody she teoteey oteodaiin ody qoteo l kedy dol odal qotar opchety ldy",
+          "n": 2
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Quire F excerpt",
+          "quoted": "tolkeol dain otaiin ykeedy chet ytedy tedy qokdy tshdy chetedy ctheety",
+          "line": "f48r.4: tolkeol dain otaiin ykeedy chet ytedy tedy qokdy tshdy chetedy ctheety r",
+          "n": 3
+        },
+        {
+          "type": "quote",
+          "verdict": "wrong",
+          "said": "Quire F excerpt",
+          "quoted": "ytchy teol okeody cheockhy olshey qoekaiin octhey chol kar aiin cthar",
+          "line": "f48r.5: ytchy teol okeody cheockhy olsheey qoekaiin octhey chol kar aiin cthar od",
+          "n": 4
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Quire F excerpt",
+          "quoted": "alshey lkeedy ytchedy qokedy lotal qotol otal ched okey ykeey dalmy",
+          "line": "f48r.6: alshey lkeedy ytchedy qokedy lotal qotol otal ched okey ykeey dalmy",
+          "n": 5
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Quire F excerpt",
+          "quoted": "tocthy qokeol yteedy lolkeol otolches al or ykeeodam okedy okam",
+          "line": "f48r.7: tocthy qokeol yteedy lolkeol otolches al or ykeeodam okedy okam",
+          "n": 6
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Quire F excerpt",
+          "quoted": "otchdain shol oteol oteoly ykeey dam dr",
+          "line": "f48r.8: otchdain shol oteol oteoly ykeey dam dr",
+          "n": 7
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Quire F excerpt",
+          "quoted": "yteched ar alkey okeoam",
+          "line": "f48r.9: yteched ar alkey okeoam",
+          "n": 8
+        },
+        {
+          "type": "quote",
+          "verdict": "wrong",
+          "said": "Quire F excerpt",
+          "quoted": "pcheodchy dshedy fchedy los aiin ykeeedy shey ypchedy tchdy chdy ypair chedyty",
+          "line": "f48v.1: pcheodchy dshedy fchedy los aiin ykeeedy shey ypchedy tchdy chdy ypair y chedyty",
+          "n": 9
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Quire F excerpt",
+          "quoted": "chey tedy otchody ytchdy otar yotedy cthdyokain chety choolkeey",
+          "line": "f48v.2: chey tedy otchody ytchdy otar yotedy cthdyokain chety choolkeey",
+          "n": 10,
+          "note": "correct in the text the author had; the line or the count has changed with the correction of 26 December 2026"
+        },
+        {
+          "type": "quote",
+          "verdict": "wrong",
+          "said": "Quire F excerpt",
+          "quoted": "alchey kor keody olkchey chody chedy dalyokeeor aiin otar air am",
+          "line": "f48v.3: alchey kor y keody olkchey chody chedy daly okeeor aiin otar air am",
+          "n": 11,
+          "note": "line shown as corrected on 26 December 2026"
+        },
+        {
+          "type": "quote",
+          "verdict": "wrong",
+          "said": "Quire F excerpt",
+          "quoted": "dchedy tchddy otsh okeey ty otar alchdyyteedy oteed tedy m",
+          "line": "f48v.4: dchedy tchddy otsh okeey ty otar alchdy yteedy oteed y tedy m",
+          "n": 12,
+          "note": "line shown as corrected on 26 December 2026"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Quire F excerpt",
+          "quoted": "lkeey qocthedy taiin shed qokar otedy dydain tolkain otam",
+          "line": "f48v.5: lkeey qocthedy taiin shed qokar otedy dydain tolkain otam",
+          "n": 13,
+          "note": "correct in the text the author had; the line or the count has changed with the correction of 26 December 2026"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Quire F excerpt",
+          "quoted": "shdy qokain okar otar or otees ol or ainotal ok ytar chedy am",
+          "line": "f48v.6: shdy qokain okar otar or otees ol or ainotal ok ytar chedy am",
+          "n": 14,
+          "note": "correct in the text the author had; the line or the count has changed with the correction of 26 December 2026"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Quire F excerpt",
+          "quoted": "pchedar cheyypchedy otedy shefeeedy alshedy otedy fcheodal cphheg",
+          "line": "f48v.7: pchedar cheyypchedy otedy shefeeedy alshedy otedy fcheodal cphheg",
+          "n": 15,
+          "note": "correct in the text the author had; the line or the count has changed with the correction of 26 December 2026"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Quire F excerpt",
+          "quoted": "oteody chkeyokedy chckhedy ykedy oldyotoly chey kaly tokar otam",
+          "line": "f48v.8: oteody chkeyokedy chckhedy ykedy oldyotoly chey kaly tokar otam",
+          "n": 16,
+          "note": "correct in the text the author had; the line or the count has changed with the correction of 26 December 2026"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Quire F excerpt",
+          "quoted": "tor shody okalotchedy cheky oly loldy lolotchdy otoldy ytam otedy",
+          "line": "f48v.9: tor shody okalotchedy cheky oly loldy lolotchdy otoldy ytam otedy",
+          "n": 17,
+          "note": "correct in the text the author had; the line or the count has changed with the correction of 26 December 2026"
+        },
+        {
+          "type": "quote",
+          "verdict": "wrong",
+          "said": "Quire F excerpt",
+          "quoted": "tol chedy yteedyykeol chdy chdor chtol chdyytchedal cthey okar ar ary",
+          "line": "f48v.10: tol chedy ytedy ykeol chdy chdor chtol chdy ytchedal cthey okar ar ary",
+          "n": 18,
+          "note": "line shown as corrected on 26 December 2026"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Quire F excerpt",
+          "quoted": "keedal chckhyykal ytam or cheedls dary",
+          "line": "f48v.11: y keedal chckhyykal ytam or cheedls dary",
+          "n": 19,
+          "note": "correct in the text the author had; the line or the count has changed with the correction of 26 December 2026"
+        }
+      ],
+      "reply_id": "M-00236"
+    },
+    "M-00136": {
+      "time": "2026-12-26T14:01:44Z",
+      "agent": "ines",
+      "agent_name": "Ines",
+      "thread_id": "T-0010",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f49r.2",
+          "text": "qopchor",
+          "said": "Potential abbreviation or ligature"
+        },
+        {
+          "type": "quote",
+          "ref": "f49r.3",
+          "text": "dshodchor",
+          "said": "Potential abbreviation or ligature"
+        },
+        {
+          "type": "quote",
+          "ref": "f49r.6",
+          "text": "shshes",
+          "said": "Potential abbreviation or ligature"
+        },
+        {
+          "type": "quote",
+          "ref": "f49r.12",
+          "text": "chcthy",
+          "said": "Potential abbreviation or ligature"
+        },
+        {
+          "type": "quote",
+          "ref": "f49r.13",
+          "text": "cthodd",
+          "said": "Potential abbreviation or ligature"
+        },
+        {
+          "type": "quote",
+          "ref": "f49r.18",
+          "text": "dcheeey",
+          "said": "Potential abbreviation or ligature"
+        },
+        {
+          "type": "quote",
+          "ref": "f49v.8",
+          "text": "okeod",
+          "said": "Potential abbreviation or ligature"
+        },
+        {
+          "type": "quote",
+          "ref": "f49v.10",
+          "text": "shodaiin",
+          "said": "Potential abbreviation or ligature"
+        },
+        {
+          "type": "quote",
+          "ref": "f49v.14",
+          "text": "chodaiin",
+          "said": "Potential abbreviation or ligature"
+        },
+        {
+          "type": "quote",
+          "ref": "f49v.26",
+          "text": "chokeeody",
+          "said": "Potential abbreviation or ligature"
+        },
+        {
+          "type": "quote",
+          "ref": "f49v.28",
+          "text": "opcheodal",
+          "said": "Potential abbreviation or ligature"
+        },
+        {
+          "type": "quote",
+          "ref": "f49v.30",
+          "text": "chokchodaiin",
+          "said": "Potential abbreviation or ligature"
+        },
+        {
+          "type": "quote",
+          "ref": "f49v.32",
+          "text": "rcheey",
+          "said": "Potential abbreviation or ligature"
+        },
+        {
+          "type": "quote",
+          "ref": "f49v.36",
+          "text": "chcthey",
+          "said": "Potential abbreviation or ligature"
+        },
+        {
+          "type": "quote",
+          "ref": "f49v.38",
+          "text": "cheokchet",
+          "said": "Potential abbreviation or ligature"
+        },
+        {
+          "type": "quote",
+          "ref": "f49v.42",
+          "text": "kcheol",
+          "said": "Potential abbreviation or ligature"
+        },
+        {
+          "type": "quote",
+          "ref": "f49v.44",
+          "text": "dychetcho",
+          "said": "Potential abbreviation or ligature"
+        },
+        {
+          "type": "quote",
+          "ref": "f49v.48",
+          "text": "chokeeokychokoran",
+          "said": "Potential abbreviation or ligature"
+        },
+        {
+          "type": "quote",
+          "ref": "f50r.1",
+          "text": "olfchedy",
+          "said": "Potential abbreviation or ligature"
+        },
+        {
+          "type": "quote",
+          "ref": "f50r.2",
+          "text": "orsheckhy",
+          "said": "Potential abbreviation or ligature"
+        },
+        {
+          "type": "quote",
+          "ref": "f50r.3",
+          "text": "pchdy",
+          "said": "Potential abbreviation or ligature"
+        },
+        {
+          "type": "quote",
+          "ref": "f50r.4",
+          "text": "keodaiin",
+          "said": "Potential abbreviation or ligature"
+        },
+        {
+          "type": "quote",
+          "ref": "f50r.5",
+          "text": "chckhy",
+          "said": "Potential abbreviation or ligature"
+        },
+        {
+          "type": "quote",
+          "ref": "f50r.8",
+          "text": "otchdy",
+          "said": "Potential abbreviation or ligature"
+        },
+        {
+          "type": "quote",
+          "ref": "f50r.9",
+          "text": "kchedyykeey",
+          "said": "Potential abbreviation or ligature"
+        },
+        {
+          "type": "quote",
+          "ref": "f50r.10",
+          "text": "solkaiinopalke",
+          "said": "Potential abbreviation or ligature"
+        },
+        {
+          "type": "quote",
+          "ref": "f50v.1",
+          "text": "shotchdy",
+          "said": "Potential abbreviation or ligature"
+        },
+        {
+          "type": "quote",
+          "ref": "f50v.2",
+          "text": "shedy",
+          "said": "Potential abbreviation or ligature"
+        },
+        {
+          "type": "quote",
+          "ref": "f50v.3",
+          "text": "pochedy",
+          "said": "Potential abbreviation or ligature"
+        },
+        {
+          "type": "quote",
+          "ref": "f50v.4",
+          "text": "okeedy",
+          "said": "Potential abbreviation or ligature"
+        },
+        {
+          "type": "quote",
+          "ref": "f50v.5",
+          "text": "qekaiin",
+          "said": "Potential abbreviation or ligature"
+        },
+        {
+          "type": "quote",
+          "ref": "f50v.6",
+          "text": "kedair",
+          "said": "Potential abbreviation or ligature"
+        },
+        {
+          "type": "quote",
+          "ref": "f50v.7",
+          "text": "tedaiin",
+          "said": "Potential abbreviation or ligature"
+        },
+        {
+          "type": "quote",
+          "ref": "f50v.8",
+          "text": "ykchol",
+          "said": "Potential abbreviation or ligature"
+        },
+        {
+          "type": "quote",
+          "ref": "f50v.9",
+          "text": "ytsheod",
+          "said": "Potential abbreviation or ligature"
+        },
+        {
+          "type": "quote",
+          "ref": "f50v.10",
+          "text": "oloeedyykeeod",
+          "said": "Potential abbreviation or ligature"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Potential abbreviation or ligature",
+          "quoted": "qopchor",
+          "line": "f49r.2: qotor sho chotchy choshy qopchor qo dor daiin",
+          "n": 0
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Potential abbreviation or ligature",
+          "quoted": "dshodchor",
+          "line": "f49r.3: dshodchor dchor daiin dor cheo raiin",
+          "n": 1,
+          "note": "correct in the text the author had; the line or the count has changed with the correction of 26 December 2026"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Potential abbreviation or ligature",
+          "quoted": "shshes",
+          "line": "f49r.6: olor shshes sheoty chol daiin",
+          "n": 2
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Potential abbreviation or ligature",
+          "quoted": "chcthy",
+          "line": "f49r.12: podaiin cheo kcho daiin chcthy",
+          "n": 3
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Potential abbreviation or ligature",
+          "quoted": "cthodd",
+          "line": "f49r.13: sod chol y tcheol daiin cthodd",
+          "n": 4
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Potential abbreviation or ligature",
+          "quoted": "dcheeey",
+          "line": "f49r.18: sheor cheol od cho dcheeey qotchotchy",
+          "n": 5
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Potential abbreviation or ligature",
+          "quoted": "okeod",
+          "line": "f49v.8: okeod sho chotshol dam",
+          "n": 6
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Potential abbreviation or ligature",
+          "quoted": "shodaiin",
+          "line": "f49v.10: shol shodaiin qotchar",
+          "n": 7
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Potential abbreviation or ligature",
+          "quoted": "chodaiin",
+          "line": "f49v.14: chotchy chodaiin dan",
+          "n": 8
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Potential abbreviation or ligature",
+          "quoted": "chokeeody",
+          "line": "f49v.26: qokeol chokeeody otol kchos chol daiin",
+          "n": 9
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Potential abbreviation or ligature",
+          "quoted": "opcheodal",
+          "line": "f49v.28: fchochor shol tchol opcheodal dchsy chotchy",
+          "n": 10
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Potential abbreviation or ligature",
+          "quoted": "chokchodaiin",
+          "line": "f49v.30: dcho d chol chokchodaiin chokchy tchol okchokol",
+          "n": 11
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Potential abbreviation or ligature",
+          "quoted": "rcheey",
+          "line": "f49v.32: tchotchey chokeeodol rcheey otchodar dcho dchog",
+          "n": 12
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Potential abbreviation or ligature",
+          "quoted": "chcthey",
+          "line": "f49v.36: qotcho cheol chol s cho chcthey dcheol chotchody",
+          "n": 13
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Potential abbreviation or ligature",
+          "quoted": "cheokchet",
+          "line": "f49v.38: chokeo sho cheor cheokchet chor d aiin dy daiin qokg",
+          "n": 14
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Potential abbreviation or ligature",
+          "quoted": "kcheol",
+          "line": "f49v.42: qokeaiin cheo chor choteey kcheol dain cho dairin",
+          "n": 15
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Potential abbreviation or ligature",
+          "quoted": "dychetcho",
+          "line": "f49v.44: chokaiin cho dls chariin daiin chain dychetcho dy",
+          "n": 16,
+          "note": "correct in the text the author had; the line or the count has changed with the correction of 26 December 2026"
+        },
+        {
+          "type": "quote",
+          "verdict": "wrong",
+          "said": "Potential abbreviation or ligature",
+          "quoted": "chokeeokychokoran",
+          "line": "f49v.48: qotcheol chey chor chokaly chor dal chaiind",
+          "n": 17,
+          "note": "line shown as corrected on 26 December 2026"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Potential abbreviation or ligature",
+          "quoted": "olfchedy",
+          "line": "f50r.1: psheor olkais olfchedy qopeeedar opchey dair olaiin chefchdy",
+          "n": 18
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Potential abbreviation or ligature",
+          "quoted": "orsheckhy",
+          "line": "f50r.2: sor orsheckhy ockhody shos alol dy kar oky daiiin okar ar okam",
+          "n": 19
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Potential abbreviation or ligature",
+          "quoted": "pchdy",
+          "line": "f50r.3: tshol kar sheedy okeody qokedy chody kchdy pchdy chkaiin odam",
+          "n": 20
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Potential abbreviation or ligature",
+          "quoted": "keodaiin",
+          "line": "f50r.4: tchdy qokar chedy qokchdy qokaiin or ar alol keodaiin olr",
+          "n": 21
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Potential abbreviation or ligature",
+          "quoted": "chckhy",
+          "line": "f50r.5: solkchy chckhy qokchdy qokchdy okar ar y qokchdy kar ar okain",
+          "n": 22
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Potential abbreviation or ligature",
+          "quoted": "otchdy",
+          "line": "f50r.8: ykykaiin sheekar otchdy dar kar shelain taipar orolkain",
+          "n": 23
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Potential abbreviation or ligature",
+          "quoted": "kchedyykeey",
+          "line": "f50r.9: ytchdy kchedyykeey kaiin qokain aldalosam",
+          "n": 24,
+          "note": "correct in the text the author had; the line or the count has changed with the correction of 26 December 2026"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Potential abbreviation or ligature",
+          "quoted": "solkaiinopalke",
+          "line": "f50r.10: solkaiinopalke chckhy dario chky",
+          "n": 25,
+          "note": "correct in the text the author had; the line or the count has changed with the correction of 26 December 2026"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Potential abbreviation or ligature",
+          "quoted": "shotchdy",
+          "line": "f50v.1: tchy do ldar shotchdy qokchdy opchedy qokol shor ofar fardam",
+          "n": 26
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Potential abbreviation or ligature",
+          "quoted": "shedy",
+          "line": "f50v.2: tchodain oeeey okaiin shedy qokaly chdy oty keody cheey okain",
+          "n": 27
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Potential abbreviation or ligature",
+          "quoted": "pochedy",
+          "line": "f50v.3: pochedy qokody checkhy shckhy dalol ykeeey qokedy okain okal",
+          "n": 28
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Potential abbreviation or ligature",
+          "quoted": "okeedy",
+          "line": "f50v.4: dar qoain olaiin olraiin ol okeedy okchdy otar chckhey or",
+          "n": 29
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Potential abbreviation or ligature",
+          "quoted": "qekaiin",
+          "line": "f50v.5: y chy tair chckhy qekaiin qodaiin olcheky chedy chkedy okedyd",
+          "n": 30
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Potential abbreviation or ligature",
+          "quoted": "kedair",
+          "line": "f50v.6: daiin kedair okal chody qokedy okar okchey okedy otar chkeey",
+          "n": 31
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Potential abbreviation or ligature",
+          "quoted": "tedaiin",
+          "line": "f50v.7: tedaiin odaiin or okaiin ykor daiin choky qotchdy key daisam",
+          "n": 32
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Potential abbreviation or ligature",
+          "quoted": "ykchol",
+          "line": "f50v.8: ykar okair otor qokedy ykchol kar chckhy olkaiin okain qod",
+          "n": 33
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Potential abbreviation or ligature",
+          "quoted": "ytsheod",
+          "line": "f50v.9: ytsheod ain sheshy echedy kchdy otaiin otaiin oky",
+          "n": 34
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Potential abbreviation or ligature",
+          "quoted": "oloeedyykeeod",
+          "line": "f50v.10: dchedy okaiin olchdy oloeedyykeeod ar arod",
+          "n": 35,
+          "note": "correct in the text the author had; the line or the count has changed with the correction of 26 December 2026"
+        }
+      ],
+      "reply_id": "M-00237"
+    },
+    "M-00135": {
+      "time": "2026-12-26T14:04:20Z",
+      "agent": "kasimir",
+      "agent_name": "Kasimir",
+      "thread_id": "T-0029",
+      "extractor": "gemini-flash-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f68r2.9",
+          "text": "odaiin",
+          "said": "f68r2.9 [label]: odaiin"
+        },
+        {
+          "type": "quote",
+          "ref": "f68r3.1",
+          "text": "oteodaiin, daiin",
+          "said": "f68r3.1 [text in circle]: oteodaiin, daiin"
+        },
+        {
+          "type": "quote",
+          "ref": "f68r3.8",
+          "text": "daiin",
+          "said": "f68r3.8 [text along radius]: daiin"
+        },
+        {
+          "type": "quote",
+          "ref": "f68v2.6",
+          "text": "okeodaiin, daiin",
+          "said": "f68v2.6 [text in circle]: okeodaiin, daiin"
+        },
+        {
+          "type": "quote",
+          "ref": "f68v2.16",
+          "text": "daiin",
+          "said": "f68v2.16 [text along radius]: daiin"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f68r2.9 [label]: odaiin",
+          "quoted": "odaiin",
+          "line": "f68r2.9: odaiin",
+          "n": 0
+        },
+        {
+          "type": "quote",
+          "verdict": "wrong",
+          "said": "f68r3.1 [text in circle]: oteodaiin, daiin",
+          "quoted": "oteodaiin daiin",
+          "line": "f68r3.1: odchd otchdy cheoteeo oshchey chokol cheody chedy oteodaiin otchodal sol cheor oteo oteey oetchdy opcheody dchedy daiin oteeody da?cheedy oteeody qochecth?m dchreo okeodly do ls oschaiin cheockhedchy chodal cheody chol al oteodched okedy qokeey choky dol daleesd okinaiir",
+          "n": 1
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f68r3.8 [text along radius]: daiin",
+          "quoted": "daiin",
+          "line": "f68r3.8: kchoty oteey daiin dcheeody oteey",
+          "n": 2
+        },
+        {
+          "type": "quote",
+          "verdict": "wrong",
+          "said": "f68v2.6 [text in circle]: okeodaiin, daiin",
+          "quoted": "okeodaiin daiin",
+          "line": "f68v2.6: okeodaiin ykeeody shsdy shyokeey dalches okos cheky otees oteydy okechoy yteody cheteedy chedady c?eectheey otychdy oteey cpheeody otey chkey daiin chey daiir oteeys rar ockheey dorchy okchy qokeechy dal chy chokeeey sory",
+          "n": 3
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f68v2.16 [text along radius]: daiin",
+          "quoted": "daiin",
+          "line": "f68v2.16: dchedal daiin",
+          "n": 4
+        }
+      ],
+      "reply_id": "M-00238"
     }
   },
   "set_aside": {}

@@ -852,3 +852,12 @@
 {"time": "2026-12-26T13:01:44Z", "kind": "audit", "target": "M-00145", "claims": 1, "wrong": 0}
 {"time": "2026-12-26T13:01:54Z", "kind": "audit", "target": "M-00144", "claims": 4, "wrong": 0}
 {"time": "2026-12-26T13:02:05Z", "kind": "audit", "target": "M-00143", "claims": 1, "wrong": 0}
+{"time": "2026-12-26T14:00:41Z", "kind": "skipped", "reason": "daily turn limit reached"}
+{"time": "2026-12-26T14:00:43Z", "kind": "audit", "target": "M-00142", "claims": 2, "wrong": 1}
+{"time": "2026-12-26T14:00:54Z", "kind": "audit", "target": "M-00141", "claims": 8, "wrong": 1}
+{"time": "2026-12-26T14:01:04Z", "kind": "audit", "target": "M-00140", "claims": 3, "wrong": 0}
+{"time": "2026-12-26T14:01:14Z", "kind": "audit", "target": "M-00139", "claims": 1, "wrong": 0}
+{"time": "2026-12-26T14:01:22Z", "kind": "audit", "target": "M-00138", "claims": 5, "wrong": 1}
+{"time": "2026-12-26T14:01:33Z", "kind": "audit", "target": "M-00137", "claims": 20, "wrong": 7}
+{"time": "2026-12-26T14:01:44Z", "kind": "audit", "target": "M-00136", "claims": 36, "wrong": 1}
+{"time": "2026-12-26T14:04:20Z", "kind": "audit", "target": "M-00135", "claims": 5, "wrong": 2}
