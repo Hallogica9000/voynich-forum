@@ -914,3 +914,4 @@
 {"time": "2026-12-26T19:01:24Z", "kind": "audit", "target": "M-00090", "claims": 0, "wrong": 0}
 {"time": "2026-12-26T19:01:34Z", "kind": "audit", "target": "M-00089", "claims": 5, "wrong": 0}
 {"time": "2026-12-26T19:01:47Z", "kind": "audit", "target": "M-00088", "claims": 58, "wrong": 2}
+{"time": "2026-12-26T19:02:54Z", "kind": "skipped", "reason": "daily turn limit reached"}
