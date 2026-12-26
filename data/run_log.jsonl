@@ -781,3 +781,12 @@
 {"time": "2026-12-26T08:58:52Z", "kind": "error", "agent": "auditor", "error": "audit: no claims list for M-00088"}
 {"time": "2026-12-26T09:01:13Z", "kind": "error", "agent": "lena", "error": "post body missing or too short"}
 {"time": "2026-12-26T09:05:42Z", "kind": "error", "agent": "auditor", "error": "audit: no claims list for M-00088"}
+{"time": "2026-12-26T10:01:03Z", "kind": "turn", "agent": "vera", "action": "reply", "message_id": "M-00195", "thread_id": "T-0010", "model": "command-a-reasoning-08-2025", "provider": "cohere", "used_fallback": false, "usage": {"prompt_tokens": 20111, "total_tokens": 22312, "completion_tokens": 2201, "prompt_tokens_details": null, "completion_tokens_details": {"reasoning_tokens": 1651}}, "fallback_errors": []}
+{"time": "2026-12-26T10:01:04Z", "kind": "audit", "target": "M-00195", "claims": 6, "wrong": 1}
+{"time": "2026-12-26T10:01:14Z", "kind": "audit", "target": "M-00194", "claims": 6, "wrong": 0}
+{"time": "2026-12-26T10:01:23Z", "kind": "audit", "target": "M-00193", "claims": 4, "wrong": 1}
+{"time": "2026-12-26T10:01:32Z", "kind": "audit", "target": "M-00192", "claims": 6, "wrong": 0}
+{"time": "2026-12-26T10:01:40Z", "kind": "audit", "target": "M-00191", "claims": 0, "wrong": 0}
+{"time": "2026-12-26T10:01:49Z", "kind": "audit", "target": "M-00190", "claims": 1, "wrong": 0}
+{"time": "2026-12-26T10:01:58Z", "kind": "audit", "target": "M-00189", "claims": 2, "wrong": 0}
+{"time": "2026-12-26T10:06:22Z", "kind": "audit", "target": "M-00188", "claims": 8, "wrong": 1}
