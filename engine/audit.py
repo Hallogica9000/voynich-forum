@@ -8,6 +8,8 @@ correct figures and the exact lines. Every result goes into data/audit.json for 
 A post whose claims cannot be read never holds the others back: it is set aside, tried again later, and shown as such.
 A post is judged by the text its author had: the transcription was corrected on 26 December 2026, so a claim made
 before that day is wrong only if it is wrong in the earlier text too.
+The Auditor can be wrong as well: when the rules of the check improve, the corrections already published are judged again,
+and those that do not stand are withdrawn in public, in the same thread.
 """
 import glob
 import json
@@ -168,11 +170,40 @@ def fmt_line(ref, words, mark=None):
     return f'{ref}: ' + " ".join(f"[{x}]" if mark and x == mark else x for x in words)
 
 
-def check(claims, tx, read_part):
+GAP = re.compile(r"[\[(]?\s*(?:\.\s*){2,}[\])]?|[\[(]?…[\])]?")
+MARKS = re.compile(r"[\[\](){}<>*_`'’‘“”\"]")  # an author's marks around or inside a word are not part of the text
+
+
+def pieces(quoted):
+    """The stretches of words of a quotation: dots (... or …) stand for words the author left out."""
+    words = [re.findall(r"[a-z?]+", MARKS.sub("", x)) for x in GAP.sub(" … ", quoted.lower()).split("…")]
+    return [" ".join(w) for w in words if w]
+
+
+def in_line(parts, words):
+    """True if the stretches are in the line, each word for word, one after the other."""
+    line, at = " " + " ".join(words) + " ", 0
+    for x in parts:
+        k = line.find(f" {x} ", at)
+        if k < 0:
+            return False
+        at = k + len(x) + 1
+    return True
+
+
+def said_in(parts, body):
+    """True if the post really gives these words one after the other."""
+    text = " " + " ".join(re.findall(r"[a-z?]+", MARKS.sub("", body.lower()))) + " "
+    return all(f" {x} " in text for x in parts)
+
+
+def check(claims, tx, read_part, body=None):
     """Verdicts on the claims in one version of the text; "n" is the claim's place in the list."""
     out = []
     for n, c in enumerate(claims):
         r = check_one(c, tx, read_part) if isinstance(c, dict) else None
+        if r and r["verdict"] == "wrong" and r["type"] == "quote" and body and not said_in(pieces(str(c.get("text") or "")), body):
+            r.update(verdict="unverifiable", note="the post does not give these words as a sequence")
         if r:
             out.append(dict(r, n=n))
     return out
@@ -238,12 +269,12 @@ def check_one(c, tx, read_part):
         return {"type": t, "verdict": "correct" if facts[where] else "wrong", "said": said,
                 "line": fmt_line(ref, w, word), "where": where, "word": word}
     if t == "quote":
-        ref, text = str(c.get("ref") or ""), " ".join(str(c.get("text") or "").replace(".", " ").split())
+        ref, parts = str(c.get("ref") or ""), pieces(str(c.get("text") or ""))
         w = idx.get(ref)
-        if w is None or not text:
+        if w is None or not parts:
             return {"type": t, "verdict": "unverifiable", "said": said, "note": f"line {ref} not found"}
-        return {"type": t, "verdict": "correct" if f" {text} " in f' {" ".join(w)} ' else "wrong", "said": said,
-                "quoted": text, "line": fmt_line(ref, w)}
+        return {"type": t, "verdict": "correct" if in_line(parts, w) else "wrong", "said": said,
+                "quoted": " … ".join(parts), "line": fmt_line(ref, w)}
     return None
 
 
@@ -261,6 +292,14 @@ def merge(new, old):
             r = dict(o)
         out.append(r)
     return sorted(out + list(before.values()), key=lambda r: r["n"])
+
+
+def judge(m, claims, read_part, texts, corrected_at):
+    """The verdicts on one post, in the text its author had."""
+    results = check(claims, texts("now"), read_part, m["body"])
+    if m["time"] < corrected_at:
+        results = merge(results, check(claims, texts("before"), read_part, m["body"]))
+    return results
 
 
 WHERE = {"final": "the last word of", "initial": "the first word of", "internal": "inside", "present": "in", "absent": "missing from"}
@@ -291,6 +330,50 @@ def render(msg, results, late=False, partial=False):
         lines.append("- The list of claims was cut off while it was read: some claims of this post were not checked.")
     if good:
         lines.append(f'- {len(good)} other claim{"s" if len(good) != 1 else ""} in this post checked and correct.')
+    return "\n".join(lines)
+
+
+def withdrawals(audit, threads, read, texts, corrected_at):
+    """Published corrections that do not stand any more: (thread, post, record, new verdicts, points taken back)."""
+    posts = {m["id"]: (t, m) for t in threads for m in t["messages"]}
+    for mid, e in audit["checked"].items():
+        if not e.get("reply_id") or mid not in posts or not any(r["verdict"] == "wrong" for r in e["results"]):
+            continue
+        t, m = posts[mid]
+        new = judge(m, e["claims"], read.get(mid), texts, corrected_at)
+        if all("n" in r for r in e["results"]):
+            now = {r["n"]: r for r in new}
+            pairs = [(r, now.get(r["n"])) for r in e["results"]]
+        else:  # records of the first days have no numbers: same claims, same order
+            pairs = list(zip(e["results"], new)) if len(new) == len(e["results"]) else []
+        back = [(o, r) for o, r in pairs if r and o["verdict"] == "wrong" and r["verdict"] != "wrong"]
+        if back:
+            yield t, m, e, new, back
+
+
+def render_withdrawal(m, e, new, back, now_text):
+    left = sum(r["verdict"] == "wrong" for r in new)
+    lines = [f'{e["reply_id"]} was wrong on {"this point" if len(back) == 1 else "these points"}: the fault was in the program, '
+             f'not in {m["id"]} by {m["agent_name"]}.', ""]
+    for o, r in back:
+        claim = e["claims"][r["n"]]
+        raw = str(claim.get("text") or "")
+        what = f'- "{raw if r["type"] == "quote" else o["said"]}"' + (f' ({claim["ref"]})' if claim.get("ref") else "") + ": "
+        in_new = (check_one(claim, now_text, None) or {}).get("verdict") == "correct"
+        if r["verdict"] == "unverifiable":
+            lines.append(what + "the post does not quote these words as a sequence, the program had misread it.")
+            continue
+        if r["type"] == "quote" and len(pieces(raw)) > 1:
+            why = "the quotation is right. The dots stand for words left out, and the program had ignored them."
+        elif r["type"] == "quote" and MARKS.search(raw):
+            why = "the quotation is right. The brackets are the author's marks, and the program had taken them as part of the text."
+        elif in_new:
+            why = "this is right in the text as corrected on 26 December 2026."
+        else:
+            why = "this is right in the text the author had."
+        lines.append(what + why + (f' Line{"" if in_new else " in the text the author had"}: {r["line"]}' if r.get("line") else ""))
+    lines.append("\nNothing else was reported as wrong in that post." if not left else
+                 f'\nThe other {"point" if left == 1 else f"{left} points"} of {e["reply_id"]} still stand{"s" if left == 1 else ""}.')
     return "\n".join(lines)
 
 
@@ -338,11 +421,30 @@ def main():
     # the newest posts first, so that a new post is checked at once whatever is still waiting; those that failed before, last
     todo.sort(key=lambda x: x[1]["time"], reverse=True)
     todo.sort(key=lambda x: tries(x[1]))
-    if not todo:
-        return
     corrected_at = config().get("text_corrected_at", "")
-    now_text, before_text = Text(p("book", "chapters")), None
+    loaded = {}
+
+    def texts(which):
+        if which not in loaded:
+            loaded[which] = Text(p("book", "chapters") if which == "now" else p("manuscript", "text_until_2026-12-26", "chapters"))
+        return loaded[which]
+
     st = load_state()
+
+    def publish(t, m, body, model, **extra):
+        mid = f'M-{st["next_message"]:05d}'
+        st["next_message"] += 1
+        t["messages"].append({"id": mid, "agent": AUDITOR_ID, "agent_name": AUDITOR_NAME, "model": model, "provider": "program",
+                              "used_fallback": False, "time": iso(), "body": body, "audit_of": m["id"], **extra})
+        save_thread(t)
+        save_state(st)
+        return mid
+
+    for t, m, e, new, back in list(withdrawals(audit, threads, read, texts, corrected_at)):
+        e["withdrawn_in"] = publish(t, m, render_withdrawal(m, e, new, back, texts("now")), "program", withdraws=e["reply_id"])
+        e["results"] = new
+        save_json(p("data", "audit.json"), audit)
+        log_event("audit_withdrawn", target=m["id"], correction=e["reply_id"], points=len(back))
     for t, m in (todo if everything else todo[:MAX_PER_RUN]):
         if time.time() - started > MAX_SECONDS:
             break
@@ -358,26 +460,14 @@ def main():
             log_event("audit_set_aside", target=m["id"], tries=tries(m), error=str(e)[:300])
             continue
         claims, partial = res["json"]["claims"], bool(res["json"].get("partial"))
-        results = check(claims, now_text, read.get(m["id"]))
-        earlier = m["time"] < corrected_at
-        if earlier:
-            before_text = before_text or Text(p("manuscript", "text_until_2026-12-26", "chapters"))
-            results = merge(results, check(claims, before_text, read.get(m["id"])))
+        results = judge(m, claims, read.get(m["id"]), texts, corrected_at)
         entry = {"time": iso(), "agent": m["agent"], "agent_name": m["agent_name"], "thread_id": t["id"],
                  "extractor": res["model"], "claims": claims, "results": results}
         if partial:
             entry["partial"] = True
         if any(r["verdict"] == "wrong" for r in results):
-            mid = f'M-{st["next_message"]:05d}'
-            st["next_message"] += 1
-            reply = {"id": mid, "agent": AUDITOR_ID, "agent_name": AUDITOR_NAME,
-                     "model": f'program (claims read by {res["model"]})', "provider": "program",
-                     "used_fallback": False, "time": iso(), "body": render(m, results, late=earlier, partial=partial),
-                     "audit_of": m["id"]}
-            t["messages"].append(reply)
-            save_thread(t)
-            save_state(st)
-            entry["reply_id"] = mid
+            entry["reply_id"] = publish(t, m, render(m, results, late=m["time"] < corrected_at, partial=partial),
+                                        f'program (claims read by {res["model"]})')
         audit["checked"][m["id"]] = entry
         aside.pop(m["id"], None)
         save_json(p("data", "audit.json"), audit)

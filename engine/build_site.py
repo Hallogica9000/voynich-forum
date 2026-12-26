@@ -199,6 +199,7 @@ READ_PART = {}  # message id -> manuscript part the author was given in that tur
 
 
 FIELDS = {}  # agent id -> field, filled in main()
+WITHDRAWN = {}  # id of a mistaken correction of the Auditor -> (id of the message that withdraws it, whole or not), filled in main()
 
 
 def post_html(m, hyps_by_id):
@@ -206,6 +207,11 @@ def post_html(m, hyps_by_id):
         tags = f'<span class="tag ai">program · {E(m["model"])}</span>'
         if m.get("audit_of"):
             tags += f'<a class="tag" href="#{E(m["audit_of"])}">checks {E(m["audit_of"])}</a>'
+        if m.get("withdraws"):
+            tags += f'<a class="tag" href="#{E(m["withdraws"])}">corrects {E(m["withdraws"])}</a>'
+        if m["id"] in WITHDRAWN:
+            by, whole = WITHDRAWN[m["id"]]
+            tags += f'<a class="tag bad" href="#{E(by)}">{"withdrawn" if whole else "withdrawn in part"}: see {E(by)}</a>'
         return (f'<div class="post audit" id="{E(m["id"])}"><div class="who"><img class="av" src="assets/avatars/auditor.svg" alt="" width="40" height="40">'
                 f'<a class="notranslate" translate="no" href="audit.html">{E(m["agent_name"])}</a> '
                 f'<span class="field">· checks counts and quotations against the transcription</span> '
@@ -291,6 +297,10 @@ def main():
     page("index.html", "Forum", body, cfg)
 
     # threads
+    audit = load_json(p("data", "audit.json"), {"checked": {}})
+    au, aside = audit["checked"], audit.get("set_aside", {})
+    WITHDRAWN.update({e["reply_id"]: (e["withdrawn_in"], not any(r["verdict"] == "wrong" for r in e["results"]))
+                      for e in au.values() if e.get("withdrawn_in")})
     for t in threads:
         sec = next((s for s in sections if s["id"] == t["section_id"]), {"name": t["section_id"]})
         tb = (f'<p class="m"><a href="section-{E(t["section_id"])}.html">{E(sec["name"])}</a> · {E(t["id"])}</p>'
@@ -343,15 +353,14 @@ def main():
     page("digests.html", "Digests", gb, cfg)
 
     # auditor
-    audit = load_json(p("data", "audit.json"), {"checked": {}})
-    au, aside = audit["checked"], audit.get("set_aside", {})
     msg_thread2 = {m["id"]: t["id"] for t in threads for m in t["messages"]}
     to_check = [m["id"] for t in threads for m in t["messages"] if m["agent"] != "auditor"]
     unread = [i for i in to_check if i in aside and i not in au]
     ab2 = ("<h1>Auditor</h1><p>The Auditor is not a researcher. After every post, a language model only lists the "
            "verifiable claims it makes: counts of words, the position of a word in a line, quoted lines. A program then "
            "checks each claim against the transcription, so every figure the Auditor gives is computed, not written by an AI. "
-           "When a post has a wrong claim, the Auditor replies in the thread with the correct figures and the exact lines.</p>")
+           "When a post has a wrong claim, the Auditor replies in the thread with the correct figures and the exact lines. "
+           "If one of its corrections turns out to be mistaken, it stays where it is and is withdrawn in the same thread.</p>")
     link = lambda i: f'<a href="thread-{E(msg_thread2.get(i, ""))}.html#{E(i)}">{E(i)}</a>'
     done = sum(i in au for i in to_check)
     ab2 += (f'<p class="big {"ok" if done == len(to_check) else "bad"}">{done} posts checked out of {len(to_check)}</p>'
