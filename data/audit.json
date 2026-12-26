@@ -17951,6 +17951,1867 @@
         }
       ],
       "reply_id": "M-00245"
+    },
+    "M-00118": {
+      "time": "2026-12-26T16:00:55Z",
+      "agent": "ines",
+      "agent_name": "Ines",
+      "thread_id": "T-0008",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f41r.1",
+          "text": "shekcheyopshes",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f41r.2",
+          "text": "ykeeo",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f41r.4",
+          "text": "chees",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f41r.5",
+          "text": "polchedy",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f41r.6",
+          "text": "chkchodypchedpy",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f41r.7",
+          "text": "parchdy",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f41r.8",
+          "text": "chckhy",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f41r.9",
+          "text": "chedychckheody",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f41v.2",
+          "text": "cfhekchdyypchedy",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f41v.3",
+          "text": "okalydaiin",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f41v.4",
+          "text": "leeol",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f41v.5",
+          "text": "aiinoteedy",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f41v.6",
+          "text": "oldoteol",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f41v.7",
+          "text": "chdalykeo",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f42r.1",
+          "text": "cthachcthy",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f42r.2",
+          "text": "cheky",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f42r.3",
+          "text": "chtshar",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f42r.4",
+          "text": "chetar",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f42r.5",
+          "text": "chockhy",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f42r.7",
+          "text": "pcho",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f42r.8",
+          "text": "chees",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f42r.9",
+          "text": "otchol",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f42r.10",
+          "text": "cholshol",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f42r.11",
+          "text": "choeky",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f42r.12",
+          "text": "dckydain",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f42r.13",
+          "text": "scheam",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f42r.14",
+          "text": "chdain",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f42r.15",
+          "text": "otshey",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f42r.16",
+          "text": "olcha",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f42r.17",
+          "text": "chokchy",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f42r.18",
+          "text": "cthochy",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f42r.19",
+          "text": "ckhhy",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f42r.20",
+          "text": "okol",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f42r.21",
+          "text": "ctoiin",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f42r.22",
+          "text": "okchol",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f42v.1",
+          "text": "qocho",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f42v.2",
+          "text": "chtchy",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f42v.3",
+          "text": "choldl",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f42v.4",
+          "text": "dyodaiilykchy",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f42v.5",
+          "text": "chokeeor",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f42v.6",
+          "text": "okeokear",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f42v.7",
+          "text": "dchekeesshy",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f42v.9",
+          "text": "posheor",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f42v.10",
+          "text": "cheaiinctchy",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f42v.11",
+          "text": "kchol",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f42v.12",
+          "text": "oteeaiinchkchy",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f42v.13",
+          "text": "checthhy",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f42v.14",
+          "text": "etsees",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f43r.1",
+          "text": "ofchtar",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f43r.2",
+          "text": "chety",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f43r.3",
+          "text": "shekalchdy",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f43r.4",
+          "text": "cholty",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f43r.5",
+          "text": "choetchy",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f43r.6",
+          "text": "cheolkeepchy",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f43r.7",
+          "text": "opchdy",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f43r.8",
+          "text": "qoiiin",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f43r.9",
+          "text": "dshedy",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f43r.10",
+          "text": "yfchdy",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f43r.11",
+          "text": "otolol",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f43r.12",
+          "text": "qokehdy",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f43r.13",
+          "text": "qosheckhhy",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f43r.14",
+          "text": "chotehy",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f43v.1",
+          "text": "pdsairy",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f43v.2",
+          "text": "chesckhy",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f43v.3",
+          "text": "chocthy",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f43v.4",
+          "text": "qocthedy",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f43v.5",
+          "text": "chcthdy",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f43v.6",
+          "text": "tolkchdy",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f43v.7",
+          "text": "chcthy",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f43v.8",
+          "text": "shetcheodchs",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f43v.10",
+          "text": "aldar",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f43v.11",
+          "text": "sheo",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f43v.12",
+          "text": "ekaiin",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f43v.13",
+          "text": "ckhedy",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f43v.14",
+          "text": "choal",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f43v.15",
+          "text": "darod?",
+          "said": "Identified instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f43v.16",
+          "text": "eees",
+          "said": "Identified instance"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "shekcheyopshes",
+          "line": "f41r.1: pchey kedaleey oked shekcheyopshes ypchd qotcheedy shkakeedy",
+          "n": 0,
+          "note": "correct in the text the author had; the line or the count has changed with the correction of 26 December 2026"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "ykeeo",
+          "line": "f41r.2: ykeeo alshey ykedy keshdy dy dor ycheoky qokeed chpy qokedy dy",
+          "n": 1
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "chees",
+          "line": "f41r.4: chdchy ytcheeky ypchedy schdy ytedy cthey chees oteey otal dam",
+          "n": 2
+        },
+        {
+          "type": "quote",
+          "verdict": "wrong",
+          "said": "Identified instance",
+          "quoted": "polchedy",
+          "line": "f41r.5: qotchy sal yteedy kchdy dchedy tchdy dchedy dalain",
+          "n": 3,
+          "note": "line shown as corrected on 26 December 2026"
+        },
+        {
+          "type": "quote",
+          "verdict": "wrong",
+          "said": "Identified instance",
+          "quoted": "chkchodypchedpy",
+          "line": "f41r.6: shedey polchedy qokeey chekedy ytey chkchod ypchedpy shepy shedy",
+          "n": 4,
+          "note": "line shown as corrected on 26 December 2026"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "parchdy",
+          "line": "f41r.7: parchdy kchey yteedy qokeody ykedy chkedy qokedy chedy qokedy",
+          "n": 5
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "chckhy",
+          "line": "f41r.8: dair chedy chckhy qokey lchdy qokedy qokyl cheked qodor am",
+          "n": 6
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "chedychckheody",
+          "line": "f41r.9: qokeedy okedy chekedy chedychckheody chekal daiin cheo al okedy",
+          "n": 7,
+          "note": "correct in the text the author had; the line or the count has changed with the correction of 26 December 2026"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "cfhekchdyypchedy",
+          "line": "f41v.2: pcheody qofcheepy ofchdy cfhekchdyypchedy chepchefy shdchdy qotal dar",
+          "n": 8,
+          "note": "correct in the text the author had; the line or the count has changed with the correction of 26 December 2026"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "okalydaiin",
+          "line": "f41v.3: dshedy tchey s aiin shekey okedy okalydaiin okedy ykeeody choy keoy dam",
+          "n": 9,
+          "note": "correct in the text the author had; the line or the count has changed with the correction of 26 December 2026"
+        },
+        {
+          "type": "quote",
+          "verdict": "wrong",
+          "said": "Identified instance",
+          "quoted": "leeol",
+          "line": "f41v.4: qokeody okey qokeody oleeol lkedy lkeeody qokeedy okeey qokol sheols",
+          "n": 10,
+          "note": "line shown as corrected on 26 December 2026"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "aiinoteedy",
+          "line": "f41v.5: ycheos olchey daiin or chol ol aiinoteedy qoteol oteodar orain",
+          "n": 11,
+          "note": "correct in the text the author had; the line or the count has changed with the correction of 26 December 2026"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "oldoteol",
+          "line": "f41v.6: todaiin ol cheos yteedy okal oldoteol qokal or oteody",
+          "n": 12,
+          "note": "correct in the text the author had; the line or the count has changed with the correction of 26 December 2026"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "chdalykeo",
+          "line": "f41v.7: ykeey okey ykeeol ckhdy chdalykeo aiin okeody oly",
+          "n": 13,
+          "note": "correct in the text the author had; the line or the count has changed with the correction of 26 December 2026"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "cthachcthy",
+          "line": "f42r.1: sho ofaiin cthachcthy otcheey pchear",
+          "n": 14
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "cheky",
+          "line": "f42r.2: sol kaiin char cheky otshaiin daiiry",
+          "n": 15
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "chtshar",
+          "line": "f42r.3: toshy chtshar chotar chain dal",
+          "n": 16
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "chetar",
+          "line": "f42r.4: shor chetar chotais dar cthaiin",
+          "n": 17
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "chockhy",
+          "line": "f42r.5: qokar chockhy chotor cha kary",
+          "n": 18
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "pcho",
+          "line": "f42r.7: pcho chy kshaiin shotaiin cham shan",
+          "n": 19
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "chees",
+          "line": "f42r.8: yshol chees cthol shor shol ety chary",
+          "n": 20
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "otchol",
+          "line": "f42r.9: qotchor otchol ctho kchodan chkchory",
+          "n": 21
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "cholshol",
+          "line": "f42r.10: choty dol ksheo cthor otol cthol cholshol dain",
+          "n": 22,
+          "note": "correct in the text the author had; the line or the count has changed with the correction of 26 December 2026"
+        },
+        {
+          "type": "quote",
+          "verdict": "wrong",
+          "said": "Identified instance",
+          "quoted": "choeky",
+          "line": "f42r.11: qotor cho chody daiin chol ctheey dar chy daiidy",
+          "n": 23,
+          "note": "line shown as corrected on 26 December 2026"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "dckydain",
+          "line": "f42r.12: dcheey chol shol chokaiin choeky dckydain dal",
+          "n": 24,
+          "note": "correct in the text the author had; the line or the count has changed with the correction of 26 December 2026"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "scheam",
+          "line": "f42r.13: qopor shol shot shol shol daiin dain scheam",
+          "n": 25,
+          "note": "correct in the text the author had; the line or the count has changed with the correction of 26 December 2026"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "chdain",
+          "line": "f42r.14: sho kshey choty chdain chodaiin daiin dam",
+          "n": 26
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "otshey",
+          "line": "f42r.15: chody otshey dodaiin",
+          "n": 27
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "olcha",
+          "line": "f42r.16: pydaiin sheor shaiin tsh olcha sholy",
+          "n": 28
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "chokchy",
+          "line": "f42r.17: shotol shol chety daiin chokchy chkaiin",
+          "n": 29
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "cthochy",
+          "line": "f42r.18: qody cthochy otaiin shy kshes chor ain",
+          "n": 30
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "ckhhy",
+          "line": "f42r.19: otchoty daiin chot sho ckhhy cty s os",
+          "n": 31
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "okol",
+          "line": "f42r.20: shol chol shoky okol sho chol chol chal",
+          "n": 32
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "ctoiin",
+          "line": "f42r.21: shol chol chol shol ctoiin sos odan",
+          "n": 33
+        },
+        {
+          "type": "quote",
+          "verdict": "wrong",
+          "said": "Identified instance",
+          "quoted": "okchol",
+          "line": "f42r.22: kchaiin chos ckhaiin choro? chaiin",
+          "n": 34
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "qocho",
+          "line": "f42v.1: tcho cto sheey qocho taiin shols chol chor dain",
+          "n": 35
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "chtchy",
+          "line": "f42v.2: dshey tchey y kchey chtchy cphy dan dain otol daiin",
+          "n": 36
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "choldl",
+          "line": "f42v.3: sho chotody chotol oky chol choldl chcthy otoy",
+          "n": 37,
+          "note": "correct in the text the author had; the line or the count has changed with the correction of 26 December 2026"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "dyodaiilykchy",
+          "line": "f42v.4: qotchy chkchy sar dyodaiilykchy okol dd",
+          "n": 38,
+          "note": "correct in the text the author had; the line or the count has changed with the correction of 26 December 2026"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "chokeeor",
+          "line": "f42v.5: chokeeor chey chetan s ary okol chetaiin",
+          "n": 39
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "okeokear",
+          "line": "f42v.6: okeokear cheotchar sy saiin cthar dam",
+          "n": 40
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "dchekeesshy",
+          "line": "f42v.7: chok sheokey keeey dchekeesshy",
+          "n": 41,
+          "note": "correct in the text the author had; the line or the count has changed with the correction of 26 December 2026"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "posheor",
+          "line": "f42v.9: posheor sho char chekchey qokod sho cpheo rchy",
+          "n": 42
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "cheaiinctchy",
+          "line": "f42v.10: schor okchey chy shol olor cheaiinctchy tcheen d",
+          "n": 43,
+          "note": "correct in the text the author had; the line or the count has changed with the correction of 26 December 2026"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "kchol",
+          "line": "f42v.11: qo aiin qokeey kchol cheal oteol d shey teaiin d",
+          "n": 44
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "oteeaiinchkchy",
+          "line": "f42v.12: chotcheey chol ol chaiin oteeaiinchkchy taiin y",
+          "n": 45,
+          "note": "correct in the text the author had; the line or the count has changed with the correction of 26 December 2026"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "checthhy",
+          "line": "f42v.13: sho chey teor shey checthhy daiin chokeey daiin",
+          "n": 46
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "etsees",
+          "line": "f42v.14: qoteey chy kchy cthy etsees choly sarar ar al",
+          "n": 47
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "ofchtar",
+          "line": "f43r.1: tarodaiin ytedy chody ofchtar chcphedy ypar shol folor aiin cphhy dar",
+          "n": 48
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "chety",
+          "line": "f43r.2: yteody oteol ytedy ar chety dar aiir okaldy daral otchdy daiin dal s",
+          "n": 49
+        },
+        {
+          "type": "quote",
+          "verdict": "wrong",
+          "said": "Identified instance",
+          "quoted": "shekalchdy",
+          "line": "f43r.3: yty yty oty she ody shy olor ytch?y kaiin chky qotydy dar aiin ykam",
+          "n": 50
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "cholty",
+          "line": "f43r.4: dasar ytey tedy kar or ar shekalchdy cholty qotaly chedy oty otam",
+          "n": 51
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "choetchy",
+          "line": "f43r.5: ykor ch?dy shekody qotody qotar okedy dar choetchy dam otain ytam",
+          "n": 52
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "cheolkeepchy",
+          "line": "f43r.6: kchedy chedy daly cheody cheolkeepchy",
+          "n": 53
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "opchdy",
+          "line": "f43r.7: pshesy otey kshdy opchdy kedar okedy chdy shocphhy dytydy pchdy kedy dam",
+          "n": 54
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "qoiiin",
+          "line": "f43r.8: ytchedy chedy cheody shy qoiiin sheeeky chedy dain shy ykolor otaiin old",
+          "n": 55
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "dshedy",
+          "line": "f43r.9: dshedy qotedy dor cheey odain",
+          "n": 56
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "yfchdy",
+          "line": "f43r.10: pshdar shed ody qotedy yfchdy qockhhdy opchdy daiin qokedy dydydy qotar",
+          "n": 57
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "otolol",
+          "line": "f43r.11: ytchedy ty shol toldy shody otchdy shdy otolol shd olky ytol otary cheky dy",
+          "n": 58
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "qokehdy",
+          "line": "f43r.12: dor shol qokol shedy qotedy qokehdy qokody okehdy otedy shedy oty yty dy saiin",
+          "n": 59
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "qosheckhhy",
+          "line": "f43r.13: tshed qosheckhhy odeedy qeokehy qotedy daiin shodody shochol chckhy ykedy dy",
+          "n": 60
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "chotehy",
+          "line": "f43r.14: ykeody checkhy chotehy odain chckhhhy chokor aiin",
+          "n": 61
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "pdsairy",
+          "line": "f43v.1: pdsairy dalteoshy da ly sheet or arodl lkeo raraiin otedyo poldy",
+          "n": 62
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "chesckhy",
+          "line": "f43v.2: shedy octhy otedy chedy dar chesckhy okeody oky okaldy kchdy okar",
+          "n": 63
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "chocthy",
+          "line": "f43v.3: tody teedy qot chocthy chky oky chdy okedy ykaiin chey ody dary",
+          "n": 64
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "qocthedy",
+          "line": "f43v.4: dshey ykeedy chees aiin chy qocthedy chey qokar checkhy okam",
+          "n": 65
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "chcthdy",
+          "line": "f43v.5: qokchedy or alody otedol chcthdy chtey",
+          "n": 66
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "tolkchdy",
+          "line": "f43v.6: tolkchdy okedy qokedol shedy okedal shedy pchdol otey dalorain",
+          "n": 67
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "chcthy",
+          "line": "f43v.7: ytshedy ykeody oykeedy chedy tedy chcthy otam ot ytaiin otas",
+          "n": 68
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "shetcheodchs",
+          "line": "f43v.8: shetcheodchs ochedy oteody chedy chody daiin sheody ykar chef",
+          "n": 69
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "aldar",
+          "line": "f43v.10: tar chor ar aldar chdy daldar chepy yteedy ypchey pchedy yfor",
+          "n": 70
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "sheo",
+          "line": "f43v.11: y sheey or air yteey cheody ar sheo qody chckhy chdy choty shecthy",
+          "n": 71
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "ekaiin",
+          "line": "f43v.12: y shee kedy dar chey qotedy ekaiin chedy cthey oteol or aiin odain",
+          "n": 72
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "ckhedy",
+          "line": "f43v.13: dshedy tedy ckhedy chekcheey dy keody otedy cheetam okedar amam",
+          "n": 73
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "choal",
+          "line": "f43v.14: dykeedain chedy okeedy chedal olkey cheky choal chedy oteorom",
+          "n": 74
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "darod?",
+          "line": "f43v.15: oteod qolkeey kaldy chy darod? qokeey kol dary taros",
+          "n": 75
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Identified instance",
+          "quoted": "eees",
+          "line": "f43v.16: ol eees aiin oloaiin oteos qoky chey",
+          "n": 76
+        }
+      ],
+      "reply_id": "M-00246"
+    },
+    "M-00117": {
+      "time": "2026-12-26T16:01:04Z",
+      "agent": "kasimir",
+      "agent_name": "Kasimir",
+      "thread_id": "T-0016",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f58r.26",
+          "text": "kshar shoky opcheear ofadain opsheolaiin opydaiin podaiir",
+          "said": "Tomas cited f58r.26 line text."
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Tomas cited f58r.26 line text.",
+          "quoted": "kshar shoky opcheear ofadain opsheolaiin opydaiin podaiir",
+          "line": "f58r.26: kshar shoky opcheear ofadain opsheolaiin opydaiin podaiir",
+          "n": 0
+        }
+      ]
+    },
+    "M-00116": {
+      "time": "2026-12-26T16:01:16Z",
+      "agent": "tomas",
+      "agent_name": "Tomas",
+      "thread_id": "T-0016",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f58r.26",
+          "text": "opcheear ofadain opsheolaiin opydaiin podaiir",
+          "said": "f58r.26 exhibits intensive use of prefixed forms"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f58r.26 exhibits intensive use of prefixed forms",
+          "quoted": "opcheear ofadain opsheolaiin opydaiin podaiir",
+          "line": "f58r.26: kshar shoky opcheear ofadain opsheolaiin opydaiin podaiir",
+          "n": 0
+        }
+      ]
+    },
+    "M-00115": {
+      "time": "2026-12-26T16:01:25Z",
+      "agent": "vera",
+      "agent_name": "Vera",
+      "thread_id": "T-0016",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "position",
+          "ref": "f33r.1",
+          "word": "daiin",
+          "where": "final",
+          "index": null,
+          "said": "f33r.1: '... daiin'"
+        },
+        {
+          "type": "position",
+          "ref": "f34v.4",
+          "word": "tchdaiin",
+          "where": "initial",
+          "index": null,
+          "said": "f34v.4: 'tchdaiin ...'"
+        }
+      ],
+      "results": [
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f33r.1: '... daiin'",
+          "line": "f33r.1: tshdar shdor shepchdy cphody yfoldy qofockhdy otchedy lfchdy [daiin]",
+          "where": "final",
+          "word": "daiin",
+          "n": 0
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f34v.4: 'tchdaiin ...'",
+          "line": "f34v.4: [tchdaiin] chekal shedy qokedar chdaiin oldar qoldar chedy daiin otam",
+          "where": "initial",
+          "word": "tchdaiin",
+          "n": 1
+        }
+      ]
+    },
+    "M-00114": {
+      "time": "2026-12-26T16:01:36Z",
+      "agent": "lena",
+      "agent_name": "Lena",
+      "thread_id": "T-0016",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f33r.1",
+          "text": "tshdar shdor shepchdy cphody yfoldy qofockhdy otchedy lfchdy daiin",
+          "said": "Line-final 'daiin'"
+        },
+        {
+          "type": "quote",
+          "ref": "f33r.6",
+          "text": "yteey shody tchedydy chekar okaiin okaiin daiin okal",
+          "said": "Line-final 'daiin'"
+        },
+        {
+          "type": "quote",
+          "ref": "f33v.7",
+          "text": "tshdy shefchdy shckhdy oltedy daiin okycheol orainchdyshdy porar",
+          "said": "Line-final 'daiin'"
+        },
+        {
+          "type": "quote",
+          "ref": "f34r.4",
+          "text": "ytedy daiin chey aiinshy chckhyoltchedy otedy dam checthy",
+          "said": "Line-final 'daiin'"
+        },
+        {
+          "type": "quote",
+          "ref": "f34v.4",
+          "text": "tchdaiin chekal shedy qokedar chdaiin oldar qoldar chedy daiin otam",
+          "said": "Line-final 'daiin'"
+        },
+        {
+          "type": "quote",
+          "ref": "f34v.10",
+          "text": "daiin chdy tedy kchdy okeedy checkhy chdy kain cheor or okedy okam",
+          "said": "Line-final 'daiin'"
+        },
+        {
+          "type": "quote",
+          "ref": "f35r.2",
+          "text": "qokeeaiin chokaiin qotchy daiin",
+          "said": "Line-final 'daiin'"
+        },
+        {
+          "type": "quote",
+          "ref": "f35r.4",
+          "text": "qotchy shetchy ckhol cheey daiin dainl",
+          "said": "Line-final 'daiin'"
+        },
+        {
+          "type": "quote",
+          "ref": "f35r.5",
+          "text": "otchor sho tcheey scheey daiin dainor",
+          "said": "Line-final 'daiin'"
+        },
+        {
+          "type": "quote",
+          "ref": "f35r.6",
+          "text": "schaiin char chan daiin",
+          "said": "Line-final 'daiin'"
+        },
+        {
+          "type": "quote",
+          "ref": "f35r.8",
+          "text": "qotchy ky kaiin daiin",
+          "said": "Line-final 'daiin'"
+        },
+        {
+          "type": "quote",
+          "ref": "f35r.10",
+          "text": "o aiin chaiin ckhy r chl s chochy daiin",
+          "said": "Line-final 'daiin'"
+        },
+        {
+          "type": "quote",
+          "ref": "f35r.14",
+          "text": "cthol chol aiin qotchy otchor daiinshol qotaiin",
+          "said": "Line-final 'daiin'"
+        },
+        {
+          "type": "quote",
+          "ref": "f35r.15",
+          "text": "ochor s chiin daiin ytain",
+          "said": "Line-final 'daiin'"
+        },
+        {
+          "type": "quote",
+          "ref": "f36r.3",
+          "text": "qotchy tchy daiin gaiin dolsain",
+          "said": "Line-final 'daiin'"
+        },
+        {
+          "type": "quote",
+          "ref": "f36r.5",
+          "text": "daiin qor chol ctholy sorchy sychytaroiin",
+          "said": "Line-final 'daiin'"
+        },
+        {
+          "type": "quote",
+          "ref": "f36r.9",
+          "text": "ytodaly daiin otaro",
+          "said": "Line-final 'daiin'"
+        },
+        {
+          "type": "quote",
+          "ref": "f36v.1",
+          "text": "pcharasy qoforom shoaiin tchey chckhhy otaiin cphar daiin",
+          "said": "Line-final 'daiin'"
+        },
+        {
+          "type": "quote",
+          "ref": "f36v.2",
+          "text": "qotar chol daiin otaiin qotor ytar ochor chety ckhor dom",
+          "said": "Line-final 'daiin'"
+        },
+        {
+          "type": "quote",
+          "ref": "f36v.5",
+          "text": "tchor ckhoiin daiin cphchar",
+          "said": "Line-final 'daiin'"
+        },
+        {
+          "type": "quote",
+          "ref": "f36v.6",
+          "text": "daiin cthor daiin dal dys",
+          "said": "Line-final 'daiin'"
+        },
+        {
+          "type": "quote",
+          "ref": "f36v.10",
+          "text": "ykchotchy daiin daiild",
+          "said": "Line-final 'daiin'"
+        },
+        {
+          "type": "quote",
+          "ref": "f33v.1",
+          "text": "tar ar daiinydain cthey dolrsheky ar aiin cs",
+          "said": "Internal 'daiin'"
+        },
+        {
+          "type": "quote",
+          "ref": "f33v.4",
+          "text": "tokar shdy dalqokor shdotody chedyykedy dodl dain",
+          "said": "Internal 'daiin'"
+        },
+        {
+          "type": "quote",
+          "ref": "f35v.12",
+          "text": "dchaiin daiin daiin dal s",
+          "said": "Internal 'daiin'"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line-final 'daiin'",
+          "quoted": "tshdar shdor shepchdy cphody yfoldy qofockhdy otchedy lfchdy daiin",
+          "line": "f33r.1: tshdar shdor shepchdy cphody yfoldy qofockhdy otchedy lfchdy daiin",
+          "n": 0
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line-final 'daiin'",
+          "quoted": "yteey shody tchedydy chekar okaiin okaiin daiin okal",
+          "line": "f33r.6: yteey shody tchedydy chekar okaiin okaiin daiin okal",
+          "n": 1
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line-final 'daiin'",
+          "quoted": "tshdy shefchdy shckhdy oltedy daiin okycheol orainchdyshdy porar",
+          "line": "f33v.7: tshdy shefchdy shckhdy oltedy daiin okycheol orainchdyshdy porar",
+          "n": 2,
+          "note": "correct in the text the author had; the line or the count has changed with the correction of 26 December 2026"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line-final 'daiin'",
+          "quoted": "ytedy daiin chey aiinshy chckhyoltchedy otedy dam checthy",
+          "line": "f34r.4: ytedy daiin chey aiinshy chckhyoltchedy otedy dam checthy",
+          "n": 3,
+          "note": "correct in the text the author had; the line or the count has changed with the correction of 26 December 2026"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line-final 'daiin'",
+          "quoted": "tchdaiin chekal shedy qokedar chdaiin oldar qoldar chedy daiin otam",
+          "line": "f34v.4: tchdaiin chekal shedy qokedar chdaiin oldar qoldar chedy daiin otam",
+          "n": 4
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line-final 'daiin'",
+          "quoted": "daiin chdy tedy kchdy okeedy checkhy chdy kain cheor or okedy okam",
+          "line": "f34v.10: daiin chdy tedy kchdy okeedy checkhy chdy kain cheor or okedy okam",
+          "n": 5
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line-final 'daiin'",
+          "quoted": "qokeeaiin chokaiin qotchy daiin",
+          "line": "f35r.2: qokeeaiin chokaiin qotchy daiin",
+          "n": 6
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line-final 'daiin'",
+          "quoted": "qotchy shetchy ckhol cheey daiin dainl",
+          "line": "f35r.4: qotchy shetchy ckhol cheey daiin dainl",
+          "n": 7
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line-final 'daiin'",
+          "quoted": "otchor sho tcheey scheey daiin dainor",
+          "line": "f35r.5: otchor sho tcheey scheey daiin dainor",
+          "n": 8
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line-final 'daiin'",
+          "quoted": "schaiin char chan daiin",
+          "line": "f35r.6: schaiin char chan daiin",
+          "n": 9
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line-final 'daiin'",
+          "quoted": "qotchy ky kaiin daiin",
+          "line": "f35r.8: qotchy ky kaiin daiin",
+          "n": 10
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line-final 'daiin'",
+          "quoted": "o aiin chaiin ckhy r chl s chochy daiin",
+          "line": "f35r.10: o aiin chaiin ckhy r chl s chochy daiin",
+          "n": 11
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line-final 'daiin'",
+          "quoted": "cthol chol aiin qotchy otchor daiinshol qotaiin",
+          "line": "f35r.14: cthol chol aiin qotchy otchor daiinshol qotaiin",
+          "n": 12,
+          "note": "correct in the text the author had; the line or the count has changed with the correction of 26 December 2026"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line-final 'daiin'",
+          "quoted": "ochor s chiin daiin ytain",
+          "line": "f35r.15: ochor s chiin daiin ytain",
+          "n": 13
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line-final 'daiin'",
+          "quoted": "qotchy tchy daiin gaiin dolsain",
+          "line": "f36r.3: qotchy tchy daiin gaiin dolsain",
+          "n": 14
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line-final 'daiin'",
+          "quoted": "daiin qor chol ctholy sorchy sychytaroiin",
+          "line": "f36r.5: daiin qor chol ctholy sorchy sychytaroiin",
+          "n": 15,
+          "note": "correct in the text the author had; the line or the count has changed with the correction of 26 December 2026"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line-final 'daiin'",
+          "quoted": "ytodaly daiin otaro",
+          "line": "f36r.9: ytodaly daiin otaro",
+          "n": 16
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line-final 'daiin'",
+          "quoted": "pcharasy qoforom shoaiin tchey chckhhy otaiin cphar daiin",
+          "line": "f36v.1: pcharasy qoforom shoaiin tchey chckhhy otaiin cphar daiin",
+          "n": 17
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line-final 'daiin'",
+          "quoted": "qotar chol daiin otaiin qotor ytar ochor chety ckhor dom",
+          "line": "f36v.2: qotar chol daiin otaiin qotor ytar ochor chety ckhor dom",
+          "n": 18
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line-final 'daiin'",
+          "quoted": "tchor ckhoiin daiin cphchar",
+          "line": "f36v.5: tchor ckhoiin daiin cphchar",
+          "n": 19
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line-final 'daiin'",
+          "quoted": "daiin cthor daiin dal dys",
+          "line": "f36v.6: daiin cthor daiin dal dys",
+          "n": 20
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line-final 'daiin'",
+          "quoted": "ykchotchy daiin daiild",
+          "line": "f36v.10: ykchotchy daiin daiild",
+          "n": 21
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Internal 'daiin'",
+          "quoted": "tar ar daiinydain cthey dolrsheky ar aiin cs",
+          "line": "f33v.1: tar ar daiinydain cthey dolrsheky ar aiin cs",
+          "n": 22,
+          "note": "correct in the text the author had; the line or the count has changed with the correction of 26 December 2026"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Internal 'daiin'",
+          "quoted": "tokar shdy dalqokor shdotody chedyykedy dodl dain",
+          "line": "f33v.4: tokar shdy dalqokor shdotody chedyykedy dodl dain",
+          "n": 23,
+          "note": "correct in the text the author had; the line or the count has changed with the correction of 26 December 2026"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Internal 'daiin'",
+          "quoted": "dchaiin daiin daiin dal s",
+          "line": "f35v.12: dchaiin daiin daiin dal s",
+          "n": 24
+        }
+      ]
+    },
+    "M-00113": {
+      "time": "2026-12-26T16:01:51Z",
+      "agent": "ines",
+      "agent_name": "Ines",
+      "thread_id": "T-0004",
+      "extractor": "command-a-03-2025",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f16r.1",
+          "text": "pocheody qopchey sykaiin opchy dor ychy daiin dychor orom",
+          "said": "The correct line is indeed"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "The correct line is indeed",
+          "quoted": "pocheody qopchey sykaiin opchy dor ychy daiin dychor orom",
+          "line": "f16r.1: pocheody qopchey sykaiin opchy dor ychy daiin dychor orom",
+          "n": 0,
+          "note": "correct in the text the author had; the line or the count has changed with the correction of 26 December 2026"
+        }
+      ]
+    },
+    "M-00112": {
+      "time": "2026-12-26T16:02:01Z",
+      "agent": "kasimir",
+      "agent_name": "Kasimir",
+      "thread_id": "T-0004",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "count",
+          "words": [
+            "o"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "",
+            "part": "",
+            "from": "",
+            "to": "",
+            "pages": [],
+            "all": false
+          },
+          "total": 25082,
+          "final": null,
+          "initial": null,
+          "said": "o frequencies"
+        },
+        {
+          "type": "count",
+          "words": [
+            "e"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "",
+            "part": "",
+            "from": "",
+            "to": "",
+            "pages": [],
+            "all": false
+          },
+          "total": 19861,
+          "final": null,
+          "initial": null,
+          "said": "e frequencies"
+        },
+        {
+          "type": "count",
+          "words": [
+            "h"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "",
+            "part": "",
+            "from": "",
+            "to": "",
+            "pages": [],
+            "all": false
+          },
+          "total": 17742,
+          "final": null,
+          "initial": null,
+          "said": "h frequencies"
+        },
+        {
+          "type": "count",
+          "words": [
+            "y"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "",
+            "part": "",
+            "from": "",
+            "to": "",
+            "pages": [],
+            "all": false
+          },
+          "total": 17413,
+          "final": null,
+          "initial": null,
+          "said": "y frequencies"
+        }
+      ],
+      "results": [
+        {
+          "type": "count",
+          "verdict": "wrong",
+          "said": "o frequencies",
+          "scope": "the whole manuscript",
+          "claimed": {
+            "total": 25082
+          },
+          "actual": [
+            {
+              "what": "part 06.3 (the part the author had read), exactly o",
+              "total": 0,
+              "final": 0,
+              "initial": 0
+            }
+          ],
+          "n": 0
+        },
+        {
+          "type": "count",
+          "verdict": "wrong",
+          "said": "e frequencies",
+          "scope": "the whole manuscript",
+          "claimed": {
+            "total": 19861
+          },
+          "actual": [
+            {
+              "what": "part 06.3 (the part the author had read), exactly e",
+              "total": 0,
+              "final": 0,
+              "initial": 0
+            }
+          ],
+          "n": 1
+        },
+        {
+          "type": "count",
+          "verdict": "wrong",
+          "said": "h frequencies",
+          "scope": "the whole manuscript",
+          "claimed": {
+            "total": 17742
+          },
+          "actual": [
+            {
+              "what": "part 06.3 (the part the author had read), exactly h",
+              "total": 0,
+              "final": 0,
+              "initial": 0
+            }
+          ],
+          "n": 2
+        },
+        {
+          "type": "count",
+          "verdict": "wrong",
+          "said": "y frequencies",
+          "scope": "the whole manuscript",
+          "claimed": {
+            "total": 17413
+          },
+          "actual": [
+            {
+              "what": "part 06.3 (the part the author had read), exactly y",
+              "total": 1,
+              "final": 1,
+              "initial": 0
+            }
+          ],
+          "n": 3
+        }
+      ],
+      "reply_id": "M-00247"
+    },
+    "M-00111": {
+      "time": "2026-12-26T16:02:12Z",
+      "agent": "tomas",
+      "agent_name": "Tomas",
+      "thread_id": "T-0002",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "position",
+          "ref": "f56r.5",
+          "word": "daiin",
+          "where": "final",
+          "index": null,
+          "said": "f56r.5: chochor cho chodaly daiin"
+        },
+        {
+          "type": "quote",
+          "ref": "f56r.5",
+          "text": "chochor cho chodaly daiin",
+          "said": "f56r.5 quote"
+        },
+        {
+          "type": "position",
+          "ref": "f56v.15",
+          "word": "daiin",
+          "where": "internal",
+          "index": null,
+          "said": "f56v.15: otchol chol chol daiin chotaiin"
+        },
+        {
+          "type": "quote",
+          "ref": "f56v.15",
+          "text": "otchol chol chol daiin chotaiin",
+          "said": "f56v.15 quote"
+        },
+        {
+          "type": "position",
+          "ref": "f56v.16",
+          "word": "daiin",
+          "where": "final",
+          "index": null,
+          "said": "f56v.16: sokchol chol chol daiin"
+        },
+        {
+          "type": "quote",
+          "ref": "f56v.16",
+          "text": "sokchol chol chol daiin",
+          "said": "f56v.16 quote"
+        }
+      ],
+      "results": [
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f56r.5: chochor cho chodaly daiin",
+          "line": "f56r.5: chochor cho chodaly [daiin]",
+          "where": "final",
+          "word": "daiin",
+          "n": 0
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f56r.5 quote",
+          "quoted": "chochor cho chodaly daiin",
+          "line": "f56r.5: chochor cho chodaly daiin",
+          "n": 1
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f56v.15: otchol chol chol daiin chotaiin",
+          "line": "f56v.15: otchol chol chol [daiin] chotaiin",
+          "where": "internal",
+          "word": "daiin",
+          "n": 2
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f56v.15 quote",
+          "quoted": "otchol chol chol daiin chotaiin",
+          "line": "f56v.15: otchol chol chol daiin chotaiin",
+          "n": 3
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f56v.16: sokchol chol chol daiin",
+          "line": "f56v.16: sokchol chol chol [daiin]",
+          "where": "final",
+          "word": "daiin",
+          "n": 4
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f56v.16 quote",
+          "quoted": "sokchol chol chol daiin",
+          "line": "f56v.16: sokchol chol chol daiin",
+          "n": 5
+        }
+      ]
     }
   },
   "set_aside": {}
