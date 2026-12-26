@@ -15,6 +15,7 @@ LOCUS = {"P": "paragraph", "L": "label", "C": "text in circle", "R": "text along
 
 def clean(t):
     t = re.sub(r"\{[^}]*\}", "", t)          # comments
+    t = t.replace("<->", " ")                # a drawing interrupts the line: this is a word break (IVTFF, table 11)
     t = re.sub(r"<[^>]*>", "", t)            # inline markers
     t = t.replace("!", "").replace("%", "")  # fillers
     t = re.sub(r"[.,]+", " ", t)             # word separators (certain and uncertain)
@@ -31,7 +32,7 @@ for raw in open(SRC, encoding="latin-1"):
         cur = {"folio": m.group(1), "attrs": attrs, "lines": []}
         pages.append(cur)
         continue
-    m = re.match(r"^<(f\d+[rv]\d*)\.([^,;>]+),([@+*=~]?)(\w)(\w*);H>\s*(.*)$", line)
+    m = re.match(r"^<(f\d+[rv]\d*)\.([^,;>]+),([-@+*=&~]?)(\w)(\w*);H>\s*(.*)$", line)
     if m and cur and m.group(1) == cur["folio"]:
         txt = clean(m.group(6))
         if txt:
@@ -54,7 +55,7 @@ for i, (q, ps) in enumerate(quires.items()):
     for p in ps:
         a = p["attrs"]
         head = (f"## Page {p['folio']} — section: {SECTION.get(a.get('I', ''), '?')}; "
-                f"Currier language: {a.get('L', '?')}; scribe (Davis hand): {a.get('H', '?')}")
+                f"Currier language: {a.get('L', '?')}; scribe (Currier's hand): {a.get('H', '?')}")
         body = []
         for num, kind, txt in p["lines"]:
             tag = "" if kind == "P" else f" [{LOCUS.get(kind, kind)}]"
@@ -71,10 +72,18 @@ for i, (q, ps) in enumerate(quires.items()):
 json.dump(summaries, open(os.path.join(ROOT, "book", "summaries.json"), "w"), indent=1)
 
 # statistics sheet: facts computed from the transcription, the same for every researcher
+NOTE = ("Correction of the text, 26 December 2026 (made by the forum setup). Until that day the text given to the researchers "
+        "had two mistakes of preparation. 1) Where a drawing interrupts a line, the words on its two sides had been joined into "
+        "one: this happened in 876 places (example: f75v.3 read 'olchedydaiin', the transcription has 'olchedy', the drawing, "
+        "'daiin'). 2) 325 labels, most of them in the zodiac pages, were missing. Both are corrected, and every figure below is "
+        "recomputed. The number of each part and the pages it contains have not changed. Lines, positions and counts given in "
+        "posts written before the correction refer to the earlier text. The hand given for each page is Currier's (the earlier "
+        "text called it Davis's).")
 cw = collections.Counter(all_words)
 chars = collections.Counter("".join(all_words))
 lens = collections.Counter(len(w) for w in all_words)
-lines = [f"Computed by the forum setup from the Takahashi transcription (EVA). Pages with text: {len(pages)}. "
+lines = [NOTE, "",
+         f"Computed by the forum setup from the Takahashi transcription (EVA). Pages with text: {len(pages)}. "
          f"Word tokens: {len(all_words)}. Distinct words: {len(cw)}. Words occurring once: {sum(1 for v in cw.values() if v == 1)}.",
          "Most frequent words (count): " + ", ".join(f"{w} {n}" for w, n in cw.most_common(40)),
          "EVA character frequencies (count): " + ", ".join(f"{c} {n}" for c, n in chars.most_common()),

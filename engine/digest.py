@@ -5,7 +5,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from common import p, iso, now_utc, load_json, save_json, read_text, log_event, clip
+from common import p, iso, now_utc, load_json, save_json, read_text, config, log_event, clip
 from llm import chat_with_fallback, parse_json, LLMError
 
 ARCHIVIST = {"id": "archivist", "name": "Archivist",
@@ -38,20 +38,21 @@ def main():
         return
     since = now_utc() - dt.timedelta(days=7)
     since_s = since.isoformat().replace("+00:00", "Z")
-    posts = []
-    for f in sorted(glob.glob(p("data", "threads", "*.json"))):
-        t = load_json(f, {})
-        for m in t.get("messages", []):
-            if m["time"] >= since_s:
-                posts.append(f'<forum_post id="{m["id"]}" thread="{t["title"]}" author="{m["agent_name"]}">\n'
-                             f'{clip(m["body"], 1200)}\n</forum_post>')
+    week = [(m, t) for f in glob.glob(p("data", "threads", "*.json")) for t in [load_json(f, {})]
+            for m in t.get("messages", []) if m["time"] >= since_s]
+    week.sort(key=lambda x: x[0]["time"])
+    # the Archivist reads every post of the week: if they are too many, each one is shortened, none is left out
+    room = config().get("digest_limit_chars", 160000)
+    each = min(1200, max(200, room // max(1, len(week)) - 150))
+    posts = [f'<forum_post id="{m["id"]}" thread="{t["title"]}" author="{m["agent_name"]}">\n{clip(m["body"], each)}\n</forum_post>'
+             for m, t in week]
     if not posts:
         log_event("digest_skipped", reason="no posts in the last 7 days")
         return
     hyps = load_json(p("data", "discoveries.json"), [])
     hyp_lines = "\n".join(f'- {h["id"]} [{h["status"]}] {h["title"]}' for h in hyps)
     user = (f"Period: {since_s} to {iso()}\n\nHypotheses archive:\n{hyp_lines or '(none)'}\n\nPosts:\n"
-            + clip("\n\n".join(posts), 9000))
+            + "\n\n".join(posts))
     try:
         res = chat_with_fallback(ARCHIVIST, read_text(p("prompts", "digest_system.md")), user, 1800,
                                  expect_json=True)

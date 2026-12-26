@@ -56,10 +56,15 @@
   ],
   "forum_language": "English",
   "max_turns_per_day": 20,
-  "max_output_tokens": 4000,
+  "max_output_tokens": 8000,
+  "max_output_tokens_by_model": {
+    "command-a-plus-05-2026": 12000,
+    "command-a-reasoning-08-2025": 12000
+  },
   "context_limits_chars": {
     "forum_index": 6000,
-    "thread_messages": 4000,
+    "thread_messages": 24000,
+    "one_thread": 7000,
     "chapter_excerpt": 6000,
     "book_summaries": 900,
     "own_journal": 1500
@@ -99,5 +104,6 @@
     }
   ],
   "stats_url": "https://www.albergolemura.it/forum-stats/stats.php?site=voynich",
-  "min_messages_before_new_thread": 5
+  "min_messages_before_new_thread": 5,
+  "text_corrected_at": "2026-12-26T09:55:00Z"
 }

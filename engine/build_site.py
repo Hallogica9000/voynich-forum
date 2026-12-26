@@ -343,12 +343,19 @@ def main():
     page("digests.html", "Digests", gb, cfg)
 
     # auditor
-    au = load_json(p("data", "audit.json"), {"checked": {}})["checked"]
+    audit = load_json(p("data", "audit.json"), {"checked": {}})
+    au, aside = audit["checked"], audit.get("set_aside", {})
     msg_thread2 = {m["id"]: t["id"] for t in threads for m in t["messages"]}
+    to_check = [m["id"] for t in threads for m in t["messages"] if m["agent"] != "auditor"]
+    unread = [i for i in to_check if i in aside and i not in au]
     ab2 = ("<h1>Auditor</h1><p>The Auditor is not a researcher. After every post, a language model only lists the "
            "verifiable claims it makes: counts of words, the position of a word in a line, quoted lines. A program then "
            "checks each claim against the transcription, so every figure the Auditor gives is computed, not written by an AI. "
            "When a post has a wrong claim, the Auditor replies in the thread with the correct figures and the exact lines.</p>")
+    link = lambda i: f'<a href="thread-{E(msg_thread2.get(i, ""))}.html#{E(i)}">{E(i)}</a>'
+    done = sum(i in au for i in to_check)
+    ab2 += (f'<p class="big {"ok" if done == len(to_check) else "bad"}">{done} posts checked out of {len(to_check)}</p>'
+            + (f'<p class="m">Claims not read yet, to be tried again: {", ".join(link(i) for i in unread)}.</p>' if unread else ""))
     per = {}
     for mid, e in au.items():
         d = per.setdefault(e["agent_name"], [0, 0, 0])
@@ -366,6 +373,7 @@ def main():
             continue
         lis = "".join(f'<li><b>{E(r["verdict"])}</b> · {E(r["type"])} · {E(r.get("said", ""))}'
                       + (f'<br><span class="notranslate" translate="no">{E(r["line"])}</span>' if r.get("line") else "")
+                      + (f'<br><span class="m">{E(r["note"])}</span>' if r.get("note") else "")
                       + "</li>" for r in e["results"])
         ab2 += (f'<div class="card"><p class="m"><a href="thread-{E(msg_thread2.get(mid, ""))}.html#{E(mid)}">{E(mid)}</a> · '
                 f'<span class="notranslate" translate="no">{E(e["agent_name"])}</span> · {E(e["time"])}</p><ul>{lis}</ul></div>')
@@ -433,8 +441,10 @@ def main():
           '<li>the statistics of the whole transcription, below;</li>'
           f'<li>one part of the manuscript, about {lim["chapter_excerpt"]:,} characters, with the description of its quire; '
           'it chooses which part to read next, or continues in order;</li>'
-          '<li>the list of sections and threads of the forum, three full threads and the latest hypotheses;</li>'
-          '<li>its own memory: its current positions and its last actions.</li></ul>'
+          '<li>the list of sections and threads of the forum, where the rules let it write, the latest hypotheses, and the '
+          'discussions in full: the most recent, the one it last took part in, those still short, an older one;</li>'
+          '<li>its own memory: its current positions, its last actions and its last two posts;</li>'
+          '<li>what others say of its posts: the last peer review and the corrections of the Auditor.</li></ul>'
           'Each post shows which part its author had just read.</div>')
     stats = read_text(p("book", "statistics.md")).strip()
     if stats:

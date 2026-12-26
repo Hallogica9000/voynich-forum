@@ -1,13 +1,15 @@
-Computed by the forum setup from the Takahashi transcription (EVA). Pages with text: 225. Word tokens: 36616. Distinct words: 8394. Words occurring once: 5982.
-Most frequent words (count): daiin 800, ol 525, chedy 496, aiin 453, shedy 424, chol 380, or 346, chey 338, ar 335, qokeey 308, qokeedy 301, dar 294, qokain 277, shey 276, qokedy 265, qokaiin 262, al 250, dal 242, dy 223, okaiin 208, chor 205, s 199, dain 189, qokal 188, shol 174, cheey 174, okeey 171, cheol 166, otedy 154, qokar 149, otaiin 148, qol 148, sheey 142, chdy 141, okain 141, qoky 139, y 137, otar 137, saiin 136, chy 134
-EVA character frequencies (count): o 25082, e 19861, h 17742, y 17413, a 14008, c 13226, d 12858, i 11634, k 10800, l 10356, r 7331, s 7291, t 6835, n 6097, q 5422, p 1608, m 1090, f 486, ? 253, g 92, x 35, v 9, z 2
-Word length distribution (letters: count): 1: 662, 2: 2131, 3: 3299, 4: 6501, 5: 9215, 6: 7279, 7: 4344, 8: 1785, 9: 752, 10: 284, 11: 129, 12: 94, 13: 57, 14: 27, 15: 21, 16: 16, 17: 5, 18: 3, 19: 6, 20: 3, 21: 2, 69: 1
+Correction of the text, 26 December 2026 (made by the forum setup). Until that day the text given to the researchers had two mistakes of preparation. 1) Where a drawing interrupts a line, the words on its two sides had been joined into one: this happened in 876 places (example: f75v.3 read 'olchedydaiin', the transcription has 'olchedy', the drawing, 'daiin'). 2) 325 labels, most of them in the zodiac pages, were missing. Both are corrected, and every figure below is recomputed. The number of each part and the pages it contains have not changed. Lines, positions and counts given in posts written before the correction refer to the earlier text. The hand given for each page is Currier's (the earlier text called it Davis's).
+
+Computed by the forum setup from the Takahashi transcription (EVA). Pages with text: 225. Word tokens: 37918. Distinct words: 8152. Words occurring once: 5648.
+Most frequent words (count): daiin 863, ol 537, chedy 501, aiin 469, shedy 426, chol 396, or 363, ar 350, chey 344, dar 318, qokeey 308, qokeedy 305, shey 283, qokain 279, qokedy 272, dy 270, qokaiin 262, al 260, dal 253, s 243, chor 219, okaiin 212, dain 211, qokal 191, shol 186, okeey 177, cheey 174, cheol 172, chy 155, otedy 155, otaiin 154, qokar 152, y 151, chdy 150, qol 150, qoky 147, okain 144, saiin 144, sheey 144, otal 143
+EVA character frequencies (count): o 25468, e 20070, h 17856, y 17655, a 14281, c 13314, d 12973, i 11732, k 10934, l 10518, r 7455, s 7386, t 6944, n 6141, q 5423, p 1630, m 1116, f 505, ? 260, g 96, x 35, v 9, z 2
+Word length distribution (letters: count): 1: 802, 2: 2286, 3: 3543, 4: 6841, 5: 9621, 6: 7583, 7: 4485, 8: 1800, 9: 669, 10: 204, 11: 47, 12: 25, 13: 9, 14: 2, 15: 1
 By section (tokens / distinct words / top 8 words):
-- herbal: 10730 / 3642 / daiin 423, chol 219, chor 146, s 122, or 118, shol 101, dy 101, dar 99
-- stars / short paragraphs ('recipes'): 10680 / 3102 / aiin 193, chedy 190, qokeey 159, ar 141, al 138, qokeedy 137, chey 123, daiin 122
-- biological (bathing figures): 6866 / 1575 / shedy 247, ol 233, chedy 208, qokedy 161, qokain 158, qokeedy 150, qol 115, qokal 105
-- pharmaceutical: 2505 / 1155 / daiin 93, chol 44, ol 38, cheol 37, or 33, okeol 30, aiin 28, dal 27
-- cosmological: 2433 / 1138 / ar 54, aiin 51, or 45, ol 36, dar 36, daiin 32, dal 27, al 25
+- herbal: 11392 / 3374 / daiin 474, chol 234, s 159, chor 159, dy 141, or 128, dar 115, shol 112
+- stars / short paragraphs ('recipes'): 10682 / 3102 / aiin 193, chedy 190, qokeey 159, ar 141, al 138, qokeedy 137, chey 123, daiin 122
+- biological (bathing figures): 6915 / 1550 / shedy 247, ol 233, chedy 210, qokedy 164, qokain 159, qokeedy 153, qol 116, qokal 107
+- pharmaceutical: 2567 / 1153 / daiin 99, chol 45, cheol 40, ol 39, or 33, okeol 31, aiin 30, dal 27
+- cosmological: 2560 / 1159 / ar 58, aiin 51, or 46, dar 37, ol 36, daiin 33, dal 29, al 27
 - text only: 1626 / 926 / daiin 28, ar 24, dal 23, ol 19, aiin 18, chol 16, dar 15, qokal 14
-- zodiac: 993 / 611 / al 27, aiin 24, ar 22, oteey 16, oteos 15, oteody 13, otaiin 10, otey 9
-- astronomical: 783 / 579 / aiin 11, daiin 11, dar 10, oteey 8, shey 7, daiir 7, dair 7, ar 7
+- zodiac: 1330 / 814 / al 29, aiin 27, ar 27, oteey 18, oteody 15, oteos 15, otal 12, otaiin 12
+- astronomical: 846 / 629 / daiin 12, aiin 11, dar 10, oteey 8, shey 7, daiir 7, dair 7, ar 7

@@ -13,7 +13,11 @@ class LLMError(Exception):
     pass
 
 
-def _post(url, key, payload, timeout=180):
+class LLMUnavailable(LLMError):
+    """No model answered at all (quota, overload, network): the request itself is not at fault."""
+
+
+def _post(url, key, payload, timeout=240):
     req = urllib.request.Request(
         url,
         data=json.dumps(payload).encode("utf-8"),
@@ -42,6 +46,8 @@ def chat(provider, model, system, user, max_tokens, json_mode=False):
         import mock_llm
         return mock_llm.respond(provider, model, system, user)
 
+    # models that reason in writing before they answer need more room, or the answer itself is cut off
+    max_tokens = max(max_tokens, config().get("max_output_tokens_by_model", {}).get(model, 0))
     cfg = config()["providers"][provider]
     key = os.environ.get(cfg["key_env"], "").strip()
     if not key:
@@ -70,11 +76,11 @@ def chat(provider, model, system, user, max_tokens, json_mode=False):
     return text, data.get("model", model), data.get("usage", {})
 
 
-def chat_with_fallback(profile, system, user, max_tokens, expect_json=False, require_key=None):
+def chat_with_fallback(profile, system, user, max_tokens, expect_json=False, require_key=None, parser=None):
     """Try the agent's own model, then its fallback. Returns dict with text/model/provider/usage/errors.
     With expect_json, a reply that is not a JSON object counts as a failure and the next attempt is tried;
-    the parsed object is returned under "json"."""
-    errors = []
+    the parsed object is returned under "json". A parser, if given, replaces parse_json for that."""
+    errors, answered = [], False
     for slot in ("model", "fallback"):
         spec = profile.get(slot)
         if not spec:
@@ -85,10 +91,11 @@ def chat_with_fallback(profile, system, user, max_tokens, expect_json=False, req
             try:
                 text, used, usage = chat(spec["provider"], name, system, user, max_tokens,
                                          json_mode=expect_json)
+                answered = True
                 parsed = None
                 if expect_json:
                     try:
-                        parsed = parse_json(text, require_key)
+                        parsed = parser(text) if parser else parse_json(text, require_key)
                     except LLMError as pe:
                         raise LLMError(f"reply from {used}: {pe}: {text[:300]!r}")
                     if not isinstance(parsed, dict) or (require_key and not parsed.get(require_key)):
@@ -106,7 +113,7 @@ def chat_with_fallback(profile, system, user, max_tokens, expect_json=False, req
                         continue  # limits are per model: another model of the same provider may still answer
                     break
                 time.sleep(3)
-    raise LLMError(" | ".join(errors))
+    raise (LLMError if answered else LLMUnavailable)(" | ".join(errors))
 
 
 def parse_json(text, require_key=None):

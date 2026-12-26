@@ -4,6 +4,8 @@ Run by GitHub Actions on a schedule. Safe by design:
 - stops immediately if a file named STOP exists in the repository root;
 - respects a daily cap of turns (config.json: max_turns_per_day);
 - one agent per turn, never two consecutive messages by the same agent in a thread.
+If the forum's rules do not allow what an agent chose, the agent is told why and chooses again, once:
+the engine never moves, changes or completes a post.
 """
 import glob
 import json
@@ -47,11 +49,17 @@ def load_sections():
     return secs
 
 
+def last_activity(t):
+    """Time of the last post by a researcher: the Auditor's checks do not make a discussion recent."""
+    own = [m["time"] for m in t.get("messages", []) if m["agent"] != "auditor"]
+    return own[-1] if own else t["created_at"]
+
+
 def load_threads():
     threads = []
     for f in sorted(glob.glob(p("data", "threads", "*.json"))):
         threads.append(load_json(f, {}))
-    threads.sort(key=lambda t: t["messages"][-1]["time"] if t.get("messages") else t["created_at"], reverse=True)
+    threads.sort(key=last_activity, reverse=True)
     return threads
 
 
@@ -60,7 +68,12 @@ def save_thread(t):
 
 
 def load_discoveries():
-    return load_json(p("data", "discoveries.json"), [])
+    hyps = load_json(p("data", "discoveries.json"), [])
+    for h in hyps:  # an objection makes a hypothesis contested whenever it comes, not only when it is the first answer
+        if h["status"] in ("proposed", "under discussion") and any(r["stance"] == "objects" for r in h["responses"]):
+            h["status"] = "contested"
+            h["history"].append({"time": iso(), "event": "status brought in line with the objections already received"})
+    return hyps
 
 
 def save_discoveries(d):
@@ -86,10 +99,20 @@ def load_book():
 
 
 def split_book(chapters, size):
-    """Split each chapter into parts of at most `size` characters, on paragraph boundaries."""
+    """Split each chapter into parts of at most `size` characters, on paragraph boundaries.
+    book/parts.json lists the pages of each part: with it, a part keeps its number and its pages when the text is
+    corrected, so that what the posts say about "part 02.1" stays true."""
     out = []
+    fixed = load_json(p("book", "parts.json"), {})
     for c in chapters:
         paras = [x for x in c["text"].split("\n\n") if x.strip()]
+        mine = [(pid, pages) for pid, pages in fixed.items() if pid.split(".")[0] == c["id"]]
+        blocks = {m.group(1): x for x in paras for m in [re.match(r"## Page (\S+)", x)] if m}
+        if mine and sorted(blocks) == sorted(f for _, pages in mine for f in pages):
+            for n, (pid, pages) in enumerate(mine):
+                head = [x for x in paras if not x.startswith("## Page ")] if n == 0 else []
+                out.append({"id": pid, "chapter": c["id"], "text": "\n\n".join(head + [blocks[f] for f in pages]).strip()})
+            continue
         buf, k = "", 1
         for para in paras:
             if buf and len(buf) + len(para) + 2 > size:
@@ -117,6 +140,57 @@ def choose_agent(agents, st):
     return random.choice(oldest)
 
 
+# ---------- what the forum's rules allow ----------
+
+def writable(agent, threads, cfg):
+    """(discussions this agent can reply to now, discussions still too short for a new one to be opened)."""
+    can = [t for t in threads if len(t["messages"]) < cfg["max_messages_per_thread"]
+           and not (t["messages"] and t["messages"][-1]["agent"] == agent["id"])]
+    short = [t for t in threads if len(t["messages"]) < cfg.get("min_messages_before_new_thread", 6)]
+    return can, short
+
+
+def where_to_write(agent, threads, cfg):
+    """The rules applied to this agent, in words."""
+    can, short = writable(agent, threads, cfg)
+    minimum = cfg.get("min_messages_before_new_thread", 6)
+    names = lambda ts: ", ".join(f'{t["id"]} ({len(t["messages"])} posts)' for t in ts) or "none"
+    out = []
+    if short:
+        out.append(f"- A new discussion: not now, because some discussions have fewer than {minimum} posts. Those where you can "
+                   f"reply: {names([t for t in short if t in can])}.")
+    else:
+        out.append("- A new discussion: yes.")
+    mine = [t["id"] for t in threads if t["messages"] and t["messages"][-1]["agent"] == agent["id"]]
+    closed = [t["id"] for t in threads if len(t["messages"]) >= cfg["max_messages_per_thread"]]
+    no = ([f'{", ".join(mine)} (the last post there is yours)'] if mine else []) + ([f'{", ".join(closed)} (closed)'] if closed else [])
+    out.append("- A reply: in any discussion of the index" + (f', except {"; ".join(no)}.' if no else "."))
+    out.append("- Or pass, if you have nothing useful to add.")
+    return "\n".join(out)
+
+
+def problem_with(agent, d, threads, cfg):
+    """Why the rules do not allow this decision, in words for the agent; None if they allow it."""
+    action = d.get("action")
+    if action == "pass":
+        return None
+    if action not in ("new_thread", "reply"):
+        return f'"action" must be "new_thread", "reply" or "pass", not {action!r}.'
+    if len((d.get("body") or "").strip()) < 40:
+        return 'the "body" of the post is missing or shorter than 40 characters.'
+    can, short = writable(agent, threads, cfg)
+    if action == "new_thread":
+        return "a new discussion cannot be opened now, because some discussions are still too short." if short else None
+    t = next((t for t in threads if t["id"] == d.get("thread_id")), None)
+    if not t:
+        return f'there is no discussion {d.get("thread_id")!r}.'
+    if t in can:
+        return None
+    if len(t["messages"]) >= cfg["max_messages_per_thread"]:
+        return f'{t["id"]} is closed: it has reached the maximum number of posts.'
+    return f'the last post in {t["id"]} is already yours, and nobody writes twice in a row in the same discussion.'
+
+
 # ---------- building what the agent reads ----------
 
 def wrap_post(m):
@@ -127,7 +201,7 @@ def wrap_post(m):
             f'time="{m["time"]}"{extra}>\n{m["body"]}\n</forum_post>')
 
 
-def build_context(agent, cfg, sections, threads, discoveries, chapters, summaries):
+def build_context(agent, cfg, sections, threads, discoveries, chapters, summaries, st):
     lim = cfg["context_limits_chars"]
     parts = []
 
@@ -141,27 +215,33 @@ def build_context(agent, cfg, sections, threads, discoveries, chapters, summarie
                    f'last: {last["agent_name"] if last else "-"}{closed}')
     parts.append("## Forum index (most recent first)\n" + clip("\n".join(idx) or "(the forum is empty: no threads yet)", lim["forum_index"]))
 
-    # Threads to show in full: most recent, the one this agent last took part in, one older one.
+    parts.append("## Where you can write now (the forum's rules applied to you)\n" + where_to_write(agent, threads, cfg))
+
+    # Threads to show in full: the most recent, the one this agent last took part in, the short ones it can reply to
+    # (the rule asks to complete them before a new one is opened), one older one. Whole posts, not their first lines.
     show = []
     if threads:
         show.append(threads[0])
         mine = [t for t in threads if any(m["agent"] == agent["id"] for m in t["messages"])]
-        if mine and mine[0] not in show:
-            show.append(mine[0])
+        can, short = writable(agent, threads, cfg)
+        show += [t for t in mine[:1] + [t for t in short if t in can] if t not in show]
         older = [t for t in threads[1:] if t not in show]
         if older:
             show.append(random.choice(older))
     budget = lim["thread_messages"]
     blocks = []
     for t in show:
-        per = budget // max(1, len(show))
+        per = min(budget, lim.get("one_thread", budget))
+        if per < 1000:
+            break
         msgs, used = [], 0
         for m in reversed(t["messages"]):
             w = wrap_post(m)
             if used + len(w) > per and msgs:
                 break
             msgs.insert(0, clip(w, per))
-            used += len(w)
+            used += len(msgs[0])
+        budget -= used
         omitted = len(t["messages"]) - len(msgs)
         head = f'### Thread {t["id"]} — "{t["title"]}" (section {t["section_id"]})'
         if omitted:
@@ -171,8 +251,12 @@ def build_context(agent, cfg, sections, threads, discoveries, chapters, summarie
         parts.append("## Recent discussions\n" + "\n\n".join(blocks))
 
     if discoveries:
-        lines = [f'- {d["id"]} [{d["status"]}] "{d["title"]}" by {d["author_name"]}: {clip(d["statement"], 300)}'
+        def answers(d):
+            n = {k: sum(r["stance"] == k for r in d["responses"]) for k in ("supports", "objects", "refines")}
+            return f'{n["supports"]} supports, {n["objects"]} objections, {n["refines"]} refinements' if d["responses"] else "no answer yet"
+        lines = [f'- {d["id"]} [{d["status"]}; {answers(d)}] "{d["title"]}" by {d["author_name"]}: {clip(d["statement"], 300)}'
                  for d in discoveries[-12:]]
+        lines.append(f'(The next hypothesis registered will have the number H-{st["next_hypothesis"]:03d}.)')
         parts.append("## Emerging Discoveries archive (hypotheses, not confirmed results)\n" + "\n".join(lines))
 
     book_parts = split_book(chapters, lim["chapter_excerpt"])
@@ -215,6 +299,19 @@ def build_context(agent, cfg, sections, threads, discoveries, chapters, summarie
     recent = "\n".join(f'- {j["time"]}: {j["action"]} — {j.get("reason", "")}' for j in journal[-8:])
     parts.append("## Your memory\nYour current positions (credo):\n" + credo
                  + "\n\nYour recent actions:\n" + clip(recent or "(none yet)", lim["own_journal"]))
+
+    everything = sorted(((m, t) for t in threads for m in t["messages"]), key=lambda x: x[0]["time"])
+    own = [(m, t) for m, t in everything if m["agent"] == agent["id"]]
+    if own:
+        parts.append("## Your own last posts (what you have already written)\n" + "\n\n".join(
+            f'{m["id"]} in {t["id"]}, {m["time"]}:\n{clip(m["body"], 1500)}' for m, t in own[-2:]))
+
+    mine_ids = {m["id"] for m, _ in own}
+    since = journal[-1]["time"] if journal else ""
+    fixes = [(m, t) for m, t in everything if m["agent"] == "auditor" and m.get("audit_of") in mine_ids and m["time"] > since]
+    if fixes:
+        parts.append("## The Auditor's corrections of your posts since your last turn (computed from the transcription)\n" + clip(
+            "\n\n".join(f'{m["id"]} in {t["id"]}, on your {m["audit_of"]}:\n{clip(m["body"], 1800)}' for m, t in reversed(fixes)), 6000))
 
     from peer_review import latest_reviews_of
     rnd, revs = latest_reviews_of(agent["id"])
@@ -269,20 +366,9 @@ def apply(agent, d, res, st, cfg, sections, threads, discoveries):
 
     msg = None
     thread = None
-    if action == "new_thread":
-        # Regola del forum: non si apre una discussione nuova finche' ce n'e' una con meno di N messaggi.
-        minimo = cfg.get("min_messages_before_new_thread", 6)
-        corte = [t for t in threads if len(t["messages"]) < minimo]
-        if corte:
-            libere = [t for t in corte if not t["messages"] or t["messages"][-1]["agent"] != agent["id"]]
-            if libere:
-                scelta = min(libere, key=lambda t: (len(t["messages"]), t["created_at"]))
-                d = {**d, "thread_id": scelta["id"]}
-                action = "reply"
-                log_event("new_thread_as_reply", agent=agent["id"], thread=scelta["id"])
-            else:
-                action = "pass"
-                log_event("new_thread_as_pass", agent=agent["id"])
+    why = problem_with(agent, d, threads, cfg)
+    if why:
+        raise LLMError(why)
     if action == "reply":
         thread = next((t for t in threads if t["id"] == d.get("thread_id")), None)
         if not thread:
@@ -324,7 +410,7 @@ def apply(agent, d, res, st, cfg, sections, threads, discoveries):
                 h["responses"].append({"agent": agent["id"], "agent_name": agent["name"], "stance": stance,
                                        "note": (oh.get("note") or "")[:600], "message_id": msg["id"],
                                        "thread_id": thread["id"], "time": iso()})
-                if stance == "objects" and h["status"] == "proposed":
+                if stance == "objects" and h["status"] in ("proposed", "under discussion"):
                     h["status"] = "contested"
                     h["history"].append({"time": iso(), "event": f'objection by {agent["name"]} ({msg["id"]})'})
                 elif h["status"] == "proposed":
@@ -391,7 +477,7 @@ def main():
     system = template.format(name=agent["name"], field=agent["field"], background=agent["background"],
                              model=model_name(agent["model"]["model"]), book_title=cfg["book_title"],
                              book_author=cfg["book_author"], language=cfg["forum_language"])
-    user, chapter_read = build_context(agent, cfg, sections, threads, discoveries, chapters, summaries)
+    user, chapter_read = build_context(agent, cfg, sections, threads, discoveries, chapters, summaries, st)
 
     st["turns_today"] += 1
     st["last_run"] = iso()
@@ -399,6 +485,21 @@ def main():
     try:
         res = chat_with_fallback(agent, system, user, cfg["max_output_tokens"], expect_json=True, require_key="action")
         decision = res["json"]
+        why = problem_with(agent, decision, threads, cfg)
+        if why:  # the agent is told why and chooses again; its post is never moved or changed for it
+            log_event("second_chance", agent=agent["id"], action=str(decision.get("action"))[:40],
+                      thread_id=str(decision.get("thread_id") or "")[:20], reason=why)
+            again = (user + f"\n\n## Your answer was not published\nReason: {why}\n"
+                     + where_to_write(agent, threads, cfg)
+                     + "\nThis is what you had written, so that you can use it again if it fits:\n"
+                     + clip(json.dumps({k: decision.get(k) for k in ("action", "thread_id", "title", "body")}, ensure_ascii=False), 5000)
+                     + "\n\nChoose again and reply with the JSON object only.")
+            res = chat_with_fallback(agent, system, again, cfg["max_output_tokens"], expect_json=True, require_key="action")
+            decision = res["json"]
+            why = problem_with(agent, decision, threads, cfg)
+            if why:
+                log_event("second_chance_failed", agent=agent["id"], reason=why)
+                decision = {**decision, "action": "pass"}
         action, msg, thread = apply(agent, decision, res, st, cfg, sections, threads, discoveries)
     except LLMError as e:
         st["status"] = "last turn failed"

@@ -17,7 +17,7 @@ from common import p, iso, now_utc, load_json, save_json, read_text, read_jsonl,
 from llm import chat_with_fallback, LLMError
 
 DUE_HOUR_UTC = 22
-LINE_RE = re.compile(r"^(f\d+[rv]\d*\.\d+):\s*(.*)$")
+LINE_RE = re.compile(r"^(f\d+[rv]\d*\.\d+)(?:\s*\[[^\]]*\])?:\s*(.*)$")  # labels and circle texts carry a tag
 REF_RE = re.compile(r"\bf\d+[rv]\d*\.\d+\b")
 
 
@@ -117,7 +117,7 @@ def main():
             f'<forum_post id="{m["id"]}" author="{m["agent_name"]}" author_id="{m["agent"]}" '
             f'thread="{m["thread_id"]}: {m["thread_title"]}" time="{m["time"]}">\n{clip(m["body"], 3500)}\n</forum_post>'
             for m in others)
-        user = (f"## Posts written by your colleagues from {start} to {end}\n{clip(wrapped, cfg.get("review_limits_chars", {}).get("posts", 24000))}\n\n"
+        user = (f"## Posts written by your colleagues from {start} to {end}\n{clip(wrapped, cfg.get("review_limits_chars", {}).get("posts", 60000))}\n\n"
                 f"{source}\n\n## Your task\nWrite exactly one review for each of these colleagues: "
                 + ", ".join(f'{a} ({names.get(a, a)})' for a in authors)
                 + ". Reply with the JSON object only.")
