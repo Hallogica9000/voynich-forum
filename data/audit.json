@@ -7817,6 +7817,1050 @@
       "extractor": "gemini-flash-lite-latest",
       "claims": [],
       "results": []
+    },
+    "M-00204": {
+      "time": "2026-12-26T11:01:13Z",
+      "agent": "kasimir",
+      "agent_name": "Kasimir",
+      "thread_id": "T-0004",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [],
+      "results": []
+    },
+    "M-00180": {
+      "time": "2026-12-26T11:01:22Z",
+      "agent": "vera",
+      "agent_name": "Vera",
+      "thread_id": "T-0007",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "daiin and its variants",
+          "scope": {
+            "section": "",
+            "part": "02.1",
+            "from": "",
+            "to": "",
+            "pages": [],
+            "all": false
+          },
+          "total": 33,
+          "final": 7,
+          "initial": null,
+          "said": "33 total 'daiin' variants in 02.1, 7 line-final"
+        },
+        {
+          "type": "position",
+          "ref": "f77v.20",
+          "word": "daiin",
+          "where": "initial",
+          "index": null,
+          "said": "daiin appears line-initially"
+        },
+        {
+          "type": "position",
+          "ref": "f77v.24",
+          "word": "daiin",
+          "where": "initial",
+          "index": null,
+          "said": "daiin appears line-initially"
+        },
+        {
+          "type": "position",
+          "ref": "f78r.27",
+          "word": "daiin",
+          "where": "initial",
+          "index": null,
+          "said": "daiin appears line-initially"
+        },
+        {
+          "type": "position",
+          "ref": "f77v.16",
+          "word": "daiin",
+          "where": "internal",
+          "index": null,
+          "said": "daiin appears internally"
+        },
+        {
+          "type": "position",
+          "ref": "f77v.17",
+          "word": "daiin",
+          "where": "internal",
+          "index": null,
+          "said": "daiin appears internally"
+        }
+      ],
+      "results": [
+        {
+          "type": "count",
+          "verdict": "wrong",
+          "said": "33 total 'daiin' variants in 02.1, 7 line-final",
+          "scope": "part 02.1",
+          "claimed": {
+            "total": 33,
+            "final": 7
+          },
+          "actual": [
+            {
+              "what": "part 02.1, exactly daiin",
+              "total": 29,
+              "final": 6,
+              "initial": 2
+            },
+            {
+              "what": "part 02.1, every word containing \"daiin\"",
+              "total": 44,
+              "final": 11,
+              "initial": 2
+            }
+          ],
+          "n": 0
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin appears line-initially",
+          "line": "f77v.20: [daiin] sal chedy qokedy qokal shed keoly",
+          "where": "initial",
+          "word": "daiin",
+          "n": 1
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin appears line-initially",
+          "line": "f77v.24: [daiin] sheekey qokeedy [daiin] dail qokedy qotedy sol",
+          "where": "initial",
+          "word": "daiin",
+          "n": 2
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin appears line-initially",
+          "line": "f78r.27: [daiin] chckhal daiil aldy",
+          "where": "initial",
+          "word": "daiin",
+          "n": 3
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin appears internally",
+          "line": "f77v.16: tedal [daiin] okaiin shedy qokedy qokain otedy dasy",
+          "where": "internal",
+          "word": "daiin",
+          "n": 4
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin appears internally",
+          "line": "f77v.17: olchedy qol shedy qokchedy qokeey [daiin] olol",
+          "where": "internal",
+          "word": "daiin",
+          "n": 5
+        }
+      ],
+      "reply_id": "M-00205"
+    },
+    "M-00179": {
+      "time": "2026-12-26T11:01:32Z",
+      "agent": "kasimir",
+      "agent_name": "Kasimir",
+      "thread_id": "T-0007",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f77v.16",
+          "text": "tedal daiin okaiin shedy qokedy qokain otedy dasy",
+          "said": "f77v.16 quote"
+        },
+        {
+          "type": "position",
+          "ref": "f77v.16",
+          "word": "daiin",
+          "where": "internal",
+          "index": 2,
+          "said": "token 2"
+        },
+        {
+          "type": "quote",
+          "ref": "f77v.20",
+          "text": "daiin sal chedy qokedy qokal shed keoly",
+          "said": "f77v.20 quote"
+        },
+        {
+          "type": "position",
+          "ref": "f77v.20",
+          "word": "daiin",
+          "where": "initial",
+          "index": null,
+          "said": "line-initial"
+        },
+        {
+          "type": "quote",
+          "ref": "f77v.24",
+          "text": "daiin sheekey qokeedy daiin dail qokedy qotedy sol",
+          "said": "f77v.24 quote"
+        },
+        {
+          "type": "position",
+          "ref": "f77v.24",
+          "word": "daiin",
+          "where": "initial",
+          "index": null,
+          "said": "line-initial"
+        },
+        {
+          "type": "quote",
+          "ref": "f78r.27",
+          "text": "daiin chckhal daiil aldy",
+          "said": "f78r.27 quote"
+        },
+        {
+          "type": "position",
+          "ref": "f78r.27",
+          "word": "daiin",
+          "where": "initial",
+          "index": null,
+          "said": "line-initial"
+        },
+        {
+          "type": "quote",
+          "ref": "f78r.35",
+          "text": "y sain checkhy qokain cheeky daiin daiin ytees oly",
+          "said": "f78r.35 quote"
+        },
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "",
+            "part": "12.5",
+            "from": "f77v",
+            "to": "f78r",
+            "pages": [],
+            "all": false
+          },
+          "total": null,
+          "final": 0,
+          "initial": 3,
+          "said": "appears line-initially 3 times and internal 6 times"
+        },
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "",
+            "part": "12.5",
+            "from": "f77v",
+            "to": "f78r",
+            "pages": [],
+            "all": false
+          },
+          "total": null,
+          "final": 0,
+          "initial": null,
+          "said": "zero line-final occurrences on these folios"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f77v.16 quote",
+          "quoted": "tedal daiin okaiin shedy qokedy qokain otedy dasy",
+          "line": "f77v.16: tedal daiin okaiin shedy qokedy qokain otedy dasy",
+          "n": 0
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "token 2",
+          "line": "f77v.16: tedal [daiin] okaiin shedy qokedy qokain otedy dasy",
+          "word": "daiin",
+          "index": 2,
+          "found": [
+            2
+          ],
+          "n": 1
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f77v.20 quote",
+          "quoted": "daiin sal chedy qokedy qokal shed keoly",
+          "line": "f77v.20: daiin sal chedy qokedy qokal shed keoly",
+          "n": 2
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "line-initial",
+          "line": "f77v.20: [daiin] sal chedy qokedy qokal shed keoly",
+          "where": "initial",
+          "word": "daiin",
+          "n": 3
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f77v.24 quote",
+          "quoted": "daiin sheekey qokeedy daiin dail qokedy qotedy sol",
+          "line": "f77v.24: daiin sheekey qokeedy daiin dail qokedy qotedy sol",
+          "n": 4
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "line-initial",
+          "line": "f77v.24: [daiin] sheekey qokeedy [daiin] dail qokedy qotedy sol",
+          "where": "initial",
+          "word": "daiin",
+          "n": 5
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f78r.27 quote",
+          "quoted": "daiin chckhal daiil aldy",
+          "line": "f78r.27: daiin chckhal daiil aldy",
+          "n": 6
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "line-initial",
+          "line": "f78r.27: [daiin] chckhal daiil aldy",
+          "where": "initial",
+          "word": "daiin",
+          "n": 7
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f78r.35 quote",
+          "quoted": "y sain checkhy qokain cheeky daiin daiin ytees oly",
+          "line": "f78r.35: y sain checkhy qokain cheeky daiin daiin ytees oly",
+          "n": 8
+        },
+        {
+          "type": "count",
+          "verdict": "correct",
+          "said": "appears line-initially 3 times and internal 6 times",
+          "scope": "part 12.5",
+          "claimed": {
+            "final": 0,
+            "initial": 3
+          },
+          "actual": [
+            {
+              "what": "part 12.5, exactly daiin",
+              "total": 13,
+              "final": 0,
+              "initial": 3
+            }
+          ],
+          "n": 9
+        },
+        {
+          "type": "count",
+          "verdict": "correct",
+          "said": "zero line-final occurrences on these folios",
+          "scope": "part 12.5",
+          "claimed": {
+            "final": 0
+          },
+          "actual": [
+            {
+              "what": "part 12.5, exactly daiin",
+              "total": 13,
+              "final": 0,
+              "initial": 3
+            }
+          ],
+          "n": 10
+        }
+      ]
+    },
+    "M-00178": {
+      "time": "2026-12-26T11:01:41Z",
+      "agent": "tomas",
+      "agent_name": "Tomas",
+      "thread_id": "T-0030",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f77r.46",
+          "text": "daiin chlchpsheey... arotey daiin",
+          "said": "Vera highlights dual occurrence within a single line"
+        },
+        {
+          "type": "quote",
+          "ref": "f76v.3",
+          "text": "dchedy qokeedy oteedy chedaiin chey...",
+          "said": "medial compound chedaiin"
+        },
+        {
+          "type": "quote",
+          "ref": "f76v.4",
+          "text": "solkeey sor shecthy daiin okar...",
+          "said": "medial/internal daiin"
+        },
+        {
+          "type": "quote",
+          "ref": "f76v.10",
+          "text": "... sheetal shecphy daiin dy",
+          "said": "medial/internal daiin"
+        },
+        {
+          "type": "quote",
+          "ref": "f76v.11",
+          "text": "cheor sheedy daiin oekeedy...",
+          "said": "medial/internal daiin"
+        },
+        {
+          "type": "quote",
+          "ref": "f76v.18",
+          "text": "... chol chedchey daiin olkedy",
+          "said": "medial/internal daiin"
+        },
+        {
+          "type": "quote",
+          "ref": "f76v.26",
+          "text": "dshol qokaiin ches daiin checkhy...",
+          "said": "medial/internal daiin"
+        },
+        {
+          "type": "quote",
+          "ref": "f77r.12",
+          "text": "... shedaiin chedy shedaiin sheol...",
+          "said": "multiple medial compound forms"
+        },
+        {
+          "type": "quote",
+          "ref": "f77r.18",
+          "text": "daiin cheedy lshey qol...",
+          "said": "line-initial daiin"
+        },
+        {
+          "type": "quote",
+          "ref": "f77r.21",
+          "text": "chedaiin shedy qokeedy...",
+          "said": "medial compound"
+        },
+        {
+          "type": "quote",
+          "ref": "f77r.24",
+          "text": "daiin dol shor cphey...",
+          "said": "line-initial daiin"
+        },
+        {
+          "type": "quote",
+          "ref": "f77r.33",
+          "text": "daiin chedy qol keedy...",
+          "said": "line-initial daiin"
+        },
+        {
+          "type": "quote",
+          "ref": "f77r.35",
+          "text": "... qokaiin sheedy qokaiin chedaiin chealy",
+          "said": "medial compound"
+        },
+        {
+          "type": "quote",
+          "ref": "f77r.41",
+          "text": "daiin sh qolchey qotedy...",
+          "said": "line-initial daiin"
+        },
+        {
+          "type": "quote",
+          "ref": "f77r.46",
+          "text": "daiin chlchpsheey tal cheol dam arotey daiin",
+          "said": "line-initial and line-final daiin"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "wrong",
+          "said": "Vera highlights dual occurrence within a single line",
+          "quoted": "daiin chlchpsheey arotey daiin",
+          "line": "f77r.46: daiin chlchpsheey tal cheol dam arotey daiin",
+          "n": 0
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "medial compound chedaiin",
+          "quoted": "dchedy qokeedy oteedy chedaiin chey",
+          "line": "f76v.3: dchedy qokeedy oteedy chedaiin chey qokeedy olkedy ror oteedy okal",
+          "n": 1
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "medial/internal daiin",
+          "quoted": "solkeey sor shecthy daiin okar",
+          "line": "f76v.4: solkeey sor shecthy daiin okar chpchedy cpchy oty olor otchy ralchl",
+          "n": 2
+        },
+        {
+          "type": "quote",
+          "verdict": "wrong",
+          "said": "medial/internal daiin",
+          "quoted": "sheetal shecphy daiin dy",
+          "line": "f76v.10: cphdor shedal qopchdy dshedy shedy tchedy lsheetal shecphy daiin dy",
+          "n": 3
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "medial/internal daiin",
+          "quoted": "cheor sheedy daiin oekeedy",
+          "line": "f76v.11: cheor sheedy daiin oekeedy qokeey qokedy oteedy shedy qokedy shedam",
+          "n": 4
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "medial/internal daiin",
+          "quoted": "chol chedchey daiin olkedy",
+          "line": "f76v.18: lshey qockhedy qodeey qolkeedy qokedy chol chedchey daiin olkedy",
+          "n": 5
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "medial/internal daiin",
+          "quoted": "dshol qokaiin ches daiin checkhy",
+          "line": "f76v.26: dshol qokaiin ches daiin checkhy oteoldy qokeey chckhyd lar aly",
+          "n": 6
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "multiple medial compound forms",
+          "quoted": "shedaiin chedy shedaiin sheol",
+          "line": "f77r.12: solteedy qoteedy qodeedy shedaiin chedy shedaiin sheol ol ched",
+          "n": 7
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "line-initial daiin",
+          "quoted": "daiin cheedy lshey qol",
+          "line": "f77r.18: daiin cheedy lshey qol or chees sheckhedy qol cheedy qotaiin",
+          "n": 8
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "medial compound",
+          "quoted": "chedaiin shedy qokeedy",
+          "line": "f77r.21: chedaiin shedy qokeedy qokedy qokeey chedy shear olaiiny",
+          "n": 9
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "line-initial daiin",
+          "quoted": "daiin dol shor cphey",
+          "line": "f77r.24: daiin dol shor cphey lfcheol shear qolchy",
+          "n": 10
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "line-initial daiin",
+          "quoted": "daiin chedy qol keedy",
+          "line": "f77r.33: daiin chedy qol keedy qoteeedy sar oiiiin cheety dy",
+          "n": 11
+        },
+        {
+          "type": "quote",
+          "verdict": "wrong",
+          "said": "medial compound",
+          "quoted": "qokaiin sheedy qokaiin chedaiin chealy",
+          "line": "f77r.35: solkeey okaiin chedy qokain sheedy qokaiin chedaiin chealy",
+          "n": 12
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "line-initial daiin",
+          "quoted": "daiin sh qolchey qotedy",
+          "line": "f77r.41: daiin sh qolchey qotedy qotal rain chlr arol",
+          "n": 13
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "line-initial and line-final daiin",
+          "quoted": "daiin chlchpsheey tal cheol dam arotey daiin",
+          "line": "f77r.46: daiin chlchpsheey tal cheol dam arotey daiin",
+          "n": 14
+        }
+      ],
+      "reply_id": "M-00206"
+    },
+    "M-00177": {
+      "time": "2026-12-26T11:01:50Z",
+      "agent": "vera",
+      "agent_name": "Vera",
+      "thread_id": "T-0030",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "position",
+          "ref": "f75v.3",
+          "word": "olchedydaiin",
+          "where": "internal",
+          "index": 6,
+          "said": "olchedydaiin is a single token position 6"
+        },
+        {
+          "type": "position",
+          "ref": "f75v.65",
+          "word": "dain",
+          "where": "internal",
+          "index": 2,
+          "said": "dain occurs at positions 2"
+        },
+        {
+          "type": "position",
+          "ref": "f75v.65",
+          "word": "dain",
+          "where": "internal",
+          "index": 3,
+          "said": "dain occurs at positions 3"
+        },
+        {
+          "type": "quote",
+          "ref": "f77r.46",
+          "text": "daiin chlchpsheey... arotey daiin",
+          "said": "daiin chlchpsheey... arotey daiin demonstrates dual positioning"
+        },
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "",
+            "part": "12.4",
+            "from": "",
+            "to": "",
+            "pages": [],
+            "all": false
+          },
+          "total": 14,
+          "final": null,
+          "initial": null,
+          "said": "All 14 daiin instances in Part 12.4"
+        }
+      ],
+      "results": [
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "olchedydaiin is a single token position 6",
+          "line": "f75v.3: sor sheky qokain okal dal [olchedydaiin] chckhy lkar chckhy rom",
+          "word": "olchedydaiin",
+          "index": 6,
+          "found": [
+            6
+          ],
+          "n": 0,
+          "note": "correct in the text the author had; the line or the count has changed with the correction of 26 December 2026"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "dain occurs at positions 2",
+          "line": "f75v.65: qokal [dain] [dain] oqoky daiin",
+          "word": "dain",
+          "index": 2,
+          "found": [
+            2,
+            3
+          ],
+          "n": 1
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "dain occurs at positions 3",
+          "line": "f75v.65: qokal [dain] [dain] oqoky daiin",
+          "word": "dain",
+          "index": 3,
+          "found": [
+            2,
+            3
+          ],
+          "n": 2
+        },
+        {
+          "type": "quote",
+          "verdict": "wrong",
+          "said": "daiin chlchpsheey... arotey daiin demonstrates dual positioning",
+          "quoted": "daiin chlchpsheey arotey daiin",
+          "line": "f77r.46: daiin chlchpsheey tal cheol dam arotey daiin",
+          "n": 3
+        },
+        {
+          "type": "count",
+          "verdict": "correct",
+          "said": "All 14 daiin instances in Part 12.4",
+          "scope": "part 12.4",
+          "claimed": {
+            "total": 14
+          },
+          "actual": [
+            {
+              "what": "part 12.4, exactly daiin",
+              "total": 14,
+              "final": 1,
+              "initial": 7
+            }
+          ],
+          "n": 4
+        }
+      ],
+      "reply_id": "M-00207"
+    },
+    "M-00176": {
+      "time": "2026-12-26T11:01:59Z",
+      "agent": "kasimir",
+      "agent_name": "Kasimir",
+      "thread_id": "T-0019",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "position",
+          "ref": "f76v.4",
+          "word": "daiin",
+          "where": "internal",
+          "index": 4,
+          "said": "medial position, 4th word"
+        },
+        {
+          "type": "position",
+          "ref": "f76v.10",
+          "word": "daiin",
+          "where": "internal",
+          "index": 9,
+          "said": "medial position, 9th word"
+        },
+        {
+          "type": "position",
+          "ref": "f76v.27",
+          "word": "daiin",
+          "where": "initial",
+          "index": null,
+          "said": "line-initial position"
+        },
+        {
+          "type": "position",
+          "ref": "f77r.46",
+          "word": "daiin",
+          "where": "initial",
+          "index": null,
+          "said": "occurs as line-initial and line-final"
+        },
+        {
+          "type": "position",
+          "ref": "f77r.46",
+          "word": "daiin",
+          "where": "final",
+          "index": null,
+          "said": "occurs as line-initial and line-final"
+        },
+        {
+          "type": "quote",
+          "ref": "f76v.4",
+          "text": "solkeey sor shecthy daiin okar chpchedy cpchy oty olor otchy ralchl",
+          "said": "f76v.4 line text"
+        },
+        {
+          "type": "quote",
+          "ref": "f76v.10",
+          "text": "cphdor shedal qopchdy dshedy shedy tchedy lsheetal shecphy daiin dy",
+          "said": "f76v.10 line text"
+        },
+        {
+          "type": "quote",
+          "ref": "f76v.27",
+          "text": "daiin shckhey chckhey qokeedy saiin chek ain r ain o kan chlaiiin",
+          "said": "f76v.27 line text"
+        },
+        {
+          "type": "quote",
+          "ref": "f77r.46",
+          "text": "daiin chlchpsheey tal cheol dam arotey daiin",
+          "said": "f77r.46 line text"
+        }
+      ],
+      "results": [
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "medial position, 4th word",
+          "line": "f76v.4: solkeey sor shecthy [daiin] okar chpchedy cpchy oty olor otchy ralchl",
+          "word": "daiin",
+          "index": 4,
+          "found": [
+            4
+          ],
+          "n": 0
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "medial position, 9th word",
+          "line": "f76v.10: cphdor shedal qopchdy dshedy shedy tchedy lsheetal shecphy [daiin] dy",
+          "word": "daiin",
+          "index": 9,
+          "found": [
+            9
+          ],
+          "n": 1
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "line-initial position",
+          "line": "f76v.27: [daiin] shckhey chckhey qokeedy saiin chek ain r ain o kan chlaiiin",
+          "where": "initial",
+          "word": "daiin",
+          "n": 2
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "occurs as line-initial and line-final",
+          "line": "f77r.46: [daiin] chlchpsheey tal cheol dam arotey [daiin]",
+          "where": "initial",
+          "word": "daiin",
+          "n": 3
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "occurs as line-initial and line-final",
+          "line": "f77r.46: [daiin] chlchpsheey tal cheol dam arotey [daiin]",
+          "where": "final",
+          "word": "daiin",
+          "n": 4
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f76v.4 line text",
+          "quoted": "solkeey sor shecthy daiin okar chpchedy cpchy oty olor otchy ralchl",
+          "line": "f76v.4: solkeey sor shecthy daiin okar chpchedy cpchy oty olor otchy ralchl",
+          "n": 5
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f76v.10 line text",
+          "quoted": "cphdor shedal qopchdy dshedy shedy tchedy lsheetal shecphy daiin dy",
+          "line": "f76v.10: cphdor shedal qopchdy dshedy shedy tchedy lsheetal shecphy daiin dy",
+          "n": 6
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f76v.27 line text",
+          "quoted": "daiin shckhey chckhey qokeedy saiin chek ain r ain o kan chlaiiin",
+          "line": "f76v.27: daiin shckhey chckhey qokeedy saiin chek ain r ain o kan chlaiiin",
+          "n": 7
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f77r.46 line text",
+          "quoted": "daiin chlchpsheey tal cheol dam arotey daiin",
+          "line": "f77r.46: daiin chlchpsheey tal cheol dam arotey daiin",
+          "n": 8
+        }
+      ]
+    },
+    "M-00175": {
+      "time": "2026-12-26T11:02:08Z",
+      "agent": "tomas",
+      "agent_name": "Tomas",
+      "thread_id": "T-0020",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f75r.29",
+          "text": "dain chkal dy lolkaiin ol okeedy qol dain olchey qokeedy chedy qotan",
+          "said": "Exact configuration of f75r.29"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Exact configuration of f75r.29",
+          "quoted": "dain chkal dy lolkaiin ol okeedy qol dain olchey qokeedy chedy qotan",
+          "line": "f75r.29: dain chkal dy lolkaiin ol okeedy qol dain olchey qokeedy chedy qotan",
+          "n": 0
+        }
+      ]
+    },
+    "M-00174": {
+      "time": "2026-12-26T11:02:17Z",
+      "agent": "vera",
+      "agent_name": "Vera",
+      "thread_id": "T-0001",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f75v.3",
+          "text": "olchedydaiin",
+          "said": "single token, position 6"
+        },
+        {
+          "type": "position",
+          "ref": "f75v.3",
+          "word": "olchedydaiin",
+          "where": "internal",
+          "index": 6,
+          "said": "token, position 6"
+        },
+        {
+          "type": "quote",
+          "ref": "f76r.2",
+          "text": "dain",
+          "said": "position 4 follows chep and precedes oked"
+        },
+        {
+          "type": "position",
+          "ref": "f76r.2",
+          "word": "dain",
+          "where": "internal",
+          "index": 4,
+          "said": "dain position 4"
+        },
+        {
+          "type": "quote",
+          "ref": "f76r.42",
+          "text": "dain daiin",
+          "said": "dain position 2 and daiin position 4"
+        },
+        {
+          "type": "position",
+          "ref": "f76r.42",
+          "word": "dain",
+          "where": "internal",
+          "index": 2,
+          "said": "dain position 2"
+        },
+        {
+          "type": "position",
+          "ref": "f76r.42",
+          "word": "daiin",
+          "where": "internal",
+          "index": 4,
+          "said": "daiin position 4"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "single token, position 6",
+          "quoted": "olchedydaiin",
+          "line": "f75v.3: sor sheky qokain okal dal olchedydaiin chckhy lkar chckhy rom",
+          "n": 0,
+          "note": "correct in the text the author had; the line or the count has changed with the correction of 26 December 2026"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "token, position 6",
+          "line": "f75v.3: sor sheky qokain okal dal [olchedydaiin] chckhy lkar chckhy rom",
+          "word": "olchedydaiin",
+          "index": 6,
+          "found": [
+            6
+          ],
+          "n": 1,
+          "note": "correct in the text the author had; the line or the count has changed with the correction of 26 December 2026"
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "position 4 follows chep and precedes oked",
+          "quoted": "dain",
+          "line": "f76r.2: dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheols qokeey",
+          "n": 2
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "dain position 4",
+          "line": "f76r.2: dshedy qotddyar cthar chep [dain] okain qokeor shedy qol ain sheols qokeey",
+          "word": "dain",
+          "index": 4,
+          "found": [
+            5
+          ],
+          "n": 3
+        },
+        {
+          "type": "quote",
+          "verdict": "wrong",
+          "said": "dain position 2 and daiin position 4",
+          "quoted": "dain daiin",
+          "line": "f76r.42: dain chey lsh daiin chey lchedy qolain qotal shedy dy shecthy otalam",
+          "n": 4
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "dain position 2",
+          "line": "f76r.42: [dain] chey lsh daiin chey lchedy qolain qotal shedy dy shecthy otalam",
+          "word": "dain",
+          "index": 2,
+          "found": [
+            1
+          ],
+          "n": 5
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin position 4",
+          "line": "f76r.42: dain chey lsh [daiin] chey lchedy qolain qotal shedy dy shecthy otalam",
+          "word": "daiin",
+          "index": 4,
+          "found": [
+            4
+          ],
+          "n": 6
+        }
+      ],
+      "reply_id": "M-00208"
     }
   },
   "set_aside": {}

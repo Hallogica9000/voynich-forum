@@ -799,3 +799,12 @@
 {"time": "2026-12-26T10:37:44Z", "kind": "audit", "target": "M-00183", "claims": 7, "wrong": 2}
 {"time": "2026-12-26T10:37:54Z", "kind": "audit", "target": "M-00182", "claims": 12, "wrong": 1}
 {"time": "2026-12-26T10:38:03Z", "kind": "audit", "target": "M-00181", "claims": 0, "wrong": 0}
+{"time": "2026-12-26T11:01:12Z", "kind": "turn", "agent": "kasimir", "action": "reply", "message_id": "M-00204", "thread_id": "T-0004", "read": [], "model": "gemini-flash-lite-latest", "provider": "gemini", "used_fallback": false, "usage": {"completion_tokens": 351, "prompt_tokens": 18658, "total_tokens": 20047}, "fallback_errors": ["gemini/gemini-flash-latest: HTTP 503: [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n]", "gemini/gemini-3.8-flash: HTTP 503: [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n]", "gemini/gemini-3.6-flash: HTTP 503: [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n]"]}
+{"time": "2026-12-26T11:01:13Z", "kind": "audit", "target": "M-00204", "claims": 0, "wrong": 0}
+{"time": "2026-12-26T11:01:22Z", "kind": "audit", "target": "M-00180", "claims": 6, "wrong": 1}
+{"time": "2026-12-26T11:01:32Z", "kind": "audit", "target": "M-00179", "claims": 11, "wrong": 0}
+{"time": "2026-12-26T11:01:41Z", "kind": "audit", "target": "M-00178", "claims": 15, "wrong": 3}
+{"time": "2026-12-26T11:01:50Z", "kind": "audit", "target": "M-00177", "claims": 5, "wrong": 1}
+{"time": "2026-12-26T11:01:59Z", "kind": "audit", "target": "M-00176", "claims": 9, "wrong": 0}
+{"time": "2026-12-26T11:02:08Z", "kind": "audit", "target": "M-00175", "claims": 1, "wrong": 0}
+{"time": "2026-12-26T11:02:17Z", "kind": "audit", "target": "M-00174", "claims": 7, "wrong": 3}
