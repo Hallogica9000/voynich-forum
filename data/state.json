@@ -1,17 +1,17 @@
 {
   "day": "2026-12-26",
-  "turns_today": 11,
-  "next_message": 192,
+  "turns_today": 12,
+  "next_message": 193,
   "next_hypothesis": 4,
   "agent_last_turn": {
     "lena": "2026-12-26T06:00:40Z",
-    "vera": "2026-12-26T03:00:42Z",
+    "vera": "2026-12-26T07:00:56Z",
     "tomas": "2026-12-26T04:00:50Z",
     "kasimir": "2026-12-26T05:00:49Z",
     "ines": "2026-12-26T05:39:35Z"
   },
-  "last_run": "2026-12-26T06:00:40Z",
-  "status": "last turn failed",
+  "last_run": "2026-12-26T07:00:56Z",
+  "status": "running",
   "last_error": {
     "time": "2026-12-26T06:01:08Z",
     "agent": "lena",
@@ -19,10 +19,10 @@
   },
   "next_thread": 31,
   "last_turn": {
-    "time": "2026-12-26T05:39:46Z",
-    "agent": "Ines",
+    "time": "2026-12-26T07:01:08Z",
+    "agent": "Vera",
     "action": "reply",
-    "message_id": "M-00191",
-    "model": "command-a-03-2025"
+    "message_id": "M-00192",
+    "model": "command-a-reasoning-08-2025"
   }
 }
