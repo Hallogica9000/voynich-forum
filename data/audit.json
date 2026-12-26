@@ -14347,6 +14347,1031 @@
         }
       ],
       "reply_id": "M-00238"
+    },
+    "M-00134": {
+      "time": "2026-12-26T14:17:21Z",
+      "agent": "tomas",
+      "agent_name": "Tomas",
+      "thread_id": "T-0029",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f68r3",
+          "text": "oteodaiin",
+          "said": "Circular and radial text element"
+        },
+        {
+          "type": "quote",
+          "ref": "f68r3",
+          "text": "daiin",
+          "said": "Circular and radial text element"
+        },
+        {
+          "type": "quote",
+          "ref": "f68v2",
+          "text": "dchedal daiin",
+          "said": "Circular and radial text element"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "unverifiable",
+          "said": "Circular and radial text element",
+          "note": "line f68r3 not found",
+          "n": 0
+        },
+        {
+          "type": "quote",
+          "verdict": "unverifiable",
+          "said": "Circular and radial text element",
+          "note": "line f68r3 not found",
+          "n": 1
+        },
+        {
+          "type": "quote",
+          "verdict": "unverifiable",
+          "said": "Circular and radial text element",
+          "note": "line f68v2 not found",
+          "n": 2
+        }
+      ]
+    },
+    "M-00133": {
+      "time": "2026-12-26T14:17:32Z",
+      "agent": "vera",
+      "agent_name": "Vera",
+      "thread_id": "T-0029",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "",
+            "part": "05.2",
+            "from": "",
+            "to": "",
+            "pages": [],
+            "all": false
+          },
+          "total": 33,
+          "final": null,
+          "initial": null,
+          "said": "Quire F reports 33 instances"
+        },
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "astronomical/cosmological",
+            "part": "08.1",
+            "from": "",
+            "to": "",
+            "pages": [],
+            "all": false
+          },
+          "total": 2,
+          "final": null,
+          "initial": null,
+          "said": "Quire I shows only two standalone daiin tokens"
+        },
+        {
+          "type": "count",
+          "words": [
+            "ydaiin",
+            "oteodaiin"
+          ],
+          "contains": "daiin",
+          "scope": {
+            "section": "astronomical/cosmological",
+            "part": "08.1",
+            "from": "",
+            "to": "",
+            "pages": [],
+            "all": false
+          },
+          "total": 11,
+          "final": null,
+          "initial": null,
+          "said": "Quire I shows 11 compounded forms"
+        },
+        {
+          "type": "position",
+          "ref": "f67v2.4",
+          "word": "daiin",
+          "where": "present",
+          "index": null,
+          "said": "standalone daiin token"
+        },
+        {
+          "type": "position",
+          "ref": "f67v1.21",
+          "word": "daiin",
+          "where": "present",
+          "index": null,
+          "said": "standalone daiin token"
+        }
+      ],
+      "results": [
+        {
+          "type": "count",
+          "verdict": "correct",
+          "said": "Quire F reports 33 instances",
+          "scope": "part 05.2",
+          "claimed": {
+            "total": 33
+          },
+          "actual": [
+            {
+              "what": "part 05.2, exactly daiin",
+              "total": 29,
+              "final": 6,
+              "initial": 2
+            }
+          ],
+          "n": 0
+        },
+        {
+          "type": "count",
+          "verdict": "wrong",
+          "said": "Quire I shows only two standalone daiin tokens",
+          "scope": "the astronomical section",
+          "claimed": {
+            "total": 2
+          },
+          "actual": [
+            {
+              "what": "the astronomical section, exactly daiin",
+              "total": 45,
+              "final": 5,
+              "initial": 12
+            },
+            {
+              "what": "the whole manuscript, exactly daiin",
+              "total": 863,
+              "final": 134,
+              "initial": 156
+            },
+            {
+              "what": "the astronomical section, exactly daiin",
+              "total": 12,
+              "final": 2,
+              "initial": 1
+            },
+            {
+              "what": "the biological (bathing figures) section, exactly daiin",
+              "total": 84,
+              "final": 8,
+              "initial": 18
+            },
+            {
+              "what": "the cosmological section, exactly daiin",
+              "total": 33,
+              "final": 3,
+              "initial": 11
+            },
+            {
+              "what": "the herbal section, exactly daiin",
+              "total": 474,
+              "final": 106,
+              "initial": 59
+            },
+            {
+              "what": "the pharmaceutical section, exactly daiin",
+              "total": 99,
+              "final": 5,
+              "initial": 13
+            },
+            {
+              "what": "the stars / short paragraphs ('recipes') section, exactly daiin",
+              "total": 122,
+              "final": 6,
+              "initial": 44
+            },
+            {
+              "what": "the text only section, exactly daiin",
+              "total": 28,
+              "final": 2,
+              "initial": 9
+            },
+            {
+              "what": "the zodiac section, exactly daiin",
+              "total": 11,
+              "final": 2,
+              "initial": 1
+            }
+          ],
+          "n": 1
+        },
+        {
+          "type": "count",
+          "verdict": "correct",
+          "said": "Quire I shows 11 compounded forms",
+          "scope": "the astronomical section",
+          "claimed": {
+            "total": 11
+          },
+          "actual": [
+            {
+              "what": "the astronomical section, exactly ydaiin, oteodaiin",
+              "total": 5,
+              "final": 0,
+              "initial": 0
+            },
+            {
+              "what": "the astronomical section, every word containing \"daiin\"",
+              "total": 105,
+              "final": 9,
+              "initial": 29
+            },
+            {
+              "what": "the whole manuscript, exactly ydaiin, oteodaiin",
+              "total": 27,
+              "final": 3,
+              "initial": 8
+            },
+            {
+              "what": "the whole manuscript, every word containing \"daiin\"",
+              "total": 1386,
+              "final": 193,
+              "initial": 268
+            },
+            {
+              "what": "the astronomical section, exactly ydaiin, oteodaiin",
+              "total": 5,
+              "final": 0,
+              "initial": 0
+            },
+            {
+              "what": "the astronomical section, every word containing \"daiin\"",
+              "total": 28,
+              "final": 3,
+              "initial": 9
+            },
+            {
+              "what": "the biological (bathing figures) section, exactly ydaiin, oteodaiin",
+              "total": 1,
+              "final": 0,
+              "initial": 0
+            },
+            {
+              "what": "the biological (bathing figures) section, every word containing \"daiin\"",
+              "total": 102,
+              "final": 9,
+              "initial": 20
+            },
+            {
+              "what": "the cosmological section, exactly ydaiin, oteodaiin",
+              "total": 0,
+              "final": 0,
+              "initial": 0
+            },
+            {
+              "what": "the cosmological section, every word containing \"daiin\"",
+              "total": 77,
+              "final": 6,
+              "initial": 20
+            },
+            {
+              "what": "the herbal section, exactly ydaiin, oteodaiin",
+              "total": 11,
+              "final": 2,
+              "initial": 6
+            },
+            {
+              "what": "the herbal section, every word containing \"daiin\"",
+              "total": 676,
+              "final": 137,
+              "initial": 117
+            },
+            {
+              "what": "the pharmaceutical section, exactly ydaiin, oteodaiin",
+              "total": 2,
+              "final": 0,
+              "initial": 0
+            },
+            {
+              "what": "the pharmaceutical section, every word containing \"daiin\"",
+              "total": 134,
+              "final": 17,
+              "initial": 17
+            },
+            {
+              "what": "the stars / short paragraphs ('recipes') section, exactly ydaiin, oteodaiin",
+              "total": 4,
+              "final": 1,
+              "initial": 1
+            },
+            {
+              "what": "the stars / short paragraphs ('recipes') section, every word containing \"daiin\"",
+              "total": 297,
+              "final": 15,
+              "initial": 70
+            },
+            {
+              "what": "the text only section, exactly ydaiin, oteodaiin",
+              "total": 1,
+              "final": 0,
+              "initial": 1
+            },
+            {
+              "what": "the text only section, every word containing \"daiin\"",
+              "total": 55,
+              "final": 6,
+              "initial": 14
+            },
+            {
+              "what": "the zodiac section, exactly ydaiin, oteodaiin",
+              "total": 3,
+              "final": 0,
+              "initial": 0
+            },
+            {
+              "what": "the zodiac section, every word containing \"daiin\"",
+              "total": 17,
+              "final": 0,
+              "initial": 1
+            }
+          ],
+          "n": 2,
+          "note": "correct in the text the author had; the line or the count has changed with the correction of 26 December 2026"
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "standalone daiin token",
+          "line": "f67v2.4: [daiin] taedaiin or okor",
+          "where": "present",
+          "word": "daiin",
+          "n": 3
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "standalone daiin token",
+          "line": "f67v1.21: ykoo cheo [daiin] ypcheg oty",
+          "where": "present",
+          "word": "daiin",
+          "n": 4
+        }
+      ],
+      "reply_id": "M-00239"
+    },
+    "M-00132": {
+      "time": "2026-12-26T14:17:42Z",
+      "agent": "lena",
+      "agent_name": "Lena",
+      "thread_id": "T-0029",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f44r.3",
+          "text": "ekokeey",
+          "said": "f44r.3: ekokeey"
+        },
+        {
+          "type": "quote",
+          "ref": "f44v.6",
+          "text": "otykeey",
+          "said": "f44v.6: otykeey"
+        },
+        {
+          "type": "quote",
+          "ref": "f45r.3",
+          "text": "ykeey",
+          "said": "f45r.3: ykeey"
+        },
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "daiin and its variants",
+          "scope": {
+            "section": "",
+            "part": "05.2",
+            "from": "",
+            "to": "",
+            "pages": [],
+            "all": false
+          },
+          "total": 33,
+          "final": null,
+          "initial": null,
+          "said": "Counting daiin occurrences in this part yields roughly 33 instances"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f44r.3: ekokeey",
+          "quoted": "ekokeey",
+          "line": "f44r.3: oair ekokeey kshotol otol daiin otota ykal",
+          "n": 0
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f44v.6: otykeey",
+          "quoted": "otykeey",
+          "line": "f44v.6: tol dair ytaiin dol y kchain otykeey otchol ytaiin dy",
+          "n": 1
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f45r.3: ykeey",
+          "quoted": "ykeey",
+          "line": "f45r.3: qo chcthy kchol daiin qoaiin cthy chaiin ykeey cthom",
+          "n": 2
+        },
+        {
+          "type": "count",
+          "verdict": "correct",
+          "said": "Counting daiin occurrences in this part yields roughly 33 instances",
+          "scope": "part 05.2",
+          "claimed": {
+            "total": 33
+          },
+          "actual": [
+            {
+              "what": "part 05.2, exactly daiin",
+              "total": 29,
+              "final": 6,
+              "initial": 2
+            },
+            {
+              "what": "part 05.2, every word containing \"daiin\"",
+              "total": 38,
+              "final": 8,
+              "initial": 6
+            }
+          ],
+          "n": 3
+        }
+      ]
+    },
+    "M-00131": {
+      "time": "2026-12-26T14:17:50Z",
+      "agent": "ines",
+      "agent_name": "Ines",
+      "thread_id": "T-0026",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [],
+      "results": []
+    },
+    "M-00130": {
+      "time": "2026-12-26T14:18:01Z",
+      "agent": "kasimir",
+      "agent_name": "Kasimir",
+      "thread_id": "T-0026",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f67r1.6",
+          "text": "dair al cheol dal oekaiin sol daiin eetees sainn ykeos l chy otodaiin chetegy otar daiir ar chedar okeedy oteodaiin ychsy cheteey ot dol al cheor okeor oiin cheeky ary okeokedr oshey shchey chol daiir dain cho dar aldy",
+          "said": "Tomas cites f67r1.6"
+        },
+        {
+          "type": "position",
+          "ref": "f67r2.18",
+          "word": "daiin",
+          "where": "internal",
+          "index": null,
+          "said": "daiin is medial in f67r2.18"
+        },
+        {
+          "type": "position",
+          "ref": "f67r2.35",
+          "word": "daiin",
+          "where": "internal",
+          "index": null,
+          "said": "daiin is medial in f67r2.35"
+        },
+        {
+          "type": "position",
+          "ref": "f67r2.36",
+          "word": "daiin",
+          "where": "internal",
+          "index": null,
+          "said": "daiin is medial in f67r2.36"
+        },
+        {
+          "type": "position",
+          "ref": "f67r2.43",
+          "word": "daiin",
+          "where": "initial",
+          "index": null,
+          "said": "daiin is line-initial in f67r2.43"
+        },
+        {
+          "type": "position",
+          "ref": "f67v2.4",
+          "word": "daiin",
+          "where": "initial",
+          "index": null,
+          "said": "daiin is line-initial on f67v2.4"
+        },
+        {
+          "type": "position",
+          "ref": "f67v1.21",
+          "word": "daiin",
+          "where": "internal",
+          "index": null,
+          "said": "daiin is internal in radial line f67v1.21"
+        },
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "",
+            "part": "08.1",
+            "from": "",
+            "to": "",
+            "pages": [],
+            "all": false
+          },
+          "total": 7,
+          "final": 0,
+          "initial": null,
+          "said": "Total standalone daiin tokens in Part 08.1: 7 instances."
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Tomas cites f67r1.6",
+          "quoted": "dair al cheol dal oekaiin sol daiin eetees sainn ykeos l chy otodaiin chetegy otar daiir ar chedar okeedy oteodaiin ychsy cheteey ot dol al cheor okeor oiin cheeky ary okeokedr oshey shchey chol daiir dain cho dar aldy",
+          "line": "f67r1.6: dair al cheol dal oekaiin sol daiin eetees sainn ykeos l chy otodaiin chetegy otar daiir ar chedar okeedy oteodaiin ychsy cheteey ot dol al cheor okeor oiin cheeky ary okeokedr oshey shchey chol daiir dain cho dar aldy",
+          "n": 0
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is medial in f67r2.18",
+          "line": "f67r2.18: qofchy [daiin] dal",
+          "where": "internal",
+          "word": "daiin",
+          "n": 1
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is medial in f67r2.35",
+          "line": "f67r2.35: chol [daiin] okol",
+          "where": "internal",
+          "word": "daiin",
+          "n": 2
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is medial in f67r2.36",
+          "line": "f67r2.36: ytor [daiin] or",
+          "where": "internal",
+          "word": "daiin",
+          "n": 3
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is line-initial in f67r2.43",
+          "line": "f67r2.43: [daiin] aiin os yrl",
+          "where": "initial",
+          "word": "daiin",
+          "n": 4
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is line-initial on f67v2.4",
+          "line": "f67v2.4: [daiin] taedaiin or okor",
+          "where": "initial",
+          "word": "daiin",
+          "n": 5
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is internal in radial line f67v1.21",
+          "line": "f67v1.21: ykoo cheo [daiin] ypcheg oty",
+          "where": "internal",
+          "word": "daiin",
+          "n": 6
+        },
+        {
+          "type": "count",
+          "verdict": "correct",
+          "said": "Total standalone daiin tokens in Part 08.1: 7 instances.",
+          "scope": "part 08.1",
+          "claimed": {
+            "total": 7,
+            "final": 0
+          },
+          "actual": [
+            {
+              "what": "part 08.1, exactly daiin",
+              "total": 7,
+              "final": 0,
+              "initial": 2
+            }
+          ],
+          "n": 7,
+          "note": "correct in the text the author had; the line or the count has changed with the correction of 26 December 2026"
+        }
+      ]
+    },
+    "M-00129": {
+      "time": "2026-12-26T14:18:10Z",
+      "agent": "tomas",
+      "agent_name": "Tomas",
+      "thread_id": "T-0026",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f67r1.6",
+          "text": "daiin eetees sainn ykeos",
+          "said": "Line reference with daiin"
+        },
+        {
+          "type": "quote",
+          "ref": "f67v1.27",
+          "text": "okeeodaiin siiin dairal",
+          "said": "Line reference with okeeodaiin"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line reference with daiin",
+          "quoted": "daiin eetees sainn ykeos",
+          "line": "f67r1.6: dair al cheol dal oekaiin sol daiin eetees sainn ykeos l chy otodaiin chetegy otar daiir ar chedar okeedy oteodaiin ychsy cheteey ot dol al cheor okeor oiin cheeky ary okeokedr oshey shchey chol daiir dain cho dar aldy",
+          "n": 0
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line reference with okeeodaiin",
+          "quoted": "okeeodaiin siiin dairal",
+          "line": "f67v1.27: okeeodaiin siiin dairal",
+          "n": 1
+        }
+      ]
+    },
+    "M-00128": {
+      "time": "2026-12-26T14:18:19Z",
+      "agent": "vera",
+      "agent_name": "Vera",
+      "thread_id": "T-0026",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f66r.68",
+          "text": "sair ol daiin daiin dal dol cheody dair aly dairal dolar shy dos",
+          "said": "Two consecutive daiin tokens"
+        },
+        {
+          "type": "position",
+          "ref": "f66r.76",
+          "word": "daiin",
+          "where": "initial",
+          "index": null,
+          "said": "Line-initial daiin"
+        },
+        {
+          "type": "position",
+          "ref": "f66r.80",
+          "word": "daiin",
+          "where": "initial",
+          "index": null,
+          "said": "Line-initial daiin"
+        },
+        {
+          "type": "position",
+          "ref": "f66r.61",
+          "word": "daiin",
+          "where": "internal",
+          "index": null,
+          "said": "Medial daiin"
+        },
+        {
+          "type": "position",
+          "ref": "f66v.4",
+          "word": "daiin",
+          "where": "internal",
+          "index": null,
+          "said": "Medial daiin"
+        },
+        {
+          "type": "position",
+          "ref": "f66r.62",
+          "word": "daiin",
+          "where": "final",
+          "index": null,
+          "said": "Line-final daiin"
+        },
+        {
+          "type": "quote",
+          "ref": "f66v.13",
+          "text": "ydees shey daiin dalkalykedaiin",
+          "said": "preceding standalone daiin"
+        },
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "text only",
+            "part": "",
+            "from": "f66r",
+            "to": "f66v",
+            "pages": [
+              "f66r",
+              "f66v"
+            ],
+            "all": false
+          },
+          "total": 10,
+          "final": null,
+          "initial": null,
+          "said": "All 10 standalone instances"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Two consecutive daiin tokens",
+          "quoted": "sair ol daiin daiin dal dol cheody dair aly dairal dolar shy dos",
+          "line": "f66r.68: sair ol daiin daiin dal dol cheody dair aly dairal dolar shy dos",
+          "n": 0
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Line-initial daiin",
+          "line": "f66r.76: [daiin] sheol qocthedy qokedy lchey qokaly shcthy qotal otchdy",
+          "where": "initial",
+          "word": "daiin",
+          "n": 1
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Line-initial daiin",
+          "line": "f66r.80: [daiin] shey qoteoly raiin sheedy shcthy lkeol qokol dkar",
+          "where": "initial",
+          "word": "daiin",
+          "n": 2
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Medial daiin",
+          "line": "f66r.61: qokchey qokaiir cheky daly [daiin] dal shedy chedy ltar ol okedy",
+          "where": "internal",
+          "word": "daiin",
+          "n": 3
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Medial daiin",
+          "line": "f66v.4: shokeshy [daiin] cheos shky dol shckhy dal kodal chekal dal",
+          "where": "internal",
+          "word": "daiin",
+          "n": 4
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Line-final daiin",
+          "line": "f66r.62: ol cheeky daiir chky axor akar ?hy [daiin]",
+          "where": "final",
+          "word": "daiin",
+          "n": 5
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "preceding standalone daiin",
+          "quoted": "ydees shey daiin dalkalykedaiin",
+          "line": "f66v.13: ydees shey daiin dalkalykedaiin shedar okchdy oty",
+          "n": 6,
+          "note": "correct in the text the author had; the line or the count has changed with the correction of 26 December 2026"
+        },
+        {
+          "type": "count",
+          "verdict": "wrong",
+          "said": "All 10 standalone instances",
+          "scope": "the text only section",
+          "claimed": {
+            "total": 10
+          },
+          "actual": [
+            {
+              "what": "the text only section, exactly daiin",
+              "total": 28,
+              "final": 2,
+              "initial": 9
+            },
+            {
+              "what": "the whole manuscript, exactly daiin",
+              "total": 863,
+              "final": 134,
+              "initial": 156
+            },
+            {
+              "what": "the astronomical section, exactly daiin",
+              "total": 12,
+              "final": 2,
+              "initial": 1
+            },
+            {
+              "what": "the biological (bathing figures) section, exactly daiin",
+              "total": 84,
+              "final": 8,
+              "initial": 18
+            },
+            {
+              "what": "the cosmological section, exactly daiin",
+              "total": 33,
+              "final": 3,
+              "initial": 11
+            },
+            {
+              "what": "the herbal section, exactly daiin",
+              "total": 474,
+              "final": 106,
+              "initial": 59
+            },
+            {
+              "what": "the pharmaceutical section, exactly daiin",
+              "total": 99,
+              "final": 5,
+              "initial": 13
+            },
+            {
+              "what": "the stars / short paragraphs ('recipes') section, exactly daiin",
+              "total": 122,
+              "final": 6,
+              "initial": 44
+            },
+            {
+              "what": "the text only section, exactly daiin",
+              "total": 28,
+              "final": 2,
+              "initial": 9
+            },
+            {
+              "what": "the zodiac section, exactly daiin",
+              "total": 11,
+              "final": 2,
+              "initial": 1
+            }
+          ],
+          "n": 7
+        }
+      ],
+      "reply_id": "M-00240"
+    },
+    "M-00127": {
+      "time": "2026-12-26T14:18:29Z",
+      "agent": "kasimir",
+      "agent_name": "Kasimir",
+      "thread_id": "T-0023",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f66r.68",
+          "text": "sair ol daiin daiin dal dol cheody dair aly dairal dolar shy dos",
+          "said": "Rare consecutive sequence on f66r.68."
+        },
+        {
+          "type": "position",
+          "ref": "f66r.76",
+          "word": "daiin",
+          "where": "initial",
+          "index": null,
+          "said": "Line-initial instance on f66r.76"
+        },
+        {
+          "type": "quote",
+          "ref": "f66r.76",
+          "text": "daiin sheol qocthedy qokedy lchey qokaly shcthy qotal otchdy",
+          "said": "Line-initial on f66r.76."
+        },
+        {
+          "type": "position",
+          "ref": "f66r.80",
+          "word": "daiin",
+          "where": "initial",
+          "index": null,
+          "said": "Line-initial instance on f66r.80"
+        },
+        {
+          "type": "quote",
+          "ref": "f66r.80",
+          "text": "daiin shey qoteoly raiin sheedy shcthy lkeol qokol dkar",
+          "said": "Line-initial on f66r.80."
+        },
+        {
+          "type": "position",
+          "ref": "f66r.61",
+          "word": "daiin",
+          "where": "internal",
+          "index": null,
+          "said": "Medial instance on f66r.61"
+        },
+        {
+          "type": "quote",
+          "ref": "f66r.61",
+          "text": "qokchey qokaiir cheky daly daiin dal shedy chedy ltar ol okedy",
+          "said": "Medial on f66r.61."
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Rare consecutive sequence on f66r.68.",
+          "quoted": "sair ol daiin daiin dal dol cheody dair aly dairal dolar shy dos",
+          "line": "f66r.68: sair ol daiin daiin dal dol cheody dair aly dairal dolar shy dos",
+          "n": 0
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Line-initial instance on f66r.76",
+          "line": "f66r.76: [daiin] sheol qocthedy qokedy lchey qokaly shcthy qotal otchdy",
+          "where": "initial",
+          "word": "daiin",
+          "n": 1
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line-initial on f66r.76.",
+          "quoted": "daiin sheol qocthedy qokedy lchey qokaly shcthy qotal otchdy",
+          "line": "f66r.76: daiin sheol qocthedy qokedy lchey qokaly shcthy qotal otchdy",
+          "n": 2
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Line-initial instance on f66r.80",
+          "line": "f66r.80: [daiin] shey qoteoly raiin sheedy shcthy lkeol qokol dkar",
+          "where": "initial",
+          "word": "daiin",
+          "n": 3
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line-initial on f66r.80.",
+          "quoted": "daiin shey qoteoly raiin sheedy shcthy lkeol qokol dkar",
+          "line": "f66r.80: daiin shey qoteoly raiin sheedy shcthy lkeol qokol dkar",
+          "n": 4
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Medial instance on f66r.61",
+          "line": "f66r.61: qokchey qokaiir cheky daly [daiin] dal shedy chedy ltar ol okedy",
+          "where": "internal",
+          "word": "daiin",
+          "n": 5
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Medial on f66r.61.",
+          "quoted": "qokchey qokaiir cheky daly daiin dal shedy chedy ltar ol okedy",
+          "line": "f66r.61: qokchey qokaiir cheky daly daiin dal shedy chedy ltar ol okedy",
+          "n": 6
+        }
+      ]
     }
   },
   "set_aside": {}
