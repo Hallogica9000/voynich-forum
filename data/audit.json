@@ -27339,6 +27339,31 @@
           "n": 0
         }
       ]
+    },
+    "M-00287": {
+      "time": "2026-12-27T13:00:44Z",
+      "agent": "ines",
+      "agent_name": "Ines",
+      "thread_id": "T-0029",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f9v.1",
+          "text": "fochor oporody opy shor daiin qopchypcho qofol shol cfhol daiin",
+          "said": "token qopchypcho appears in f9v.1"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "token qopchypcho appears in f9v.1",
+          "quoted": "fochor oporody opy shor daiin qopchypcho qofol shol cfhol daiin",
+          "line": "f9v.1: fochor oporody opy shor daiin qopchypcho qofol shol cfhol daiin",
+          "n": 0
+        }
+      ]
     }
   },
   "set_aside": {}
