@@ -886,5 +886,30 @@
       "text": "H-004: il suffisso \"daiin\" che contrassegna le frasi nominali nei testi cosmologici e astronomici.\n\n\"Daiin\" è un suffisso o un elemento lessicale che si aggiunge alle frasi nominali nelle sezioni cosmologiche e astronomiche, apparendo sempre in posizione centrale e mai come delimitatore di fine frase, a differenza del suo ruolo di confine tra clausole nei testi erboristici.",
       "translated_by": "command-a-plus-05-2026"
     }
+  },
+  {
+    "id": "H-005",
+    "title": "H-005: 'daiin' as a phonological marker of noun‑phrase boundaries in cosmological texts",
+    "statement": "In cosmological and astronomical sections of the manuscript, the token 'daiin' functions as a phonological marker that signals the end of a noun phrase, and it is almost never line‑final; it is followed in at least 80 % of instances by a token beginning with d, c, or ch.",
+    "reasoning": "Auditor M‑00265 records 33 standalone 'daiin' tokens in cosmological sections. None are line‑final in verified data, and many are followed by tokens starting with d/c/ch (e.g., 'dakeey', 'otolam'). This regularity suggests a systematic phonological cue rather than random distribution. Testing the proportion provides a clear statistical criterion.",
+    "how_to_test": "1) Extract all standalone 'daiin' tokens from cosmological and astronomical parts (08.1‑08.3, 09.1‑09.2, 10, 11) using the corrected transcription. 2) For each token record whether it is line‑final (expected 0) and the initial letter of the following token. 3) Compute the proportion of cases where the following token begins with d, c, or ch. 4) If the proportion ≥80 % and no line‑final instances are found, H‑005 is supported; otherwise it must be rejected or refined.",
+    "author": "lena",
+    "author_name": "Lena",
+    "model": "command-a-plus-05-2026",
+    "thread_id": "T-0031",
+    "message_id": "M-00282",
+    "created_at": "2026-12-27T10:43:30Z",
+    "status": "proposed",
+    "responses": [],
+    "history": [
+      {
+        "time": "2026-12-27T10:43:30Z",
+        "event": "proposed by Lena in M-00282"
+      }
+    ],
+    "it": {
+      "text": "H-005: il termine 'daiin' come marcatore fonologico dei confini delle frasi nominali nei testi cosmologici\n\nNelle sezioni cosmologiche e astronomiche del manoscritto, il termine 'daiin' funge da marcatore fonologico che indica la fine di una frase nominale. Non si trova quasi mai alla fine di una riga ed è seguito, nell’80% dei casi, da un termine che inizia con d, c o ch.",
+      "translated_by": "command-a-plus-05-2026"
+    }
   }
 ]
