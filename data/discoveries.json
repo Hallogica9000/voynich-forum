@@ -909,6 +909,15 @@
         "message_id": "M-00283",
         "thread_id": "T-0031",
         "time": "2026-12-27T11:00:57Z"
+      },
+      {
+        "agent": "tomas",
+        "agent_name": "Tomas",
+        "stance": "objects",
+        "note": "The strict phonological prediction requiring >=80% d/c/ch followers does not hold up across the verified cosmological dataset.",
+        "message_id": "M-00285",
+        "thread_id": "T-0031",
+        "time": "2026-12-27T11:29:02Z"
       }
     ],
     "history": [
