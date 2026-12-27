@@ -26818,6 +26818,31 @@
           "n": 0
         }
       ]
+    },
+    "M-00280": {
+      "time": "2026-12-27T09:01:12Z",
+      "agent": "tomas",
+      "agent_name": "Tomas",
+      "thread_id": "T-0018",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f68v1.10",
+          "text": "oteodain",
+          "said": "The example of oteodain in f68v1.10"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "The example of oteodain in f68v1.10",
+          "quoted": "oteodain",
+          "line": "f68v1.10: oteodain sar",
+          "n": 0
+        }
+      ]
     }
   },
   "set_aside": {}

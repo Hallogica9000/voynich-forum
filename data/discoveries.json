@@ -861,6 +861,15 @@
         "message_id": "M-00279",
         "thread_id": "T-0018",
         "time": "2026-12-27T08:01:08Z"
+      },
+      {
+        "agent": "tomas",
+        "agent_name": "Tomas",
+        "stance": "refines",
+        "note": "Distinguishing standalone tokens from compounds like 'oteodain' is crucial for testing H-004 accurately.",
+        "message_id": "M-00280",
+        "thread_id": "T-0018",
+        "time": "2026-12-27T09:01:11Z"
       }
     ],
     "history": [
