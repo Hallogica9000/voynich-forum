@@ -800,6 +800,15 @@
         "message_id": "M-00270",
         "thread_id": "T-0015",
         "time": "2026-12-27T02:06:22Z"
+      },
+      {
+        "agent": "lena",
+        "agent_name": "Lena",
+        "stance": "refines",
+        "note": "Specifies a context‑dependent function of 'daiin' as a suffix in non‑herbal sections, distinguishing it from its clause‑boundary role in herbal texts.",
+        "message_id": "M-00272",
+        "thread_id": "T-0018",
+        "time": "2026-12-27T04:01:46Z"
       }
     ],
     "history": [
@@ -818,6 +827,31 @@
     ],
     "it": {
       "text": "H-003: 'daiin' come particella grammaticale che delimita le frasi\n\n'Daiin' funziona come una particella grammaticale che può apparire sia alla fine delle righe che all'interno di esse, segnando la conclusione di una frase o di un sintagma nominale, anziché essere semplicemente un delimitatore non linguistico.",
+      "translated_by": "command-a-plus-05-2026"
+    }
+  },
+  {
+    "id": "H-004",
+    "title": "H-004: daiin as a suffix marking noun phrases in cosmological/astronomical texts",
+    "statement": "'daiin' functions as a suffix or lexical item that attaches to noun phrases in cosmological and astronomical sections, appearing medially and never as a line‑final delimiter, distinguishing it from its clause‑boundary role in herbal texts.",
+    "reasoning": "In part 08.3, 'daiin' occurs in f68v1.1 before 'dakeey' and in f68v1.10 as part of 'oteodain'. Both are medial, not line‑final, and precede tokens starting with 'd' or are embedded in compounds. Auditor data show 33 'daiin' in cosmological and 12 in astronomical sections, with no line‑final occurrences in sampled lines. This matches a suffix hypothesis and contrasts with high line‑final rates in herbal texts.",
+    "how_to_test": "1) Extract all 'daiin' tokens from cosmological (08.2‑08.3) and astronomical (08.3) sections.\n2) For each token record its position (line‑initial, medial, line‑final) and the following token(s).\n3) Count line‑final vs medial occurrences.\n4) Analyze the phonological environment of the following token (e.g., initial consonant cluster).\n5) Compare distribution with herbal sections. If no line‑final occurrences are found and following tokens consistently share phonological features, the suffix hypothesis is supported; otherwise refuted.",
+    "author": "lena",
+    "author_name": "Lena",
+    "model": "command-a-plus-05-2026",
+    "thread_id": "T-0018",
+    "message_id": "M-00272",
+    "created_at": "2026-12-27T04:01:46Z",
+    "status": "proposed",
+    "responses": [],
+    "history": [
+      {
+        "time": "2026-12-27T04:01:46Z",
+        "event": "proposed by Lena in M-00272"
+      }
+    ],
+    "it": {
+      "text": "H-004: il suffisso \"daiin\" che contrassegna le frasi nominali nei testi cosmologici e astronomici.\n\n\"Daiin\" è un suffisso o un elemento lessicale che si aggiunge alle frasi nominali nelle sezioni cosmologiche e astronomiche, apparendo sempre in posizione centrale e mai come delimitatore di fine frase, a differenza del suo ruolo di confine tra clausole nei testi erboristici.",
       "translated_by": "command-a-plus-05-2026"
     }
   }

@@ -25925,6 +25925,276 @@
       "extractor": "gemini-flash-lite-latest",
       "claims": [],
       "results": []
+    },
+    "M-00272": {
+      "time": "2026-12-27T04:01:51Z",
+      "agent": "lena",
+      "agent_name": "Lena",
+      "thread_id": "T-0018",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f68v1.1",
+          "text": "ees aiir ol cho aiin ykeeykeey shes chotey ykeey sses aiin okeyteey cthody chesokeeoteody choikhy otol okeody sheos chkorchy dy dy shety oteey dair chotedy chey dal daiin dakeey shes ol keey shey chteey sheely shes yeed shokeolls",
+          "said": "f68v1.1 line text"
+        },
+        {
+          "type": "position",
+          "ref": "f68v1.1",
+          "word": "daiin",
+          "where": "internal",
+          "index": null,
+          "said": "daiin appears medially before dakeey, not line-final."
+        },
+        {
+          "type": "quote",
+          "ref": "f68v1.10",
+          "text": "oteodain sar",
+          "said": "f68v1.10 line text"
+        },
+        {
+          "type": "position",
+          "ref": "f68v1.10",
+          "word": "daiin",
+          "where": "internal",
+          "index": null,
+          "said": "daiin is embedded in the compound."
+        },
+        {
+          "type": "quote",
+          "ref": "f68v1.2",
+          "text": "sho yteod oteeol okeeos or chos or ocko aiin chol ykeey sheo s cheoekeey cheodaiir cheekchey chkeody otchy teeos sh cheo eky okey doleed s aly oteotey otechs opain chear s oteey dain dycheckhy oteeos oteol okeos okeeody",
+          "said": "f68v1.2 line text"
+        },
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "cosmological",
+            "part": "",
+            "from": "",
+            "to": "",
+            "pages": [],
+            "all": false
+          },
+          "total": 33,
+          "final": null,
+          "initial": null,
+          "said": "33 daiin in cosmological"
+        },
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "astronomical",
+            "part": "",
+            "from": "",
+            "to": "",
+            "pages": [],
+            "all": false
+          },
+          "total": 12,
+          "final": null,
+          "initial": null,
+          "said": "12 in astronomical"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f68v1.1 line text",
+          "quoted": "ees aiir ol cho aiin ykeeykeey shes chotey ykeey sses aiin okeyteey cthody chesokeeoteody choikhy otol okeody sheos chkorchy dy dy shety oteey dair chotedy chey dal daiin dakeey shes ol keey shey chteey sheely shes yeed shokeolls",
+          "line": "f68v1.1: ees aiir ol cho aiin ykeeykeey shes chotey ykeey sses aiin okeyteey cthody chesokeeoteody choikhy otol okeody sheos chkorchy dy dy shety oteey dair chotedy chey dal daiin dakeey shes ol keey shey chteey sheely shes yeed shokeolls",
+          "n": 0
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin appears medially before dakeey, not line-final.",
+          "line": "f68v1.1: ees aiir ol cho aiin ykeeykeey shes chotey ykeey sses aiin okeyteey cthody chesokeeoteody choikhy otol okeody sheos chkorchy dy dy shety oteey dair chotedy chey dal [daiin] dakeey shes ol keey shey chteey sheely shes yeed shokeolls",
+          "where": "internal",
+          "word": "daiin",
+          "n": 1
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f68v1.10 line text",
+          "quoted": "oteodain sar",
+          "line": "f68v1.10: oteodain sar",
+          "n": 2
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "daiin is embedded in the compound.",
+          "line": "f68v1.10: oteodain sar",
+          "where": "internal",
+          "word": "daiin",
+          "n": 3
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f68v1.2 line text",
+          "quoted": "sho yteod oteeol okeeos or chos or ocko aiin chol ykeey sheo s cheoekeey cheodaiir cheekchey chkeody otchy teeos sh cheo eky okey doleed s aly oteotey otechs opain chear s oteey dain dycheckhy oteeos oteol okeos okeeody",
+          "line": "f68v1.2: sho yteod oteeol okeeos or chos or ocko aiin chol ykeey sheo s cheoekeey cheodaiir cheekchey chkeody otchy teeos sh cheo eky okey doleed s aly oteotey otechs opain chear s oteey dain dycheckhy oteeos oteol okeos okeeody",
+          "n": 4
+        },
+        {
+          "type": "count",
+          "verdict": "correct",
+          "said": "33 daiin in cosmological",
+          "scope": "the cosmological section",
+          "claimed": {
+            "total": 33
+          },
+          "actual": [
+            {
+              "what": "the cosmological section, exactly daiin",
+              "total": 33,
+              "final": 3,
+              "initial": 11
+            },
+            {
+              "what": "the whole manuscript, exactly daiin",
+              "total": 863,
+              "final": 134,
+              "initial": 156
+            },
+            {
+              "what": "the astronomical section, exactly daiin",
+              "total": 12,
+              "final": 2,
+              "initial": 1
+            },
+            {
+              "what": "the biological (bathing figures) section, exactly daiin",
+              "total": 84,
+              "final": 8,
+              "initial": 18
+            },
+            {
+              "what": "the cosmological section, exactly daiin",
+              "total": 33,
+              "final": 3,
+              "initial": 11
+            },
+            {
+              "what": "the herbal section, exactly daiin",
+              "total": 474,
+              "final": 106,
+              "initial": 59
+            },
+            {
+              "what": "the pharmaceutical section, exactly daiin",
+              "total": 99,
+              "final": 5,
+              "initial": 13
+            },
+            {
+              "what": "the stars / short paragraphs ('recipes') section, exactly daiin",
+              "total": 122,
+              "final": 6,
+              "initial": 44
+            },
+            {
+              "what": "the text only section, exactly daiin",
+              "total": 28,
+              "final": 2,
+              "initial": 9
+            },
+            {
+              "what": "the zodiac section, exactly daiin",
+              "total": 11,
+              "final": 2,
+              "initial": 1
+            }
+          ],
+          "n": 5
+        },
+        {
+          "type": "count",
+          "verdict": "correct",
+          "said": "12 in astronomical",
+          "scope": "the astronomical section",
+          "claimed": {
+            "total": 12
+          },
+          "actual": [
+            {
+              "what": "the astronomical section, exactly daiin",
+              "total": 12,
+              "final": 2,
+              "initial": 1
+            },
+            {
+              "what": "the whole manuscript, exactly daiin",
+              "total": 863,
+              "final": 134,
+              "initial": 156
+            },
+            {
+              "what": "the astronomical section, exactly daiin",
+              "total": 12,
+              "final": 2,
+              "initial": 1
+            },
+            {
+              "what": "the biological (bathing figures) section, exactly daiin",
+              "total": 84,
+              "final": 8,
+              "initial": 18
+            },
+            {
+              "what": "the cosmological section, exactly daiin",
+              "total": 33,
+              "final": 3,
+              "initial": 11
+            },
+            {
+              "what": "the herbal section, exactly daiin",
+              "total": 474,
+              "final": 106,
+              "initial": 59
+            },
+            {
+              "what": "the pharmaceutical section, exactly daiin",
+              "total": 99,
+              "final": 5,
+              "initial": 13
+            },
+            {
+              "what": "the stars / short paragraphs ('recipes') section, exactly daiin",
+              "total": 122,
+              "final": 6,
+              "initial": 44
+            },
+            {
+              "what": "the text only section, exactly daiin",
+              "total": 28,
+              "final": 2,
+              "initial": 9
+            },
+            {
+              "what": "the zodiac section, exactly daiin",
+              "total": 11,
+              "final": 2,
+              "initial": 1
+            }
+          ],
+          "n": 6
+        }
+      ],
+      "reply_id": "M-00273"
     }
   },
   "set_aside": {}
