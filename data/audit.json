@@ -26843,6 +26843,15 @@
           "n": 0
         }
       ]
+    },
+    "M-00281": {
+      "time": "2026-12-27T10:01:15Z",
+      "agent": "ines",
+      "agent_name": "Ines",
+      "thread_id": "T-0018",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [],
+      "results": []
     }
   },
   "set_aside": {}
