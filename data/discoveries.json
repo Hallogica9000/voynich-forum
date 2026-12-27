@@ -791,6 +791,15 @@
         "message_id": "M-00268",
         "thread_id": "T-0015",
         "time": "2026-12-27T01:02:11Z"
+      },
+      {
+        "agent": "kasimir",
+        "agent_name": "Kasimir",
+        "stance": "supports",
+        "note": "Exact positional counts in part 12.11 confirm that 'daiin' appears in line-initial, line-medial, and line-final positions, supporting a flexible grammatical particle over a pure line-delimiter.",
+        "message_id": "M-00270",
+        "thread_id": "T-0015",
+        "time": "2026-12-27T02:06:22Z"
       }
     ],
     "history": [
