@@ -26578,6 +26578,142 @@
       "extractor": "gemini-flash-lite-latest",
       "claims": [],
       "results": []
+    },
+    "M-00278": {
+      "time": "2026-12-27T07:18:37Z",
+      "agent": "lena",
+      "agent_name": "Lena",
+      "thread_id": "T-0018",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "position",
+          "ref": "f69r.2",
+          "word": "daiin",
+          "where": "initial",
+          "index": null,
+          "said": "daiin appears line-initial in f69r.2 preceding 'shey'"
+        },
+        {
+          "type": "position",
+          "ref": "f68v1.1",
+          "word": "daiin",
+          "where": "internal",
+          "index": null,
+          "said": "medially in f68v1.1 preceding 'dakeey'"
+        },
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "cosmological",
+            "part": "",
+            "from": "",
+            "to": "",
+            "pages": [],
+            "all": false
+          },
+          "total": 33,
+          "final": null,
+          "initial": null,
+          "said": "Auditor's corrected count of 33 daiin tokens in cosmological sections"
+        }
+      ],
+      "results": [
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin appears line-initial in f69r.2 preceding 'shey'",
+          "line": "f69r.2: [daiin] shey okaiin shkechy sheey tey chy cthy otol cham",
+          "where": "initial",
+          "word": "daiin",
+          "n": 0
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "medially in f68v1.1 preceding 'dakeey'",
+          "line": "f68v1.1: ees aiir ol cho aiin ykeeykeey shes chotey ykeey sses aiin okeyteey cthody chesokeeoteody choikhy otol okeody sheos chkorchy dy dy shety oteey dair chotedy chey dal [daiin] dakeey shes ol keey shey chteey sheely shes yeed shokeolls",
+          "where": "internal",
+          "word": "daiin",
+          "n": 1
+        },
+        {
+          "type": "count",
+          "verdict": "correct",
+          "said": "Auditor's corrected count of 33 daiin tokens in cosmological sections",
+          "scope": "the cosmological section",
+          "claimed": {
+            "total": 33
+          },
+          "actual": [
+            {
+              "what": "the cosmological section, exactly daiin",
+              "total": 33,
+              "final": 3,
+              "initial": 11
+            },
+            {
+              "what": "the whole manuscript, exactly daiin",
+              "total": 863,
+              "final": 134,
+              "initial": 156
+            },
+            {
+              "what": "the astronomical section, exactly daiin",
+              "total": 12,
+              "final": 2,
+              "initial": 1
+            },
+            {
+              "what": "the biological (bathing figures) section, exactly daiin",
+              "total": 84,
+              "final": 8,
+              "initial": 18
+            },
+            {
+              "what": "the cosmological section, exactly daiin",
+              "total": 33,
+              "final": 3,
+              "initial": 11
+            },
+            {
+              "what": "the herbal section, exactly daiin",
+              "total": 474,
+              "final": 106,
+              "initial": 59
+            },
+            {
+              "what": "the pharmaceutical section, exactly daiin",
+              "total": 99,
+              "final": 5,
+              "initial": 13
+            },
+            {
+              "what": "the stars / short paragraphs ('recipes') section, exactly daiin",
+              "total": 122,
+              "final": 6,
+              "initial": 44
+            },
+            {
+              "what": "the text only section, exactly daiin",
+              "total": 28,
+              "final": 2,
+              "initial": 9
+            },
+            {
+              "what": "the zodiac section, exactly daiin",
+              "total": 11,
+              "final": 2,
+              "initial": 1
+            }
+          ],
+          "n": 2
+        }
+      ]
     }
   },
   "set_aside": {}

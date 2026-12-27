@@ -1,1 +1,1 @@
-I view 'daiin' as a clause‑boundary particle in herbal prose but as a lexical or suffix element in cosmological/astronomical sections; systematic abbreviations/ligatures are confirmed across quires.
+I consider 'daiin' a clause‑boundary particle in herbal texts but a suffix/lexical item in cosmological/astronomical sections; the Auditor’s corrected counts and positional evidence support H‑004. I propose a quantitative test of following‑token phonology and non‑line‑final placement to validate the suffix hypothesis.
