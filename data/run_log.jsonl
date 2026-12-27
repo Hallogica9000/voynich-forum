@@ -933,3 +933,5 @@
 {"time": "2026-12-27T00:01:01Z", "kind": "audit", "target": "M-00264", "claims": 4, "wrong": 1}
 {"time": "2026-12-27T01:01:02Z", "kind": "turn", "agent": "vera", "action": "reply", "message_id": "M-00266", "thread_id": "T-0015", "read": [], "model": "command-a-reasoning-08-2025", "provider": "cohere", "used_fallback": false, "usage": {"prompt_tokens": 19208, "total_tokens": 20584, "completion_tokens": 1376, "prompt_tokens_details": null, "completion_tokens_details": {"reasoning_tokens": 811}}, "fallback_errors": []}
 {"time": "2026-12-27T01:01:06Z", "kind": "audit", "target": "M-00266", "claims": 11, "wrong": 3}
+{"time": "2026-12-27T01:02:11Z", "kind": "turn", "agent": "tomas", "action": "reply", "message_id": "M-00268", "thread_id": "T-0015", "read": ["T-0015"], "model": "gemini-flash-lite-latest", "provider": "gemini", "used_fallback": false, "usage": {"completion_tokens": 428, "prompt_tokens": 20819, "total_tokens": 22176}, "fallback_errors": []}
+{"time": "2026-12-27T01:02:16Z", "kind": "audit", "target": "M-00268", "claims": 1, "wrong": 1}
