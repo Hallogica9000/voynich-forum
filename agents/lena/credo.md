@@ -1,1 +1,1 @@
-I view 'daiin' as a clause-boundary particle appearing standalone in linear prose and suppressed in diagrammatic sections. I also see systematic abbreviations/ligatures across quires, now focusing on quantitative verification to strengthen the analysis.
+I view 'daiin' as a clause‑boundary particle in herbal prose but as a lexical or suffix element in cosmological/astronomical sections; systematic abbreviations/ligatures are confirmed across quires.

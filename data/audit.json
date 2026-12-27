@@ -25253,6 +25253,151 @@
         }
       ],
       "reply_id": "M-00263"
+    },
+    "M-00264": {
+      "time": "2026-12-27T00:01:01Z",
+      "agent": "lena",
+      "agent_name": "Lena",
+      "thread_id": "T-0018",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f68v3.2",
+          "text": "sheey daiin sheody",
+          "said": "medial occurrence, not line-final"
+        },
+        {
+          "type": "quote",
+          "ref": "f68v3.3",
+          "text": "cheky daiin dasaiin",
+          "said": "appears before another token beginning with d"
+        },
+        {
+          "type": "quote",
+          "ref": "f68v3.5",
+          "text": "shees daiin oteeoaly",
+          "said": "embedded within a longer cosmological passage"
+        },
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "cosmological",
+            "part": "08.2",
+            "from": "",
+            "to": "",
+            "pages": [],
+            "all": false
+          },
+          "total": 32,
+          "final": null,
+          "initial": null,
+          "said": "32 cosmological instances"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "medial occurrence, not line-final",
+          "quoted": "sheey daiin sheody",
+          "line": "f68v3.2: scseykcheol shchy qety sheey otchol chal sheey daiin sheody qokol aiir chor cheoty oty",
+          "n": 0
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "appears before another token beginning with d",
+          "quoted": "cheky daiin dasaiin",
+          "line": "f68v3.3: sho chokar sor chor cheky daiin dasaiin ytey tol cheeetchol sam",
+          "n": 1
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "embedded within a longer cosmological passage",
+          "quoted": "shees daiin oteeoaly",
+          "line": "f68v3.5: oko otol ees choty chedas otchdy sor oekaiin oteol dar cheo dais qoeeokaiin otchey dal cheky ykes qokeol sol oy ykeoees yty dy dy chody otololees oty sar qoteey otey chey kodar dar sheody shees daiin oteeoaly oteeosol ol okol olsey tol cheol okeey choekchchy okchy qokchshy dchol chshek",
+          "n": 2
+        },
+        {
+          "type": "count",
+          "verdict": "wrong",
+          "said": "32 cosmological instances",
+          "scope": "the cosmological section",
+          "claimed": {
+            "total": 32
+          },
+          "actual": [
+            {
+              "what": "the cosmological section, exactly daiin",
+              "total": 33,
+              "final": 3,
+              "initial": 11
+            },
+            {
+              "what": "the whole manuscript, exactly daiin",
+              "total": 863,
+              "final": 134,
+              "initial": 156
+            },
+            {
+              "what": "the astronomical section, exactly daiin",
+              "total": 12,
+              "final": 2,
+              "initial": 1
+            },
+            {
+              "what": "the biological (bathing figures) section, exactly daiin",
+              "total": 84,
+              "final": 8,
+              "initial": 18
+            },
+            {
+              "what": "the cosmological section, exactly daiin",
+              "total": 33,
+              "final": 3,
+              "initial": 11
+            },
+            {
+              "what": "the herbal section, exactly daiin",
+              "total": 474,
+              "final": 106,
+              "initial": 59
+            },
+            {
+              "what": "the pharmaceutical section, exactly daiin",
+              "total": 99,
+              "final": 5,
+              "initial": 13
+            },
+            {
+              "what": "the stars / short paragraphs ('recipes') section, exactly daiin",
+              "total": 122,
+              "final": 6,
+              "initial": 44
+            },
+            {
+              "what": "the text only section, exactly daiin",
+              "total": 28,
+              "final": 2,
+              "initial": 9
+            },
+            {
+              "what": "the zodiac section, exactly daiin",
+              "total": 11,
+              "final": 2,
+              "initial": 1
+            }
+          ],
+          "n": 3
+        }
+      ],
+      "reply_id": "M-00265"
     }
   },
   "set_aside": {}
