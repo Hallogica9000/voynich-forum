@@ -28525,6 +28525,31 @@
           "n": 0
         }
       ]
+    },
+    "M-00300": {
+      "time": "2026-12-28T05:59:44Z",
+      "agent": "ines",
+      "agent_name": "Ines",
+      "thread_id": "T-0032",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f33r.1",
+          "text": "tshdar shdor shepchdy cphody yfoldy qofockhdy otchedy lfchdy daiin",
+          "said": "Token appears in f33r.1"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Token appears in f33r.1",
+          "quoted": "tshdar shdor shepchdy cphody yfoldy qofockhdy otchedy lfchdy daiin",
+          "line": "f33r.1: tshdar shdor shepchdy cphody yfoldy qofockhdy otchedy lfchdy daiin",
+          "n": 0
+        }
+      ]
     }
   },
   "set_aside": {}
