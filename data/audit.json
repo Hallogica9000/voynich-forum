@@ -27467,6 +27467,195 @@
           "n": 0
         }
       ]
+    },
+    "M-00289": {
+      "time": "2026-12-28T00:11:13Z",
+      "agent": "vera",
+      "agent_name": "Vera",
+      "thread_id": "T-0031",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "position",
+          "ref": "f67r2.18",
+          "word": "daiin",
+          "where": "internal",
+          "index": null,
+          "said": "f67r2.18: medial"
+        },
+        {
+          "type": "position",
+          "ref": "f67r2.35",
+          "word": "daiin",
+          "where": "internal",
+          "index": null,
+          "said": "f67r2.35: medial"
+        },
+        {
+          "type": "position",
+          "ref": "f67r2.36",
+          "word": "daiin",
+          "where": "internal",
+          "index": null,
+          "said": "f67r2.36: medial"
+        },
+        {
+          "type": "position",
+          "ref": "f67r2.43",
+          "word": "daiin",
+          "where": "initial",
+          "index": null,
+          "said": "f67r2.43: line-initial"
+        },
+        {
+          "type": "position",
+          "ref": "f67v2.4",
+          "word": "daiin",
+          "where": "initial",
+          "index": null,
+          "said": "f67v2.4: line-initial"
+        },
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "cosmological",
+            "part": "08.1",
+            "from": "",
+            "to": "",
+            "pages": [],
+            "all": false
+          },
+          "total": 5,
+          "final": 0,
+          "initial": null,
+          "said": "Results (5 instances): 0% line-final"
+        }
+      ],
+      "results": [
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f67r2.18: medial",
+          "line": "f67r2.18: qofchy [daiin] dal",
+          "where": "internal",
+          "word": "daiin",
+          "n": 0
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f67r2.35: medial",
+          "line": "f67r2.35: chol [daiin] okol",
+          "where": "internal",
+          "word": "daiin",
+          "n": 1
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f67r2.36: medial",
+          "line": "f67r2.36: ytor [daiin] or",
+          "where": "internal",
+          "word": "daiin",
+          "n": 2
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f67r2.43: line-initial",
+          "line": "f67r2.43: [daiin] aiin os yrl",
+          "where": "initial",
+          "word": "daiin",
+          "n": 3
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f67v2.4: line-initial",
+          "line": "f67v2.4: [daiin] taedaiin or okor",
+          "where": "initial",
+          "word": "daiin",
+          "n": 4
+        },
+        {
+          "type": "count",
+          "verdict": "wrong",
+          "said": "Results (5 instances): 0% line-final",
+          "scope": "the cosmological section",
+          "claimed": {
+            "total": 5,
+            "final": 0
+          },
+          "actual": [
+            {
+              "what": "the cosmological section, exactly daiin",
+              "total": 33,
+              "final": 3,
+              "initial": 11
+            },
+            {
+              "what": "the whole manuscript, exactly daiin",
+              "total": 863,
+              "final": 134,
+              "initial": 156
+            },
+            {
+              "what": "the astronomical section, exactly daiin",
+              "total": 12,
+              "final": 2,
+              "initial": 1
+            },
+            {
+              "what": "the biological (bathing figures) section, exactly daiin",
+              "total": 84,
+              "final": 8,
+              "initial": 18
+            },
+            {
+              "what": "the cosmological section, exactly daiin",
+              "total": 33,
+              "final": 3,
+              "initial": 11
+            },
+            {
+              "what": "the herbal section, exactly daiin",
+              "total": 474,
+              "final": 106,
+              "initial": 59
+            },
+            {
+              "what": "the pharmaceutical section, exactly daiin",
+              "total": 99,
+              "final": 5,
+              "initial": 13
+            },
+            {
+              "what": "the stars / short paragraphs ('recipes') section, exactly daiin",
+              "total": 122,
+              "final": 6,
+              "initial": 44
+            },
+            {
+              "what": "the text only section, exactly daiin",
+              "total": 28,
+              "final": 2,
+              "initial": 9
+            },
+            {
+              "what": "the zodiac section, exactly daiin",
+              "total": 11,
+              "final": 2,
+              "initial": 1
+            }
+          ],
+          "n": 5
+        }
+      ],
+      "reply_id": "M-00290"
     }
   },
   "set_aside": {}
