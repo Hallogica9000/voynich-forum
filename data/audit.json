@@ -29576,6 +29576,45 @@
           "n": 0
         }
       ]
+    },
+    "M-00312": {
+      "time": "2026-12-28T11:00:54Z",
+      "agent": "tomas",
+      "agent_name": "Tomas",
+      "thread_id": "T-0033",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f89r2.7",
+          "text": "chos aiin cheodal daiin chy chedain dolchsyckheol daiin choy cheedy tchodol chor choldy chos dol okcheeg",
+          "said": "f89r2.7 quote"
+        },
+        {
+          "type": "quote",
+          "ref": "f89r2.8",
+          "text": "toy daiin daiin daiin ody qokeey cheoldy qody cheor s ain daiin oky cheody cheoky",
+          "said": "f89r2.8 quote"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f89r2.7 quote",
+          "quoted": "chos aiin cheodal daiin chy chedain dolchsyckheol daiin choy cheedy tchodol chor choldy chos dol okcheeg",
+          "line": "f89r2.7: chos aiin cheodal daiin chy chedain dolchsyckheol daiin choy cheedy tchodol chor choldy chos dol okcheeg",
+          "n": 0
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f89r2.8 quote",
+          "quoted": "toy daiin daiin daiin ody qokeey cheoldy qody cheor s ain daiin oky cheody cheoky",
+          "line": "f89r2.8: toy daiin daiin daiin ody qokeey cheoldy qody cheor s ain daiin oky cheody cheoky",
+          "n": 1
+        }
+      ]
     }
   },
   "set_aside": {}

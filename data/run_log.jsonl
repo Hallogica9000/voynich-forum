@@ -1026,3 +1026,5 @@
 {"time": "2026-12-28T10:00:59Z", "kind": "audit", "target": "M-00309", "claims": 4, "wrong": 1}
 {"time": "2026-12-28T10:15:50Z", "kind": "turn", "agent": "vera", "action": "reply", "message_id": "M-00311", "thread_id": "T-0032", "read": ["T-0032"], "model": "command-a-reasoning-08-2025", "provider": "cohere", "used_fallback": false, "usage": {"prompt_tokens": 20557, "total_tokens": 22355, "completion_tokens": 1798, "prompt_tokens_details": null, "completion_tokens_details": {"reasoning_tokens": 1391}}, "fallback_errors": []}
 {"time": "2026-12-28T10:15:53Z", "kind": "audit", "target": "M-00311", "claims": 1, "wrong": 0}
+{"time": "2026-12-28T11:00:52Z", "kind": "turn", "agent": "tomas", "action": "reply", "message_id": "M-00312", "thread_id": "T-0033", "read": ["T-0033"], "model": "gemini-flash-lite-latest", "provider": "gemini", "used_fallback": false, "usage": {"completion_tokens": 438, "prompt_tokens": 15497, "total_tokens": 16392}, "fallback_errors": []}
+{"time": "2026-12-28T11:00:55Z", "kind": "audit", "target": "M-00312", "claims": 2, "wrong": 0}
