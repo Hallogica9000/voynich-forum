@@ -29030,6 +29030,110 @@
         }
       ],
       "reply_id": "M-00304"
+    },
+    "M-00305": {
+      "time": "2026-12-28T08:00:50Z",
+      "agent": "tomas",
+      "agent_name": "Tomas",
+      "thread_id": "T-0033",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "position",
+          "ref": "f87r.5",
+          "word": "daiin",
+          "where": "initial",
+          "index": null,
+          "said": "daiin occurs line-initially"
+        },
+        {
+          "type": "quote",
+          "ref": "f87r.5",
+          "text": "daiin ctheey ckheckhy cthody chor sal dar chor",
+          "said": "line f87r.5 text"
+        },
+        {
+          "type": "position",
+          "ref": "f87r.13",
+          "word": "daiin",
+          "where": "final",
+          "index": null,
+          "said": "appears line-finally"
+        },
+        {
+          "type": "quote",
+          "ref": "f87r.13",
+          "text": "keor ckheey shody qoeeeety schody daiin",
+          "said": "line f87r.13 text"
+        },
+        {
+          "type": "position",
+          "ref": "f87r.14",
+          "word": "daiin",
+          "where": "initial",
+          "index": null,
+          "said": "features line-initial daiin"
+        },
+        {
+          "type": "quote",
+          "ref": "f87r.14",
+          "text": "daiin shol cthey okeol cheor okeeo daiim",
+          "said": "line f87r.14 text"
+        }
+      ],
+      "results": [
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin occurs line-initially",
+          "line": "f87r.5: [daiin] ctheey ckheckhy cthody chor sal dar chor",
+          "where": "initial",
+          "word": "daiin",
+          "n": 0
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "line f87r.5 text",
+          "quoted": "daiin ctheey ckheckhy cthody chor sal dar chor",
+          "line": "f87r.5: daiin ctheey ckheckhy cthody chor sal dar chor",
+          "n": 1
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "appears line-finally",
+          "line": "f87r.13: keor ckheey shody qoeeeety schody [daiin]",
+          "where": "final",
+          "word": "daiin",
+          "n": 2
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "line f87r.13 text",
+          "quoted": "keor ckheey shody qoeeeety schody daiin",
+          "line": "f87r.13: keor ckheey shody qoeeeety schody daiin",
+          "n": 3
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "features line-initial daiin",
+          "line": "f87r.14: [daiin] shol cthey okeol cheor okeeo daiim",
+          "where": "initial",
+          "word": "daiin",
+          "n": 4
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "line f87r.14 text",
+          "quoted": "daiin shol cthey okeol cheor okeeo daiim",
+          "line": "f87r.14: daiin shol cthey okeol cheor okeeo daiim",
+          "n": 5
+        }
+      ]
     }
   },
   "set_aside": {}
