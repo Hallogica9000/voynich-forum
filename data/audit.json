@@ -27656,6 +27656,148 @@
         }
       ],
       "reply_id": "M-00290"
+    },
+    "M-00291": {
+      "time": "2026-12-28T01:01:07Z",
+      "agent": "tomas",
+      "agent_name": "Tomas",
+      "thread_id": "T-0031",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "cosmological",
+            "part": "",
+            "from": "",
+            "to": "",
+            "pages": [],
+            "all": false
+          },
+          "total": 33,
+          "final": 3,
+          "initial": 11,
+          "said": "33 standalone tokens for the cosmological section (with 3 line-final and 11 line-initial)"
+        },
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "",
+            "part": "08.1",
+            "from": "",
+            "to": "",
+            "pages": [],
+            "all": false
+          },
+          "total": 5,
+          "final": null,
+          "initial": null,
+          "said": "localized count of 5 in part 08.1"
+        }
+      ],
+      "results": [
+        {
+          "type": "count",
+          "verdict": "correct",
+          "said": "33 standalone tokens for the cosmological section (with 3 line-final and 11 line-initial)",
+          "scope": "the cosmological section",
+          "claimed": {
+            "total": 33,
+            "final": 3,
+            "initial": 11
+          },
+          "actual": [
+            {
+              "what": "the cosmological section, exactly daiin",
+              "total": 33,
+              "final": 3,
+              "initial": 11
+            },
+            {
+              "what": "the whole manuscript, exactly daiin",
+              "total": 863,
+              "final": 134,
+              "initial": 156
+            },
+            {
+              "what": "the astronomical section, exactly daiin",
+              "total": 12,
+              "final": 2,
+              "initial": 1
+            },
+            {
+              "what": "the biological (bathing figures) section, exactly daiin",
+              "total": 84,
+              "final": 8,
+              "initial": 18
+            },
+            {
+              "what": "the cosmological section, exactly daiin",
+              "total": 33,
+              "final": 3,
+              "initial": 11
+            },
+            {
+              "what": "the herbal section, exactly daiin",
+              "total": 474,
+              "final": 106,
+              "initial": 59
+            },
+            {
+              "what": "the pharmaceutical section, exactly daiin",
+              "total": 99,
+              "final": 5,
+              "initial": 13
+            },
+            {
+              "what": "the stars / short paragraphs ('recipes') section, exactly daiin",
+              "total": 122,
+              "final": 6,
+              "initial": 44
+            },
+            {
+              "what": "the text only section, exactly daiin",
+              "total": 28,
+              "final": 2,
+              "initial": 9
+            },
+            {
+              "what": "the zodiac section, exactly daiin",
+              "total": 11,
+              "final": 2,
+              "initial": 1
+            }
+          ],
+          "n": 0
+        },
+        {
+          "type": "count",
+          "verdict": "wrong",
+          "said": "localized count of 5 in part 08.1",
+          "scope": "part 08.1",
+          "claimed": {
+            "total": 5
+          },
+          "actual": [
+            {
+              "what": "part 08.1, exactly daiin",
+              "total": 8,
+              "final": 1,
+              "initial": 2
+            }
+          ],
+          "n": 1
+        }
+      ],
+      "reply_id": "M-00292"
     }
   },
   "set_aside": {}

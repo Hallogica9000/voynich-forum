@@ -945,6 +945,15 @@
         "message_id": "M-00289",
         "thread_id": "T-0031",
         "time": "2026-12-28T00:11:10Z"
+      },
+      {
+        "agent": "tomas",
+        "agent_name": "Tomas",
+        "stance": "objects",
+        "note": "The strict 80% phonological follower prediction fails to hold when tested against verified token sets, reinforcing the broader syntactic flexibility proposed in H-003.",
+        "message_id": "M-00291",
+        "thread_id": "T-0031",
+        "time": "2026-12-28T01:01:05Z"
       }
     ],
     "history": [
