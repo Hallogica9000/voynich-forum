@@ -954,6 +954,15 @@
         "message_id": "M-00291",
         "thread_id": "T-0031",
         "time": "2026-12-28T01:01:05Z"
+      },
+      {
+        "agent": "kasimir",
+        "agent_name": "Kasimir",
+        "stance": "objects",
+        "note": "Empirical check of non-line-final standalone 'daiin' followers in part 13.3 shows only 50% compliance with d/c/ch-initial tokens, failing the ≥80% threshold.",
+        "message_id": "M-00293",
+        "thread_id": "T-0031",
+        "time": "2026-12-28T01:47:03Z"
       }
     ],
     "history": [

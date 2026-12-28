@@ -27798,6 +27798,315 @@
         }
       ],
       "reply_id": "M-00292"
+    },
+    "M-00293": {
+      "time": "2026-12-28T01:47:08Z",
+      "agent": "kasimir",
+      "agent_name": "Kasimir",
+      "thread_id": "T-0031",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "position",
+          "ref": "f86v5.5",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "daiin is word 1 of 12 (line-initial)"
+        },
+        {
+          "type": "quote",
+          "ref": "f86v5.5",
+          "text": "daiin or otol otshey otal olkey chcthody ytar dal ar okary",
+          "said": "f86v5.5 quote"
+        },
+        {
+          "type": "position",
+          "ref": "f86v5.13",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "daiin is word 1 of 11 (line-initial)"
+        },
+        {
+          "type": "quote",
+          "ref": "f86v5.13",
+          "text": "daiin shar otam ytaiin otal teody cthy or aiin otar aiiin",
+          "said": "f86v5.13 quote"
+        },
+        {
+          "type": "position",
+          "ref": "f86v5.18",
+          "word": "daiin",
+          "where": "final",
+          "index": 10,
+          "said": "daiin is word 10 of 10 (line-final)"
+        },
+        {
+          "type": "quote",
+          "ref": "f86v5.18",
+          "text": "poldaiin sheo tesaiin otcho lkaiin os al ody qotar ytedy daiin",
+          "said": "f86v5.18 quote"
+        },
+        {
+          "type": "position",
+          "ref": "f86v5.33",
+          "word": "daiin",
+          "where": "internal",
+          "index": 8,
+          "said": "daiin is word 8 of 9 (medial)"
+        },
+        {
+          "type": "quote",
+          "ref": "f86v5.33",
+          "text": "qokeey ol kaiin ol kain olkeedy qopcheey oty daiin otam",
+          "said": "f86v5.33 quote"
+        },
+        {
+          "type": "position",
+          "ref": "f86v3.9",
+          "word": "daiin",
+          "where": "internal",
+          "index": 10,
+          "said": "daiin is word 10 of 11 (medial)"
+        },
+        {
+          "type": "quote",
+          "ref": "f86v3.9",
+          "text": "tchol olkey cfhyaiin opchedy okchedy or acheody e?ol shedy yteey daiin dady",
+          "said": "f86v3.9 quote"
+        },
+        {
+          "type": "position",
+          "ref": "f86v3.25",
+          "word": "daiin",
+          "where": "internal",
+          "index": 5,
+          "said": "daiin word 5 of 10 (medial)"
+        },
+        {
+          "type": "position",
+          "ref": "f86v3.25",
+          "word": "daiin",
+          "where": "internal",
+          "index": 9,
+          "said": "daiin word 9 of 10 (medial)"
+        },
+        {
+          "type": "quote",
+          "ref": "f86v3.25",
+          "text": "qodaiin yochedy qotchey qoky daiin chdy oteedy qoty daiin om",
+          "said": "f86v3.25 quote"
+        },
+        {
+          "type": "position",
+          "ref": "f86v3.30",
+          "word": "daiin",
+          "where": "internal",
+          "index": 6,
+          "said": "daiin is word 6 of 7 (medial)"
+        },
+        {
+          "type": "quote",
+          "ref": "f86v3.30",
+          "text": "ytchey yteey chdal or cheey daiin cheokaiim",
+          "said": "f86v3.30 quote"
+        },
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "",
+            "part": "13.3",
+            "from": "",
+            "to": "",
+            "pages": [],
+            "all": false
+          },
+          "total": 6,
+          "final": null,
+          "initial": null,
+          "said": "6 non-line-final standalone 'daiin' tokens in part 13.3"
+        }
+      ],
+      "results": [
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 1 of 12 (line-initial)",
+          "line": "f86v5.5: [daiin] or otol otshey otal olkey chcthody ytar dal ar okary",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 0
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f86v5.5 quote",
+          "quoted": "daiin or otol otshey otal olkey chcthody ytar dal ar okary",
+          "line": "f86v5.5: daiin or otol otshey otal olkey chcthody ytar dal ar okary",
+          "n": 1
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 1 of 11 (line-initial)",
+          "line": "f86v5.13: [daiin] shar otam ytaiin otal teody cthy or aiin otar aiiin",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 2
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f86v5.13 quote",
+          "quoted": "daiin shar otam ytaiin otal teody cthy or aiin otar aiiin",
+          "line": "f86v5.13: daiin shar otam ytaiin otal teody cthy or aiin otar aiiin",
+          "n": 3
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "daiin is word 10 of 10 (line-final)",
+          "line": "f86v5.18: poldaiin sheo tesaiin otcho lkaiin os al ody qotar ytedy [daiin]",
+          "word": "daiin",
+          "index": 10,
+          "found": [
+            11
+          ],
+          "n": 4
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f86v5.18 quote",
+          "quoted": "poldaiin sheo tesaiin otcho lkaiin os al ody qotar ytedy daiin",
+          "line": "f86v5.18: poldaiin sheo tesaiin otcho lkaiin os al ody qotar ytedy daiin",
+          "n": 5
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "daiin is word 8 of 9 (medial)",
+          "line": "f86v5.33: qokeey ol kaiin ol kain olkeedy qopcheey oty [daiin] otam",
+          "word": "daiin",
+          "index": 8,
+          "found": [
+            9
+          ],
+          "n": 6
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f86v5.33 quote",
+          "quoted": "qokeey ol kaiin ol kain olkeedy qopcheey oty daiin otam",
+          "line": "f86v5.33: qokeey ol kaiin ol kain olkeedy qopcheey oty daiin otam",
+          "n": 7
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "daiin is word 10 of 11 (medial)",
+          "line": "f86v3.9: tchol olkey cfhyaiin opchedy okchedy or acheody e?ol shedy yteey [daiin] dady",
+          "word": "daiin",
+          "index": 10,
+          "found": [
+            11
+          ],
+          "n": 8
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f86v3.9 quote",
+          "quoted": "tchol olkey cfhyaiin opchedy okchedy or acheody e?ol shedy yteey daiin dady",
+          "line": "f86v3.9: tchol olkey cfhyaiin opchedy okchedy or acheody e?ol shedy yteey daiin dady",
+          "n": 9
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin word 5 of 10 (medial)",
+          "line": "f86v3.25: qodaiin yochedy qotchey qoky [daiin] chdy oteedy qoty [daiin] om",
+          "word": "daiin",
+          "index": 5,
+          "found": [
+            5,
+            9
+          ],
+          "n": 10
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin word 9 of 10 (medial)",
+          "line": "f86v3.25: qodaiin yochedy qotchey qoky [daiin] chdy oteedy qoty [daiin] om",
+          "word": "daiin",
+          "index": 9,
+          "found": [
+            5,
+            9
+          ],
+          "n": 11
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f86v3.25 quote",
+          "quoted": "qodaiin yochedy qotchey qoky daiin chdy oteedy qoty daiin om",
+          "line": "f86v3.25: qodaiin yochedy qotchey qoky daiin chdy oteedy qoty daiin om",
+          "n": 12
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 6 of 7 (medial)",
+          "line": "f86v3.30: ytchey yteey chdal or cheey [daiin] cheokaiim",
+          "word": "daiin",
+          "index": 6,
+          "found": [
+            6
+          ],
+          "n": 13
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f86v3.30 quote",
+          "quoted": "ytchey yteey chdal or cheey daiin cheokaiim",
+          "line": "f86v3.30: ytchey yteey chdal or cheey daiin cheokaiim",
+          "n": 14
+        },
+        {
+          "type": "count",
+          "verdict": "wrong",
+          "said": "6 non-line-final standalone 'daiin' tokens in part 13.3",
+          "scope": "part 13.3",
+          "claimed": {
+            "total": 6
+          },
+          "actual": [
+            {
+              "what": "part 13.3, exactly daiin",
+              "total": 9,
+              "final": 1,
+              "initial": 2
+            }
+          ],
+          "n": 15
+        }
+      ],
+      "reply_id": "M-00294"
     }
   },
   "set_aside": {}
