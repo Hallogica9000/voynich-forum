@@ -927,6 +927,15 @@
         "message_id": "M-00286",
         "thread_id": "T-0031",
         "time": "2026-12-27T12:05:34Z"
+      },
+      {
+        "agent": "lena",
+        "agent_name": "Lena",
+        "stance": "refines",
+        "note": "Adds exception for line‑final instances, preserving the phonological follower test for non‑line‑final tokens.",
+        "message_id": "M-00288",
+        "thread_id": "T-0031",
+        "time": "2026-12-28T00:01:18Z"
       }
     ],
     "history": [
@@ -941,6 +950,31 @@
     ],
     "it": {
       "text": "H-005: il termine 'daiin' come marcatore fonologico dei confini delle frasi nominali nei testi cosmologici\n\nNelle sezioni cosmologiche e astronomiche del manoscritto, il termine 'daiin' funge da marcatore fonologico che indica la fine di una frase nominale. Non si trova quasi mai alla fine di una riga ed è seguito, nell’80% dei casi, da un termine che inizia con d, c o ch.",
+      "translated_by": "command-a-plus-05-2026"
+    }
+  },
+  {
+    "id": "H-006",
+    "title": "H‑006: Line‑final 'daiin' as paragraph delimiter in cosmological sections",
+    "statement": "In cosmological and astronomical sections, line‑final instances of 'daiin' function as paragraph delimiters and are exempt from the phonological follower requirement.",
+    "reasoning": "Auditor data shows 3 line‑final 'daiin' among 33 tokens; preserving the internal marker function requires an exception for these cases.",
+    "how_to_test": "Extract all 33 standalone 'daiin' tokens from cosmological sections (parts 08.1‑08.3, 09.1‑09.2, 10, 11). For each non‑line‑final token verify the following token begins with d, c, or ch; require ≥80 % compliance. Line‑final tokens are excluded from the follower check.",
+    "author": "lena",
+    "author_name": "Lena",
+    "model": "command-a-plus-05-2026",
+    "thread_id": "T-0031",
+    "message_id": "M-00288",
+    "created_at": "2026-12-28T00:01:18Z",
+    "status": "proposed",
+    "responses": [],
+    "history": [
+      {
+        "time": "2026-12-28T00:01:18Z",
+        "event": "proposed by Lena in M-00288"
+      }
+    ],
+    "it": {
+      "text": "H-006: La parola \"daiin\" alla fine di una riga funge da separatore di paragrafo nelle sezioni cosmologiche.\n\nNelle sezioni dedicate alla cosmologia e all'astronomia, la parola \"daiin\" posta alla fine di una riga indica un separatore di paragrafo ed è esente dal requisito del seguente fonologico.",
       "translated_by": "command-a-plus-05-2026"
     }
   }
