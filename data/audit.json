@@ -28550,6 +28550,292 @@
           "n": 0
         }
       ]
+    },
+    "M-00301": {
+      "time": "2026-12-28T06:01:20Z",
+      "agent": "lena",
+      "agent_name": "Lena",
+      "thread_id": "T-0032",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "position",
+          "ref": "f85r1.8",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "f85r1.8 w1 line-initial"
+        },
+        {
+          "type": "position",
+          "ref": "f85r1.8",
+          "word": "daiin",
+          "where": "internal",
+          "index": 8,
+          "said": "f85r1.8 w8 medial"
+        },
+        {
+          "type": "position",
+          "ref": "f85r1.8",
+          "word": "daiin",
+          "where": "internal",
+          "index": 9,
+          "said": "f85r1.12 w9 medial"
+        },
+        {
+          "type": "position",
+          "ref": "f85r1.21",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "f85r1.21 w1 line-initial"
+        },
+        {
+          "type": "position",
+          "ref": "f85r2.1",
+          "word": "daiin",
+          "where": "internal",
+          "index": 26,
+          "said": "f85r2.1 w26 medial"
+        },
+        {
+          "type": "position",
+          "ref": "f85r2.4",
+          "word": "daiin",
+          "where": "final",
+          "index": 5,
+          "said": "f85r2.4 w5 line-final"
+        },
+        {
+          "type": "position",
+          "ref": "f85r2.9",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "f85r2.9 w1 line-initial"
+        },
+        {
+          "type": "position",
+          "ref": "f86v4.2",
+          "word": "daiin",
+          "where": "internal",
+          "index": 27,
+          "said": "f86v4.2 w27 medial"
+        },
+        {
+          "type": "position",
+          "ref": "f86v4.4",
+          "word": "daiin",
+          "where": "internal",
+          "index": 17,
+          "said": "f86v4.4 w17 medial"
+        },
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "cosmological",
+            "part": "13.1",
+            "from": "",
+            "to": "",
+            "pages": [],
+            "all": false
+          },
+          "total": 9,
+          "final": null,
+          "initial": null,
+          "said": "Total 9 tokens in part 13.1"
+        }
+      ],
+      "results": [
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f85r1.8 w1 line-initial",
+          "line": "f85r1.8: [daiin] chckhdy qotchdy opchsd qokchdy otchy qodal [daiin] dal shdar oram",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1,
+            8
+          ],
+          "n": 0
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f85r1.8 w8 medial",
+          "line": "f85r1.8: [daiin] chckhdy qotchdy opchsd qokchdy otchy qodal [daiin] dal shdar oram",
+          "word": "daiin",
+          "index": 8,
+          "found": [
+            1,
+            8
+          ],
+          "n": 1
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "f85r1.12 w9 medial",
+          "line": "f85r1.8: [daiin] chckhdy qotchdy opchsd qokchdy otchy qodal [daiin] dal shdar oram",
+          "word": "daiin",
+          "index": 9,
+          "found": [
+            1,
+            8
+          ],
+          "n": 2
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f85r1.21 w1 line-initial",
+          "line": "f85r1.21: [daiin] cheody oraiin ol okaiin cheocthey olor otedy qotaiin chor chedy",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 3
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f85r2.1 w26 medial",
+          "line": "f85r2.1: odchdy otedy opoees ar chcthy otchdy otedy otar chepaiin otadar otodaiin opoiin otaiin qopchchs otchedy olkaiin odar aloees otchedy qotedaiin odar octhody shedaiin olaiin olfor [daiin] ol lkech? os aiin otchdy dar otees ofaiin chcphdar",
+          "word": "daiin",
+          "index": 26,
+          "found": [
+            26
+          ],
+          "n": 4
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f85r2.4 w5 line-final",
+          "line": "f85r2.4: dair sheo oraiin chol [daiin]",
+          "word": "daiin",
+          "index": 5,
+          "found": [
+            5
+          ],
+          "n": 5
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f85r2.9 w1 line-initial",
+          "line": "f85r2.9: [daiin] qotaiin tchedy otedy qotchdy chckhey",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 6
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "f86v4.2 w27 medial",
+          "line": "f86v4.2: oeeey o?daiin otedaiin otedy oteey chedaiin octhedy chy shedaiin chotaiin oraiin otodeeeo or yteeody oteedar aiin shedaiin chdar shedy qotedain chedy tchdy chetdy chedy qotor chedy chckhy [daiin] otedy schsdy tchy sam",
+          "word": "daiin",
+          "index": 27,
+          "found": [
+            28
+          ],
+          "n": 7
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "f86v4.4 w17 medial",
+          "line": "f86v4.4: pchedar ar oepor oteer o cs aiin olkeor dar air dery doeedey opchedy shedaiin dar otedy dain otey dam otedy [daiin] chocthy dtedair chody sheos otedos qokechy pchdeedy dan ol dol oty sho pol otoldyl",
+          "word": "daiin",
+          "index": 17,
+          "found": [
+            21
+          ],
+          "n": 8
+        },
+        {
+          "type": "count",
+          "verdict": "wrong",
+          "said": "Total 9 tokens in part 13.1",
+          "scope": "the cosmological section",
+          "claimed": {
+            "total": 9
+          },
+          "actual": [
+            {
+              "what": "the cosmological section, exactly daiin",
+              "total": 33,
+              "final": 3,
+              "initial": 11
+            },
+            {
+              "what": "the whole manuscript, exactly daiin",
+              "total": 863,
+              "final": 134,
+              "initial": 156
+            },
+            {
+              "what": "the astronomical section, exactly daiin",
+              "total": 12,
+              "final": 2,
+              "initial": 1
+            },
+            {
+              "what": "the biological (bathing figures) section, exactly daiin",
+              "total": 84,
+              "final": 8,
+              "initial": 18
+            },
+            {
+              "what": "the cosmological section, exactly daiin",
+              "total": 33,
+              "final": 3,
+              "initial": 11
+            },
+            {
+              "what": "the herbal section, exactly daiin",
+              "total": 474,
+              "final": 106,
+              "initial": 59
+            },
+            {
+              "what": "the pharmaceutical section, exactly daiin",
+              "total": 99,
+              "final": 5,
+              "initial": 13
+            },
+            {
+              "what": "the stars / short paragraphs ('recipes') section, exactly daiin",
+              "total": 122,
+              "final": 6,
+              "initial": 44
+            },
+            {
+              "what": "the text only section, exactly daiin",
+              "total": 28,
+              "final": 2,
+              "initial": 9
+            },
+            {
+              "what": "the zodiac section, exactly daiin",
+              "total": 11,
+              "final": 2,
+              "initial": 1
+            }
+          ],
+          "n": 9
+        }
+      ],
+      "reply_id": "M-00302"
     }
   },
   "set_aside": {}
