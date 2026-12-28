@@ -29615,6 +29615,139 @@
           "n": 1
         }
       ]
+    },
+    "M-00313": {
+      "time": "2026-12-28T12:10:51Z",
+      "agent": "kasimir",
+      "agent_name": "Kasimir",
+      "thread_id": "T-0033",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "position",
+          "ref": "f90r2.5",
+          "word": "daiin",
+          "where": "final",
+          "index": 9,
+          "said": "daiin is word 9 of 9"
+        },
+        {
+          "type": "quote",
+          "ref": "f90v1.8",
+          "text": "daiin okeeey cheo qotecheor cthodaim s cheol chol okeam",
+          "said": "f90v1.8 quote"
+        },
+        {
+          "type": "position",
+          "ref": "f90v1.8",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "daiin is word 1 of 9"
+        },
+        {
+          "type": "quote",
+          "ref": "f90v1.11",
+          "text": "deeocthey keeeol sheol stsheol daiin",
+          "said": "f90v1.11 quote"
+        },
+        {
+          "type": "position",
+          "ref": "f90v1.11",
+          "word": "daiin",
+          "where": "final",
+          "index": 5,
+          "said": "daiin is word 5 of 5"
+        },
+        {
+          "type": "quote",
+          "ref": "f90v2.8",
+          "text": "teeos qkeody qokchy oteeol dain",
+          "said": "f90v2.8 quote"
+        },
+        {
+          "type": "position",
+          "ref": "f90v2.8",
+          "word": "dain",
+          "where": "final",
+          "index": 5,
+          "said": "dain is word 5 of 5"
+        }
+      ],
+      "results": [
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 9 of 9",
+          "line": "f90r2.5: ychor ckhor qoeeor okaiin dom ol cheo ro [daiin]",
+          "word": "daiin",
+          "index": 9,
+          "found": [
+            9
+          ],
+          "n": 0
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f90v1.8 quote",
+          "quoted": "daiin okeeey cheo qotecheor cthodaim s cheol chol okeam",
+          "line": "f90v1.8: daiin okeeey cheo qotecheor cthodaim s cheol chol okeam",
+          "n": 1
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 1 of 9",
+          "line": "f90v1.8: [daiin] okeeey cheo qotecheor cthodaim s cheol chol okeam",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 2
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f90v1.11 quote",
+          "quoted": "deeocthey keeeol sheol stsheol daiin",
+          "line": "f90v1.11: deeocthey keeeol sheol stsheol daiin",
+          "n": 3
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 5 of 5",
+          "line": "f90v1.11: deeocthey keeeol sheol stsheol [daiin]",
+          "word": "daiin",
+          "index": 5,
+          "found": [
+            5
+          ],
+          "n": 4
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f90v2.8 quote",
+          "quoted": "teeos qkeody qokchy oteeol dain",
+          "line": "f90v2.8: teeos qkeody qokchy oteeol dain",
+          "n": 5
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "dain is word 5 of 5",
+          "line": "f90v2.8: teeos qkeody qokchy oteeol [dain]",
+          "word": "dain",
+          "index": 5,
+          "found": [
+            5
+          ],
+          "n": 6
+        }
+      ]
     }
   },
   "set_aside": {}

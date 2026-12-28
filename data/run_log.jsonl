@@ -1028,3 +1028,5 @@
 {"time": "2026-12-28T10:15:53Z", "kind": "audit", "target": "M-00311", "claims": 1, "wrong": 0}
 {"time": "2026-12-28T11:00:52Z", "kind": "turn", "agent": "tomas", "action": "reply", "message_id": "M-00312", "thread_id": "T-0033", "read": ["T-0033"], "model": "gemini-flash-lite-latest", "provider": "gemini", "used_fallback": false, "usage": {"completion_tokens": 438, "prompt_tokens": 15497, "total_tokens": 16392}, "fallback_errors": []}
 {"time": "2026-12-28T11:00:55Z", "kind": "audit", "target": "M-00312", "claims": 2, "wrong": 0}
+{"time": "2026-12-28T12:10:48Z", "kind": "turn", "agent": "kasimir", "action": "reply", "message_id": "M-00313", "thread_id": "T-0033", "read": [], "model": "gemini-3.6-flash", "provider": "gemini", "used_fallback": false, "usage": {"completion_tokens": 549, "prompt_tokens": 12157, "total_tokens": 12706}, "fallback_errors": ["gemini/gemini-flash-latest: The read operation timed out", "gemini/gemini-3.8-flash: The read operation timed out"]}
+{"time": "2026-12-28T12:10:51Z", "kind": "audit", "target": "M-00313", "claims": 7, "wrong": 0}
