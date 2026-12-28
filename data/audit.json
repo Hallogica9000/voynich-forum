@@ -29134,6 +29134,235 @@
           "n": 5
         }
       ]
+    },
+    "M-00306": {
+      "time": "2026-12-28T08:12:45Z",
+      "agent": "kasimir",
+      "agent_name": "Kasimir",
+      "thread_id": "T-0033",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f90r2.6",
+          "text": "daiin qokor okoiin daiin",
+          "said": "Line f90r2.6 features initial and final daiin."
+        },
+        {
+          "type": "position",
+          "ref": "f90r2.6",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "daiin occurs as word 1 of 4"
+        },
+        {
+          "type": "position",
+          "ref": "f90r2.6",
+          "word": "daiin",
+          "where": "final",
+          "index": 4,
+          "said": "daiin occurs as word 4 of 4"
+        },
+        {
+          "type": "quote",
+          "ref": "f90r2.5",
+          "text": "ychor ckhor qoeeor okaiin dom ol cheo ro daiin",
+          "said": "Line-final occurrences also appear on f90r2.5"
+        },
+        {
+          "type": "position",
+          "ref": "f90r2.5",
+          "word": "daiin",
+          "where": "final",
+          "index": 8,
+          "said": "daiin is word 8 of 8"
+        },
+        {
+          "type": "quote",
+          "ref": "f89r2.13",
+          "text": "daiin olkey okeol okey okeeol qoor ol chor cheky shol daiiin chol cheol kol dam olcheol dol cheol",
+          "said": "Line-initial daiin is recorded on f89r2.13"
+        },
+        {
+          "type": "position",
+          "ref": "f89r2.13",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "daiin is word 1 of 17"
+        },
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "herbal",
+            "part": "",
+            "from": "",
+            "to": "",
+            "pages": [],
+            "all": false
+          },
+          "total": 474,
+          "final": 106,
+          "initial": 59,
+          "said": "106 line-final, 59 line-initial, and 309 medial"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line f90r2.6 features initial and final daiin.",
+          "quoted": "daiin qokor okoiin daiin",
+          "line": "f90r2.6: daiin qokor okoiin daiin",
+          "n": 0
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin occurs as word 1 of 4",
+          "line": "f90r2.6: [daiin] qokor okoiin [daiin]",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1,
+            4
+          ],
+          "n": 1
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin occurs as word 4 of 4",
+          "line": "f90r2.6: [daiin] qokor okoiin [daiin]",
+          "word": "daiin",
+          "index": 4,
+          "found": [
+            1,
+            4
+          ],
+          "n": 2
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line-final occurrences also appear on f90r2.5",
+          "quoted": "ychor ckhor qoeeor okaiin dom ol cheo ro daiin",
+          "line": "f90r2.5: ychor ckhor qoeeor okaiin dom ol cheo ro daiin",
+          "n": 3
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "daiin is word 8 of 8",
+          "line": "f90r2.5: ychor ckhor qoeeor okaiin dom ol cheo ro [daiin]",
+          "word": "daiin",
+          "index": 8,
+          "found": [
+            9
+          ],
+          "n": 4
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line-initial daiin is recorded on f89r2.13",
+          "quoted": "daiin olkey okeol okey okeeol qoor ol chor cheky shol daiiin chol cheol kol dam olcheol dol cheol",
+          "line": "f89r2.13: daiin olkey okeol okey okeeol qoor ol chor cheky shol daiiin chol cheol kol dam olcheol dol cheol",
+          "n": 5
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 1 of 17",
+          "line": "f89r2.13: [daiin] olkey okeol okey okeeol qoor ol chor cheky shol daiiin chol cheol kol dam olcheol dol cheol",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 6
+        },
+        {
+          "type": "count",
+          "verdict": "correct",
+          "said": "106 line-final, 59 line-initial, and 309 medial",
+          "scope": "the herbal section",
+          "claimed": {
+            "total": 474,
+            "final": 106,
+            "initial": 59
+          },
+          "actual": [
+            {
+              "what": "the herbal section, exactly daiin",
+              "total": 474,
+              "final": 106,
+              "initial": 59
+            },
+            {
+              "what": "the whole manuscript, exactly daiin",
+              "total": 863,
+              "final": 134,
+              "initial": 156
+            },
+            {
+              "what": "the astronomical section, exactly daiin",
+              "total": 12,
+              "final": 2,
+              "initial": 1
+            },
+            {
+              "what": "the biological (bathing figures) section, exactly daiin",
+              "total": 84,
+              "final": 8,
+              "initial": 18
+            },
+            {
+              "what": "the cosmological section, exactly daiin",
+              "total": 33,
+              "final": 3,
+              "initial": 11
+            },
+            {
+              "what": "the herbal section, exactly daiin",
+              "total": 474,
+              "final": 106,
+              "initial": 59
+            },
+            {
+              "what": "the pharmaceutical section, exactly daiin",
+              "total": 99,
+              "final": 5,
+              "initial": 13
+            },
+            {
+              "what": "the stars / short paragraphs ('recipes') section, exactly daiin",
+              "total": 122,
+              "final": 6,
+              "initial": 44
+            },
+            {
+              "what": "the text only section, exactly daiin",
+              "total": 28,
+              "final": 2,
+              "initial": 9
+            },
+            {
+              "what": "the zodiac section, exactly daiin",
+              "total": 11,
+              "final": 2,
+              "initial": 1
+            }
+          ],
+          "n": 7
+        }
+      ],
+      "reply_id": "M-00307"
     }
   },
   "set_aside": {}
