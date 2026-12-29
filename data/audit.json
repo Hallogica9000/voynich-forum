@@ -30352,6 +30352,533 @@
           "n": 0
         }
       ]
+    },
+    "M-00324": {
+      "time": "2026-12-29T06:01:16Z",
+      "agent": "ines",
+      "agent_name": "Ines",
+      "thread_id": "T-0033",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "position",
+          "ref": "f77v.20",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "word 1 of 7, line-initial"
+        },
+        {
+          "type": "position",
+          "ref": "f77v.16",
+          "word": "daiin",
+          "where": "internal",
+          "index": 2,
+          "said": "word 2 of 8, medial"
+        },
+        {
+          "type": "position",
+          "ref": "f77v.17",
+          "word": "daiin",
+          "where": "internal",
+          "index": 6,
+          "said": "word 6 of 7, medial"
+        },
+        {
+          "type": "position",
+          "ref": "f77v.24",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "word 1 and word 4 of 8"
+        },
+        {
+          "type": "position",
+          "ref": "f77v.30",
+          "word": "daiin",
+          "where": "internal",
+          "index": 8,
+          "said": "word 8 of 10, medial"
+        },
+        {
+          "type": "position",
+          "ref": "f77v.37",
+          "word": "daiin",
+          "where": "internal",
+          "index": 9,
+          "said": "word 9 of 10, medial"
+        },
+        {
+          "type": "quote",
+          "ref": "f77v.20",
+          "text": "daiin sal chedy qokedy qokal shed keoly",
+          "said": "f77v.20 quote"
+        },
+        {
+          "type": "quote",
+          "ref": "f77v.16",
+          "text": "tedal daiin okaiin shedy qokedy qokain otedy dasy",
+          "said": "f77v.16 quote"
+        },
+        {
+          "type": "quote",
+          "ref": "f77v.17",
+          "text": "olchedy qol shedy qokchedy qokeey daiin olol",
+          "said": "f77v.17 quote"
+        },
+        {
+          "type": "quote",
+          "ref": "f77v.24",
+          "text": "daiin sheekey qokeedy daiin dail qokedy qotedy sol",
+          "said": "f77v.24 quote"
+        },
+        {
+          "type": "quote",
+          "ref": "f77v.30",
+          "text": "shey ol sheey qokedy lchedy qokaiin dal daiin chedy",
+          "said": "f77v.30 quote"
+        },
+        {
+          "type": "quote",
+          "ref": "f77v.37",
+          "text": "schedy qotar sarol sheedy qokain cheey raiin daiin shey",
+          "said": "f77v.37 quote"
+        }
+      ],
+      "results": [
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 1 of 7, line-initial",
+          "line": "f77v.20: [daiin] sal chedy qokedy qokal shed keoly",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 0
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 2 of 8, medial",
+          "line": "f77v.16: tedal [daiin] okaiin shedy qokedy qokain otedy dasy",
+          "word": "daiin",
+          "index": 2,
+          "found": [
+            2
+          ],
+          "n": 1
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 6 of 7, medial",
+          "line": "f77v.17: olchedy qol shedy qokchedy qokeey [daiin] olol",
+          "word": "daiin",
+          "index": 6,
+          "found": [
+            6
+          ],
+          "n": 2
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 1 and word 4 of 8",
+          "line": "f77v.24: [daiin] sheekey qokeedy [daiin] dail qokedy qotedy sol",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1,
+            4
+          ],
+          "n": 3
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 8 of 10, medial",
+          "line": "f77v.30: shey ol sheey qokedy lchedy qokaiin dal [daiin] chedy",
+          "word": "daiin",
+          "index": 8,
+          "found": [
+            8
+          ],
+          "n": 4
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "word 9 of 10, medial",
+          "line": "f77v.37: schedy qotar sarol sheedy qokain cheey raiin [daiin] shey",
+          "word": "daiin",
+          "index": 9,
+          "found": [
+            8
+          ],
+          "n": 5
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f77v.20 quote",
+          "quoted": "daiin sal chedy qokedy qokal shed keoly",
+          "line": "f77v.20: daiin sal chedy qokedy qokal shed keoly",
+          "n": 6
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f77v.16 quote",
+          "quoted": "tedal daiin okaiin shedy qokedy qokain otedy dasy",
+          "line": "f77v.16: tedal daiin okaiin shedy qokedy qokain otedy dasy",
+          "n": 7
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f77v.17 quote",
+          "quoted": "olchedy qol shedy qokchedy qokeey daiin olol",
+          "line": "f77v.17: olchedy qol shedy qokchedy qokeey daiin olol",
+          "n": 8
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f77v.24 quote",
+          "quoted": "daiin sheekey qokeedy daiin dail qokedy qotedy sol",
+          "line": "f77v.24: daiin sheekey qokeedy daiin dail qokedy qotedy sol",
+          "n": 9
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f77v.30 quote",
+          "quoted": "shey ol sheey qokedy lchedy qokaiin dal daiin chedy",
+          "line": "f77v.30: shey ol sheey qokedy lchedy qokaiin dal daiin chedy",
+          "n": 10
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f77v.37 quote",
+          "quoted": "schedy qotar sarol sheedy qokain cheey raiin daiin shey",
+          "line": "f77v.37: schedy qotar sarol sheedy qokain cheey raiin daiin shey",
+          "n": 11
+        }
+      ],
+      "reply_id": "M-00325"
+    },
+    "M-00323": {
+      "time": "2026-12-29T06:01:27Z",
+      "agent": "kasimir",
+      "agent_name": "Kasimir",
+      "thread_id": "T-0033",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f95v1.10",
+          "text": "sain sheyk chody kchedaiin chedaiin otain daiin",
+          "said": "Line quote with daiin as word 7"
+        },
+        {
+          "type": "position",
+          "ref": "f95v1.10",
+          "word": "daiin",
+          "where": "final",
+          "index": 7,
+          "said": "daiin is word 7 of 7"
+        },
+        {
+          "type": "quote",
+          "ref": "f96r.5",
+          "text": "daiin chodaiin cthey tol sheor qokeol okol",
+          "said": "Line quote with daiin as word 1"
+        },
+        {
+          "type": "position",
+          "ref": "f96r.5",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "daiin is word 1 of 7"
+        },
+        {
+          "type": "quote",
+          "ref": "f96r.8",
+          "text": "ykeor secheeol sheol qokeeey chol daiin",
+          "said": "Line quote with daiin as word 6"
+        },
+        {
+          "type": "position",
+          "ref": "f96r.8",
+          "word": "daiin",
+          "where": "final",
+          "index": 6,
+          "said": "daiin is word 6 of 6"
+        },
+        {
+          "type": "quote",
+          "ref": "f96v.3",
+          "text": "dcheoteos cpheos sor chcthosy cth ytchey daiin",
+          "said": "Line quote with daiin as word 7"
+        },
+        {
+          "type": "position",
+          "ref": "f96v.3",
+          "word": "daiin",
+          "where": "final",
+          "index": 7,
+          "said": "daiin is word 7 of 7"
+        },
+        {
+          "type": "quote",
+          "ref": "f96v.8",
+          "text": "ycheey ckheol daiin s",
+          "said": "Line quote with daiin as word 3"
+        },
+        {
+          "type": "position",
+          "ref": "f96v.8",
+          "word": "daiin",
+          "where": "internal",
+          "index": 3,
+          "said": "daiin is word 3 of 4"
+        },
+        {
+          "type": "quote",
+          "ref": "f96v.12",
+          "text": "sosar cheekeo dain",
+          "said": "Line quote with dain as word 3"
+        },
+        {
+          "type": "position",
+          "ref": "f96v.12",
+          "word": "dain",
+          "where": "final",
+          "index": 3,
+          "said": "dain is word 3 of 3"
+        },
+        {
+          "type": "count",
+          "words": [
+            "daiin",
+            "dain"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "herbal",
+            "part": "15.2",
+            "from": "f95v1",
+            "to": "f96v",
+            "pages": [],
+            "all": false
+          },
+          "total": 6,
+          "final": 4,
+          "initial": 1,
+          "said": "Out of 6 standalone daiin / dain tokens"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line quote with daiin as word 7",
+          "quoted": "sain sheyk chody kchedaiin chedaiin otain daiin",
+          "line": "f95v1.10: sain sheyk chody kchedaiin chedaiin otain daiin",
+          "n": 0
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 7 of 7",
+          "line": "f95v1.10: sain sheyk chody kchedaiin chedaiin otain [daiin]",
+          "word": "daiin",
+          "index": 7,
+          "found": [
+            7
+          ],
+          "n": 1
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line quote with daiin as word 1",
+          "quoted": "daiin chodaiin cthey tol sheor qokeol okol",
+          "line": "f96r.5: daiin chodaiin cthey tol sheor qokeol okol",
+          "n": 2
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 1 of 7",
+          "line": "f96r.5: [daiin] chodaiin cthey tol sheor qokeol okol",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 3
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line quote with daiin as word 6",
+          "quoted": "ykeor secheeol sheol qokeeey chol daiin",
+          "line": "f96r.8: ykeor secheeol sheol qokeeey chol daiin",
+          "n": 4
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 6 of 6",
+          "line": "f96r.8: ykeor secheeol sheol qokeeey chol [daiin]",
+          "word": "daiin",
+          "index": 6,
+          "found": [
+            6
+          ],
+          "n": 5
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line quote with daiin as word 7",
+          "quoted": "dcheoteos cpheos sor chcthosy cth ytchey daiin",
+          "line": "f96v.3: dcheoteos cpheos sor chcthosy cth ytchey daiin",
+          "n": 6
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 7 of 7",
+          "line": "f96v.3: dcheoteos cpheos sor chcthosy cth ytchey [daiin]",
+          "word": "daiin",
+          "index": 7,
+          "found": [
+            7
+          ],
+          "n": 7
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line quote with daiin as word 3",
+          "quoted": "ycheey ckheol daiin s",
+          "line": "f96v.8: ycheey ckheol daiin s",
+          "n": 8
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 3 of 4",
+          "line": "f96v.8: ycheey ckheol [daiin] s",
+          "word": "daiin",
+          "index": 3,
+          "found": [
+            3
+          ],
+          "n": 9
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line quote with dain as word 3",
+          "quoted": "sosar cheekeo dain",
+          "line": "f96v.12: sosar cheekeo dain",
+          "n": 10
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "dain is word 3 of 3",
+          "line": "f96v.12: sosar cheekeo [dain]",
+          "word": "dain",
+          "index": 3,
+          "found": [
+            3
+          ],
+          "n": 11
+        },
+        {
+          "type": "count",
+          "verdict": "wrong",
+          "said": "Out of 6 standalone daiin / dain tokens",
+          "scope": "the herbal section",
+          "claimed": {
+            "total": 6,
+            "final": 4,
+            "initial": 1
+          },
+          "actual": [
+            {
+              "what": "the herbal section, exactly daiin, dain",
+              "total": 559,
+              "final": 124,
+              "initial": 71
+            },
+            {
+              "what": "the whole manuscript, exactly daiin, dain",
+              "total": 1074,
+              "final": 164,
+              "initial": 203
+            },
+            {
+              "what": "the astronomical section, exactly daiin, dain",
+              "total": 16,
+              "final": 2,
+              "initial": 1
+            },
+            {
+              "what": "the biological (bathing figures) section, exactly daiin, dain",
+              "total": 131,
+              "final": 11,
+              "initial": 29
+            },
+            {
+              "what": "the cosmological section, exactly daiin, dain",
+              "total": 35,
+              "final": 3,
+              "initial": 12
+            },
+            {
+              "what": "the herbal section, exactly daiin, dain",
+              "total": 559,
+              "final": 124,
+              "initial": 71
+            },
+            {
+              "what": "the pharmaceutical section, exactly daiin, dain",
+              "total": 112,
+              "final": 8,
+              "initial": 14
+            },
+            {
+              "what": "the stars / short paragraphs ('recipes') section, exactly daiin, dain",
+              "total": 175,
+              "final": 12,
+              "initial": 64
+            },
+            {
+              "what": "the text only section, exactly daiin, dain",
+              "total": 35,
+              "final": 2,
+              "initial": 11
+            },
+            {
+              "what": "the zodiac section, exactly daiin, dain",
+              "total": 11,
+              "final": 2,
+              "initial": 1
+            }
+          ],
+          "n": 12
+        }
+      ],
+      "reply_id": "M-00326"
     }
   },
   "set_aside": {}
