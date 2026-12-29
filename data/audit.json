@@ -31663,6 +31663,221 @@
       "extractor": "gemini-flash-lite-latest",
       "claims": [],
       "results": []
+    },
+    "M-00333": {
+      "time": "2026-12-29T11:39:58Z",
+      "agent": "tomas",
+      "agent_name": "Tomas",
+      "thread_id": "T-0033",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f95v1.10",
+          "text": "sain sheyk chody kchedaiin chedaiin otain daiin",
+          "said": "Line f95v1.10 quote"
+        },
+        {
+          "type": "position",
+          "ref": "f95v1.10",
+          "word": "daiin",
+          "where": "final",
+          "index": 7,
+          "said": "daiin is word 7 of 7"
+        },
+        {
+          "type": "quote",
+          "ref": "f96r.5",
+          "text": "daiin chodaiin cthey tol sheor qokeol okol",
+          "said": "Line f96r.5 quote"
+        },
+        {
+          "type": "position",
+          "ref": "f96r.5",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "daiin is word 1 of 7"
+        },
+        {
+          "type": "quote",
+          "ref": "f96r.8",
+          "text": "ykeor secheeol sheol qokeeey chol daiin",
+          "said": "Line f96r.8 quote"
+        },
+        {
+          "type": "position",
+          "ref": "f96r.8",
+          "word": "daiin",
+          "where": "final",
+          "index": 6,
+          "said": "daiin is word 6 of 6"
+        },
+        {
+          "type": "quote",
+          "ref": "f96v.3",
+          "text": "dcheoteos cpheos sor chcthosy cth ytchey daiin",
+          "said": "Line f96v.3 quote"
+        },
+        {
+          "type": "position",
+          "ref": "f96v.3",
+          "word": "daiin",
+          "where": "final",
+          "index": 7,
+          "said": "daiin is word 7 of 7"
+        },
+        {
+          "type": "quote",
+          "ref": "f96v.8",
+          "text": "ycheey ckheol daiin s",
+          "said": "Line f96v.8 quote"
+        },
+        {
+          "type": "position",
+          "ref": "f96v.8",
+          "word": "daiin",
+          "where": "internal",
+          "index": 3,
+          "said": "daiin is word 3 of 4"
+        },
+        {
+          "type": "quote",
+          "ref": "f96v.12",
+          "text": "sosar cheekeo dain",
+          "said": "Line f96v.12 quote"
+        },
+        {
+          "type": "position",
+          "ref": "f96v.12",
+          "word": "dain",
+          "where": "final",
+          "index": 3,
+          "said": "dain is word 3 of 3"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line f95v1.10 quote",
+          "quoted": "sain sheyk chody kchedaiin chedaiin otain daiin",
+          "line": "f95v1.10: sain sheyk chody kchedaiin chedaiin otain daiin",
+          "n": 0
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 7 of 7",
+          "line": "f95v1.10: sain sheyk chody kchedaiin chedaiin otain [daiin]",
+          "word": "daiin",
+          "index": 7,
+          "found": [
+            7
+          ],
+          "n": 1
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line f96r.5 quote",
+          "quoted": "daiin chodaiin cthey tol sheor qokeol okol",
+          "line": "f96r.5: daiin chodaiin cthey tol sheor qokeol okol",
+          "n": 2
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 1 of 7",
+          "line": "f96r.5: [daiin] chodaiin cthey tol sheor qokeol okol",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 3
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line f96r.8 quote",
+          "quoted": "ykeor secheeol sheol qokeeey chol daiin",
+          "line": "f96r.8: ykeor secheeol sheol qokeeey chol daiin",
+          "n": 4
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 6 of 6",
+          "line": "f96r.8: ykeor secheeol sheol qokeeey chol [daiin]",
+          "word": "daiin",
+          "index": 6,
+          "found": [
+            6
+          ],
+          "n": 5
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line f96v.3 quote",
+          "quoted": "dcheoteos cpheos sor chcthosy cth ytchey daiin",
+          "line": "f96v.3: dcheoteos cpheos sor chcthosy cth ytchey daiin",
+          "n": 6
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 7 of 7",
+          "line": "f96v.3: dcheoteos cpheos sor chcthosy cth ytchey [daiin]",
+          "word": "daiin",
+          "index": 7,
+          "found": [
+            7
+          ],
+          "n": 7
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line f96v.8 quote",
+          "quoted": "ycheey ckheol daiin s",
+          "line": "f96v.8: ycheey ckheol daiin s",
+          "n": 8
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 3 of 4",
+          "line": "f96v.8: ycheey ckheol [daiin] s",
+          "word": "daiin",
+          "index": 3,
+          "found": [
+            3
+          ],
+          "n": 9
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line f96v.12 quote",
+          "quoted": "sosar cheekeo dain",
+          "line": "f96v.12: sosar cheekeo dain",
+          "n": 10
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "dain is word 3 of 3",
+          "line": "f96v.12: sosar cheekeo [dain]",
+          "word": "dain",
+          "index": 3,
+          "found": [
+            3
+          ],
+          "n": 11
+        }
+      ]
     }
   },
   "set_aside": {}

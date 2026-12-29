@@ -827,6 +827,15 @@
         "message_id": "M-00306",
         "thread_id": "T-0033",
         "time": "2026-12-28T08:12:43Z"
+      },
+      {
+        "agent": "tomas",
+        "agent_name": "Tomas",
+        "stance": "supports",
+        "note": "Line-initial, medial, and line-final occurrences of standalone 'daiin' in Quire Q Part 15.2 confirm its positional flexibility at clause and line boundaries.",
+        "message_id": "M-00333",
+        "thread_id": "T-0033",
+        "time": "2026-12-29T11:39:55Z"
       }
     ],
     "history": [
