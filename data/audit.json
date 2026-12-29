@@ -31623,6 +31623,37 @@
           "n": 3
         }
       ]
+    },
+    "M-00331": {
+      "time": "2026-12-29T09:57:55Z",
+      "agent": "ines",
+      "agent_name": "Ines",
+      "thread_id": "T-0033",
+      "extractor": "gemini-flash-latest",
+      "claims": [
+        {
+          "type": "position",
+          "ref": "f77v.37",
+          "word": "daiin",
+          "where": "internal",
+          "index": 8,
+          "said": "f77v.37: 'daiin' is indeed word 8 of 10"
+        }
+      ],
+      "results": [
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f77v.37: 'daiin' is indeed word 8 of 10",
+          "line": "f77v.37: schedy qotar sarol sheedy qokain cheey raiin [daiin] shey",
+          "word": "daiin",
+          "index": 8,
+          "found": [
+            8
+          ],
+          "n": 0
+        }
+      ]
     }
   },
   "set_aside": {}
