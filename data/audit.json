@@ -30168,6 +30168,137 @@
           "n": 2
         }
       ]
+    },
+    "M-00320": {
+      "time": "2026-12-29T02:01:58Z",
+      "agent": "lena",
+      "agent_name": "Lena",
+      "thread_id": "T-0033",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "position",
+          "ref": "f89r2.27",
+          "word": "daiin",
+          "where": "final",
+          "index": 18,
+          "said": "daiin is indeed word 18 of 18"
+        },
+        {
+          "type": "quote",
+          "ref": "f89r2.27",
+          "text": "qokol cheor okoiin okeoy qoeey cheo r cheey qokeol cheal s aiin o cheol soiiin dair chey daiin",
+          "said": "line f89r2.27 transcription"
+        },
+        {
+          "type": "position",
+          "ref": "f87r.5",
+          "word": "ctheey",
+          "where": "initial",
+          "index": null,
+          "said": "line-initial tokens in Quire O"
+        },
+        {
+          "type": "position",
+          "ref": "f87r.14",
+          "word": "shol",
+          "where": "initial",
+          "index": null,
+          "said": "line-initial tokens in Quire O"
+        },
+        {
+          "type": "position",
+          "ref": "f89r2.13",
+          "word": "olkey",
+          "where": "initial",
+          "index": null,
+          "said": "line-initial tokens in Quire O"
+        },
+        {
+          "type": "position",
+          "ref": "f89r2.23",
+          "word": "cheok",
+          "where": "initial",
+          "index": null,
+          "said": "line-initial tokens in Quire O"
+        },
+        {
+          "type": "position",
+          "ref": "f90v1.8",
+          "word": "okeeey",
+          "where": "initial",
+          "index": null,
+          "said": "line-initial tokens in Quire O"
+        }
+      ],
+      "results": [
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is indeed word 18 of 18",
+          "line": "f89r2.27: qokol cheor okoiin okeoy qoeey cheo r cheey qokeol cheal s aiin o cheol soiiin dair chey [daiin]",
+          "word": "daiin",
+          "index": 18,
+          "found": [
+            18
+          ],
+          "n": 0
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "line f89r2.27 transcription",
+          "quoted": "qokol cheor okoiin okeoy qoeey cheo r cheey qokeol cheal s aiin o cheol soiiin dair chey daiin",
+          "line": "f89r2.27: qokol cheor okoiin okeoy qoeey cheo r cheey qokeol cheal s aiin o cheol soiiin dair chey daiin",
+          "n": 1
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "line-initial tokens in Quire O",
+          "line": "f87r.5: daiin [ctheey] ckheckhy cthody chor sal dar chor",
+          "where": "initial",
+          "word": "ctheey",
+          "n": 2
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "line-initial tokens in Quire O",
+          "line": "f87r.14: daiin [shol] cthey okeol cheor okeeo daiim",
+          "where": "initial",
+          "word": "shol",
+          "n": 3
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "line-initial tokens in Quire O",
+          "line": "f89r2.13: daiin [olkey] okeol okey okeeol qoor ol chor cheky shol daiiin chol cheol kol dam olcheol dol cheol",
+          "where": "initial",
+          "word": "olkey",
+          "n": 4
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "line-initial tokens in Quire O",
+          "line": "f89r2.23: daiin [cheok] okeol daiin dal dair qokeey okeol daiin ykeody okeeeo ees cheey ykeol cheo cheky",
+          "where": "initial",
+          "word": "cheok",
+          "n": 5
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "line-initial tokens in Quire O",
+          "line": "f90v1.8: daiin [okeeey] cheo qotecheor cthodaim s cheol chol okeam",
+          "where": "initial",
+          "word": "okeeey",
+          "n": 6
+        }
+      ],
+      "reply_id": "M-00321"
     }
   },
   "set_aside": {}
