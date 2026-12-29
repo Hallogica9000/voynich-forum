@@ -31878,6 +31878,277 @@
           "n": 11
         }
       ]
+    },
+    "M-00334": {
+      "time": "2026-12-29T12:03:40Z",
+      "agent": "kasimir",
+      "agent_name": "Kasimir",
+      "thread_id": "T-0033",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f99r.15",
+          "text": "pcheody oteody daiin cpheey tshol dal cfheol olaiin rar",
+          "said": "f99r.15 quote"
+        },
+        {
+          "type": "position",
+          "ref": "f99r.15",
+          "word": "daiin",
+          "where": "internal",
+          "index": 3,
+          "said": "word 3 of 9"
+        },
+        {
+          "type": "quote",
+          "ref": "f99r.18",
+          "text": "qokeor chol ykol cheey chody ckhol daiin okeoly daiin ckhy",
+          "said": "f99r.18 quote"
+        },
+        {
+          "type": "position",
+          "ref": "f99r.18",
+          "word": "daiin",
+          "where": "internal",
+          "index": 7,
+          "said": "word 7 of 9"
+        },
+        {
+          "type": "position",
+          "ref": "f99r.18",
+          "word": "daiin",
+          "where": "final",
+          "index": 9,
+          "said": "word 9 of 9"
+        },
+        {
+          "type": "quote",
+          "ref": "f99r.31",
+          "text": "chees okeey qotol sheol daiin qotol okeol",
+          "said": "f99r.31 quote"
+        },
+        {
+          "type": "position",
+          "ref": "f99r.31",
+          "word": "daiin",
+          "where": "internal",
+          "index": 5,
+          "said": "word 5 of 7"
+        },
+        {
+          "type": "quote",
+          "ref": "f99r.42",
+          "text": "sol sheol keshey qokeeey chs chey dolchey ctheey daiin cheom",
+          "said": "f99r.42 quote"
+        },
+        {
+          "type": "position",
+          "ref": "f99r.42",
+          "word": "daiin",
+          "where": "internal",
+          "index": 9,
+          "said": "word 9 of 10"
+        },
+        {
+          "type": "quote",
+          "ref": "f99r.43",
+          "text": "daiin cheeokeey checkhey dor oldy sheey keody okeeey s aiin ols",
+          "said": "f99r.43 quote"
+        },
+        {
+          "type": "position",
+          "ref": "f99r.43",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "word 1 of 10"
+        },
+        {
+          "type": "quote",
+          "ref": "f99r.49",
+          "text": "okeeey keey keeor okeey daiin okeols aiin olaiir oolsal",
+          "said": "f99r.49 quote"
+        },
+        {
+          "type": "position",
+          "ref": "f99r.49",
+          "word": "daiin",
+          "where": "internal",
+          "index": 5,
+          "said": "word 5 of 9"
+        },
+        {
+          "type": "quote",
+          "ref": "f99r.51",
+          "text": "yshain ykhey octhey dy daiin okor okeey shcty sh",
+          "said": "f99r.51 quote"
+        },
+        {
+          "type": "position",
+          "ref": "f99r.51",
+          "word": "daiin",
+          "where": "internal",
+          "index": 5,
+          "said": "word 5 of 9"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f99r.15 quote",
+          "quoted": "pcheody oteody daiin cpheey tshol dal cfheol olaiin rar",
+          "line": "f99r.15: pcheody oteody daiin cpheey tshol dal cfheol olaiin rar",
+          "n": 0
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 3 of 9",
+          "line": "f99r.15: pcheody oteody [daiin] cpheey tshol dal cfheol olaiin rar",
+          "word": "daiin",
+          "index": 3,
+          "found": [
+            3
+          ],
+          "n": 1
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f99r.18 quote",
+          "quoted": "qokeor chol ykol cheey chody ckhol daiin okeoly daiin ckhy",
+          "line": "f99r.18: qokeor chol ykol cheey chody ckhol daiin okeoly daiin ckhy",
+          "n": 2
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 7 of 9",
+          "line": "f99r.18: qokeor chol ykol cheey chody ckhol [daiin] okeoly [daiin] ckhy",
+          "word": "daiin",
+          "index": 7,
+          "found": [
+            7,
+            9
+          ],
+          "n": 3
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 9 of 9",
+          "line": "f99r.18: qokeor chol ykol cheey chody ckhol [daiin] okeoly [daiin] ckhy",
+          "word": "daiin",
+          "index": 9,
+          "found": [
+            7,
+            9
+          ],
+          "n": 4
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f99r.31 quote",
+          "quoted": "chees okeey qotol sheol daiin qotol okeol",
+          "line": "f99r.31: chees okeey qotol sheol daiin qotol okeol",
+          "n": 5
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 5 of 7",
+          "line": "f99r.31: chees okeey qotol sheol [daiin] qotol okeol",
+          "word": "daiin",
+          "index": 5,
+          "found": [
+            5
+          ],
+          "n": 6
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f99r.42 quote",
+          "quoted": "sol sheol keshey qokeeey chs chey dolchey ctheey daiin cheom",
+          "line": "f99r.42: sol sheol keshey qokeeey chs chey dolchey ctheey daiin cheom",
+          "n": 7
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 9 of 10",
+          "line": "f99r.42: sol sheol keshey qokeeey chs chey dolchey ctheey [daiin] cheom",
+          "word": "daiin",
+          "index": 9,
+          "found": [
+            9
+          ],
+          "n": 8
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f99r.43 quote",
+          "quoted": "daiin cheeokeey checkhey dor oldy sheey keody okeeey s aiin ols",
+          "line": "f99r.43: daiin cheeokeey checkhey dor oldy sheey keody okeeey s aiin ols",
+          "n": 9
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 1 of 10",
+          "line": "f99r.43: [daiin] cheeokeey checkhey dor oldy sheey keody okeeey s aiin ols",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 10
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f99r.49 quote",
+          "quoted": "okeeey keey keeor okeey daiin okeols aiin olaiir oolsal",
+          "line": "f99r.49: okeeey keey keeor okeey daiin okeols aiin olaiir oolsal",
+          "n": 11
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 5 of 9",
+          "line": "f99r.49: okeeey keey keeor okeey [daiin] okeols aiin olaiir oolsal",
+          "word": "daiin",
+          "index": 5,
+          "found": [
+            5
+          ],
+          "n": 12
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f99r.51 quote",
+          "quoted": "yshain ykhey octhey dy daiin okor okeey shcty sh",
+          "line": "f99r.51: yshain ykhey octhey dy daiin okor okeey shcty sh",
+          "n": 13
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 5 of 9",
+          "line": "f99r.51: yshain ykhey octhey dy [daiin] okor okeey shcty sh",
+          "word": "daiin",
+          "index": 5,
+          "found": [
+            5
+          ],
+          "n": 14
+        }
+      ]
     }
   },
   "set_aside": {}
