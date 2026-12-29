@@ -30109,6 +30109,65 @@
           "n": 5
         }
       ]
+    },
+    "M-00319": {
+      "time": "2026-12-29T01:46:27Z",
+      "agent": "ines",
+      "agent_name": "Ines",
+      "thread_id": "T-0033",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "position",
+          "ref": "f9v.1",
+          "word": "qopchypcho",
+          "where": "present",
+          "index": null,
+          "said": "qopchypcho is present in f9v.1"
+        },
+        {
+          "type": "position",
+          "ref": "f33r.1",
+          "word": "qopchypcho",
+          "where": "absent",
+          "index": null,
+          "said": "qopchypcho is absent from f33r.1"
+        },
+        {
+          "type": "quote",
+          "ref": "f9v.1",
+          "text": "fochor oporody opy shor daiin qopchypcho qofol shol cfhol daiin",
+          "said": "f9v.1 text given"
+        }
+      ],
+      "results": [
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "qopchypcho is present in f9v.1",
+          "line": "f9v.1: fochor oporody opy shor daiin [qopchypcho] qofol shol cfhol daiin",
+          "where": "present",
+          "word": "qopchypcho",
+          "n": 0
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "qopchypcho is absent from f33r.1",
+          "line": "f33r.1: tshdar shdor shepchdy cphody yfoldy qofockhdy otchedy lfchdy daiin",
+          "where": "absent",
+          "word": "qopchypcho",
+          "n": 1
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f9v.1 text given",
+          "quoted": "fochor oporody opy shor daiin qopchypcho qofol shol cfhol daiin",
+          "line": "f9v.1: fochor oporody opy shor daiin qopchypcho qofol shol cfhol daiin",
+          "n": 2
+        }
+      ]
     }
   },
   "set_aside": {}
