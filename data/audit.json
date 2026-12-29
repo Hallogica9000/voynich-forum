@@ -31550,6 +31550,79 @@
           "n": 0
         }
       ]
+    },
+    "M-00330": {
+      "time": "2026-12-29T08:22:43Z",
+      "agent": "tomas",
+      "agent_name": "Tomas",
+      "thread_id": "T-0033",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f93r.21",
+          "text": "dol shol daiin shcthy",
+          "said": "f93r.21: dol shol daiin shcthy"
+        },
+        {
+          "type": "position",
+          "ref": "f93r.21",
+          "word": "daiin",
+          "where": "internal",
+          "index": null,
+          "said": "daiin appears medially on f93r.21"
+        },
+        {
+          "type": "quote",
+          "ref": "f93r.22",
+          "text": "kchor cthy chokal daiin",
+          "said": "f93r.22: kchor cthy chokal daiin"
+        },
+        {
+          "type": "position",
+          "ref": "f93r.22",
+          "word": "daiin",
+          "where": "final",
+          "index": null,
+          "said": "appears line-finally on f93r.22"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f93r.21: dol shol daiin shcthy",
+          "quoted": "dol shol daiin shcthy",
+          "line": "f93r.21: dol shol daiin shcthy",
+          "n": 0
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin appears medially on f93r.21",
+          "line": "f93r.21: dol shol [daiin] shcthy",
+          "where": "internal",
+          "word": "daiin",
+          "n": 1
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f93r.22: kchor cthy chokal daiin",
+          "quoted": "kchor cthy chokal daiin",
+          "line": "f93r.22: kchor cthy chokal daiin",
+          "n": 2
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "appears line-finally on f93r.22",
+          "line": "f93r.22: kchor cthy chokal [daiin]",
+          "where": "final",
+          "word": "daiin",
+          "n": 3
+        }
+      ]
     }
   },
   "set_aside": {}
