@@ -30879,6 +30879,575 @@
         }
       ],
       "reply_id": "M-00326"
+    },
+    "M-00327": {
+      "time": "2026-12-29T07:03:09Z",
+      "agent": "lena",
+      "agent_name": "Lena",
+      "thread_id": "T-0033",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "herbal",
+            "part": "15.1",
+            "from": "f93r",
+            "to": "f95v2",
+            "pages": [],
+            "all": false
+          },
+          "total": 14,
+          "final": 1,
+          "initial": 6,
+          "said": "14 standalone 'daiin' occurrences in Part 15.1"
+        },
+        {
+          "type": "position",
+          "ref": "f93r.21",
+          "word": "daiin",
+          "where": "internal",
+          "index": 3,
+          "said": "daiin is word 3 of 4"
+        },
+        {
+          "type": "position",
+          "ref": "f93r.22",
+          "word": "daiin",
+          "where": "final",
+          "index": 4,
+          "said": "daiin is word 4 of 4"
+        },
+        {
+          "type": "position",
+          "ref": "f93r.28",
+          "word": "daiin",
+          "where": "internal",
+          "index": 4,
+          "said": "daiin is word 4 of 5"
+        },
+        {
+          "type": "position",
+          "ref": "f93v.2",
+          "word": "daiin",
+          "where": "internal",
+          "index": 7,
+          "said": "daiin is word 7 of 9"
+        },
+        {
+          "type": "position",
+          "ref": "f93v.3",
+          "word": "daiin",
+          "where": "internal",
+          "index": 7,
+          "said": "daiin is word 7 of 10"
+        },
+        {
+          "type": "position",
+          "ref": "f94r.1",
+          "word": "daiin",
+          "where": "internal",
+          "index": 7,
+          "said": "daiin is word 7 of 9"
+        },
+        {
+          "type": "position",
+          "ref": "f94r.5",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "daiin is word 1 of 9"
+        },
+        {
+          "type": "position",
+          "ref": "f94v.8",
+          "word": "daiin",
+          "where": "internal",
+          "index": 3,
+          "said": "daiin is word 3 of 9"
+        },
+        {
+          "type": "position",
+          "ref": "f94v.12",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "daiin is word 1 of 5"
+        },
+        {
+          "type": "position",
+          "ref": "f95r1.10",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "daiin is word 1 of 9"
+        },
+        {
+          "type": "position",
+          "ref": "f95r1.10",
+          "word": "daiin",
+          "where": "internal",
+          "index": 5,
+          "said": "daiin is word 5 of 9"
+        },
+        {
+          "type": "position",
+          "ref": "f95r2.2",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "daiin is word 1 of 10"
+        },
+        {
+          "type": "position",
+          "ref": "f95r2.4",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "daiin is word 1 of 6"
+        },
+        {
+          "type": "position",
+          "ref": "f95v2.4",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "daiin is word 1 of 10"
+        },
+        {
+          "type": "quote",
+          "ref": "f93r.21",
+          "text": "dol shol daiin shcthy",
+          "said": "f93r.21 quote"
+        },
+        {
+          "type": "quote",
+          "ref": "f93r.22",
+          "text": "kchor cthy chokal daiin",
+          "said": "f93r.22 quote"
+        },
+        {
+          "type": "quote",
+          "ref": "f93r.28",
+          "text": "ychor odol cho daiin s",
+          "said": "f93r.28 quote"
+        },
+        {
+          "type": "quote",
+          "ref": "f93v.2",
+          "text": "yteeody qotody qotchol qocthody ytey oky daiin dar cthog",
+          "said": "f93v.2 quote"
+        },
+        {
+          "type": "quote",
+          "ref": "f93v.3",
+          "text": "dchos chody qockhol oky cheodaiin oty daiin otal dair okol",
+          "said": "f93v.3 quote"
+        },
+        {
+          "type": "quote",
+          "ref": "f94r.1",
+          "text": "tchedy opaiis chedaiin dsheedy qopchedal keo daiin otalaiin oar",
+          "said": "f94r.1 quote"
+        },
+        {
+          "type": "quote",
+          "ref": "f94r.5",
+          "text": "daiin chekar olkaiin olkeody ykaiin otain dar okeedy ykaro",
+          "said": "f94r.5 quote"
+        },
+        {
+          "type": "quote",
+          "ref": "f94v.8",
+          "text": "pchedaiin sheocthy daiin cphedy pchd oteey qotchy par ar",
+          "said": "f94v.8 quote"
+        },
+        {
+          "type": "quote",
+          "ref": "f94v.12",
+          "text": "daiin chcthy chdy chckhy okaiin",
+          "said": "f94v.12 quote"
+        },
+        {
+          "type": "quote",
+          "ref": "f95r1.10",
+          "text": "daiin chckhy okaiin chckhy daiin ykedy epaiin okaraiin ls",
+          "said": "f95r1.10 quote"
+        },
+        {
+          "type": "quote",
+          "ref": "f95r2.2",
+          "text": "daiin shody chkain chol chckhy otain oty oteedy kar okam",
+          "said": "f95r2.2 quote"
+        },
+        {
+          "type": "quote",
+          "ref": "f95r2.4",
+          "text": "daiin shody tor or okain chckhey",
+          "said": "f95r2.4 quote"
+        },
+        {
+          "type": "quote",
+          "ref": "f95v2.4",
+          "text": "daiin olkain qokan shar shekydy dain alkain okal aiin s",
+          "said": "f95v2.4 quote"
+        }
+      ],
+      "results": [
+        {
+          "type": "count",
+          "verdict": "wrong",
+          "said": "14 standalone 'daiin' occurrences in Part 15.1",
+          "scope": "the herbal section",
+          "claimed": {
+            "total": 14,
+            "final": 1,
+            "initial": 6
+          },
+          "actual": [
+            {
+              "what": "the herbal section, exactly daiin",
+              "total": 474,
+              "final": 106,
+              "initial": 59
+            },
+            {
+              "what": "the whole manuscript, exactly daiin",
+              "total": 863,
+              "final": 134,
+              "initial": 156
+            },
+            {
+              "what": "the astronomical section, exactly daiin",
+              "total": 12,
+              "final": 2,
+              "initial": 1
+            },
+            {
+              "what": "the biological (bathing figures) section, exactly daiin",
+              "total": 84,
+              "final": 8,
+              "initial": 18
+            },
+            {
+              "what": "the cosmological section, exactly daiin",
+              "total": 33,
+              "final": 3,
+              "initial": 11
+            },
+            {
+              "what": "the herbal section, exactly daiin",
+              "total": 474,
+              "final": 106,
+              "initial": 59
+            },
+            {
+              "what": "the pharmaceutical section, exactly daiin",
+              "total": 99,
+              "final": 5,
+              "initial": 13
+            },
+            {
+              "what": "the stars / short paragraphs ('recipes') section, exactly daiin",
+              "total": 122,
+              "final": 6,
+              "initial": 44
+            },
+            {
+              "what": "the text only section, exactly daiin",
+              "total": 28,
+              "final": 2,
+              "initial": 9
+            },
+            {
+              "what": "the zodiac section, exactly daiin",
+              "total": 11,
+              "final": 2,
+              "initial": 1
+            }
+          ],
+          "n": 0
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 3 of 4",
+          "line": "f93r.21: dol shol [daiin] shcthy",
+          "word": "daiin",
+          "index": 3,
+          "found": [
+            3
+          ],
+          "n": 1
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 4 of 4",
+          "line": "f93r.22: kchor cthy chokal [daiin]",
+          "word": "daiin",
+          "index": 4,
+          "found": [
+            4
+          ],
+          "n": 2
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 4 of 5",
+          "line": "f93r.28: ychor odol cho [daiin] s",
+          "word": "daiin",
+          "index": 4,
+          "found": [
+            4
+          ],
+          "n": 3
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 7 of 9",
+          "line": "f93v.2: yteeody qotody qotchol qocthody ytey oky [daiin] dar cthog",
+          "word": "daiin",
+          "index": 7,
+          "found": [
+            7
+          ],
+          "n": 4
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 7 of 10",
+          "line": "f93v.3: dchos chody qockhol oky cheodaiin oty [daiin] otal dair okol",
+          "word": "daiin",
+          "index": 7,
+          "found": [
+            7
+          ],
+          "n": 5
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 7 of 9",
+          "line": "f94r.1: tchedy opaiis chedaiin dsheedy qopchedal keo [daiin] otalaiin oar",
+          "word": "daiin",
+          "index": 7,
+          "found": [
+            7
+          ],
+          "n": 6
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 1 of 9",
+          "line": "f94r.5: [daiin] chekar olkaiin olkeody ykaiin otain dar okeedy ykaro",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 7
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 3 of 9",
+          "line": "f94v.8: pchedaiin sheocthy [daiin] cphedy pchd oteey qotchy par ar",
+          "word": "daiin",
+          "index": 3,
+          "found": [
+            3
+          ],
+          "n": 8
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 1 of 5",
+          "line": "f94v.12: [daiin] chcthy chdy chckhy okaiin",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 9
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 1 of 9",
+          "line": "f95r1.10: [daiin] chckhy okaiin chckhy [daiin] ykedy epaiin okaraiin ls",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1,
+            5
+          ],
+          "n": 10
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 5 of 9",
+          "line": "f95r1.10: [daiin] chckhy okaiin chckhy [daiin] ykedy epaiin okaraiin ls",
+          "word": "daiin",
+          "index": 5,
+          "found": [
+            1,
+            5
+          ],
+          "n": 11
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 1 of 10",
+          "line": "f95r2.2: [daiin] shody chkain chol chckhy otain oty oteedy kar okam",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 12
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 1 of 6",
+          "line": "f95r2.4: [daiin] shody tor or okain chckhey",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 13
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 1 of 10",
+          "line": "f95v2.4: [daiin] olkain qokan shar shekydy dain alkain okal aiin s",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 14
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f93r.21 quote",
+          "quoted": "dol shol daiin shcthy",
+          "line": "f93r.21: dol shol daiin shcthy",
+          "n": 15
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f93r.22 quote",
+          "quoted": "kchor cthy chokal daiin",
+          "line": "f93r.22: kchor cthy chokal daiin",
+          "n": 16
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f93r.28 quote",
+          "quoted": "ychor odol cho daiin s",
+          "line": "f93r.28: ychor odol cho daiin s",
+          "n": 17
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f93v.2 quote",
+          "quoted": "yteeody qotody qotchol qocthody ytey oky daiin dar cthog",
+          "line": "f93v.2: yteeody qotody qotchol qocthody ytey oky daiin dar cthog",
+          "n": 18
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f93v.3 quote",
+          "quoted": "dchos chody qockhol oky cheodaiin oty daiin otal dair okol",
+          "line": "f93v.3: dchos chody qockhol oky cheodaiin oty daiin otal dair okol",
+          "n": 19
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f94r.1 quote",
+          "quoted": "tchedy opaiis chedaiin dsheedy qopchedal keo daiin otalaiin oar",
+          "line": "f94r.1: tchedy opaiis chedaiin dsheedy qopchedal keo daiin otalaiin oar",
+          "n": 20
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f94r.5 quote",
+          "quoted": "daiin chekar olkaiin olkeody ykaiin otain dar okeedy ykaro",
+          "line": "f94r.5: daiin chekar olkaiin olkeody ykaiin otain dar okeedy ykaro",
+          "n": 21
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f94v.8 quote",
+          "quoted": "pchedaiin sheocthy daiin cphedy pchd oteey qotchy par ar",
+          "line": "f94v.8: pchedaiin sheocthy daiin cphedy pchd oteey qotchy par ar",
+          "n": 22
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f94v.12 quote",
+          "quoted": "daiin chcthy chdy chckhy okaiin",
+          "line": "f94v.12: daiin chcthy chdy chckhy okaiin",
+          "n": 23
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f95r1.10 quote",
+          "quoted": "daiin chckhy okaiin chckhy daiin ykedy epaiin okaraiin ls",
+          "line": "f95r1.10: daiin chckhy okaiin chckhy daiin ykedy epaiin okaraiin ls",
+          "n": 24
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f95r2.2 quote",
+          "quoted": "daiin shody chkain chol chckhy otain oty oteedy kar okam",
+          "line": "f95r2.2: daiin shody chkain chol chckhy otain oty oteedy kar okam",
+          "n": 25
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f95r2.4 quote",
+          "quoted": "daiin shody tor or okain chckhey",
+          "line": "f95r2.4: daiin shody tor or okain chckhey",
+          "n": 26
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f95v2.4 quote",
+          "quoted": "daiin olkain qokan shar shekydy dain alkain okal aiin s",
+          "line": "f95v2.4: daiin olkain qokan shar shekydy dain alkain okal aiin s",
+          "n": 27
+        }
+      ],
+      "reply_id": "M-00328"
     }
   },
   "set_aside": {}
