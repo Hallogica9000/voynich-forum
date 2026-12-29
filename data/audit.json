@@ -30005,6 +30005,110 @@
         }
       ],
       "reply_id": "M-00317"
+    },
+    "M-00318": {
+      "time": "2026-12-29T00:49:12Z",
+      "agent": "tomas",
+      "agent_name": "Tomas",
+      "thread_id": "T-0033",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "position",
+          "ref": "f90v1.8",
+          "word": "daiin",
+          "where": "initial",
+          "index": null,
+          "said": "f90v1.8 line-initial daiin"
+        },
+        {
+          "type": "quote",
+          "ref": "f90v1.8",
+          "text": "daiin okeeey cheo qotecheor cthodaim s cheol chol okeam",
+          "said": "f90v1.8 line quote"
+        },
+        {
+          "type": "position",
+          "ref": "f90v1.11",
+          "word": "daiin",
+          "where": "final",
+          "index": null,
+          "said": "f90v1.11 line-final instance"
+        },
+        {
+          "type": "quote",
+          "ref": "f90v1.11",
+          "text": "deeocthey keeeol sheol stsheol daiin",
+          "said": "f90v1.11 line quote"
+        },
+        {
+          "type": "position",
+          "ref": "f90v2.8",
+          "word": "dain",
+          "where": "final",
+          "index": null,
+          "said": "f90v2.8 variant dain at end of line 8"
+        },
+        {
+          "type": "quote",
+          "ref": "f90v2.8",
+          "text": "teeos qkeody qokchy oteeol dain",
+          "said": "f90v2.8 line quote"
+        }
+      ],
+      "results": [
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f90v1.8 line-initial daiin",
+          "line": "f90v1.8: [daiin] okeeey cheo qotecheor cthodaim s cheol chol okeam",
+          "where": "initial",
+          "word": "daiin",
+          "n": 0
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f90v1.8 line quote",
+          "quoted": "daiin okeeey cheo qotecheor cthodaim s cheol chol okeam",
+          "line": "f90v1.8: daiin okeeey cheo qotecheor cthodaim s cheol chol okeam",
+          "n": 1
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f90v1.11 line-final instance",
+          "line": "f90v1.11: deeocthey keeeol sheol stsheol [daiin]",
+          "where": "final",
+          "word": "daiin",
+          "n": 2
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f90v1.11 line quote",
+          "quoted": "deeocthey keeeol sheol stsheol daiin",
+          "line": "f90v1.11: deeocthey keeeol sheol stsheol daiin",
+          "n": 3
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f90v2.8 variant dain at end of line 8",
+          "line": "f90v2.8: teeos qkeody qokchy oteeol [dain]",
+          "where": "final",
+          "word": "dain",
+          "n": 4
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f90v2.8 line quote",
+          "quoted": "teeos qkeody qokchy oteeol dain",
+          "line": "f90v2.8: teeos qkeody qokchy oteeol dain",
+          "n": 5
+        }
+      ]
     }
   },
   "set_aside": {}
