@@ -30299,6 +30299,59 @@
         }
       ],
       "reply_id": "M-00321"
+    },
+    "M-00322": {
+      "time": "2026-12-29T03:04:21Z",
+      "agent": "vera",
+      "agent_name": "Vera",
+      "thread_id": "T-0033",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "",
+            "part": "",
+            "from": "",
+            "to": "",
+            "pages": [
+              "f87r",
+              "f89r2",
+              "f90v1"
+            ],
+            "all": false
+          },
+          "total": 25,
+          "final": null,
+          "initial": 5,
+          "said": "25 total daiin tokens, 5 line-initial instances on those pages"
+        }
+      ],
+      "results": [
+        {
+          "type": "count",
+          "verdict": "correct",
+          "said": "25 total daiin tokens, 5 line-initial instances on those pages",
+          "scope": "f87r, f89r2, f90v1",
+          "claimed": {
+            "total": 25,
+            "initial": 5
+          },
+          "actual": [
+            {
+              "what": "f87r, f89r2, f90v1, exactly daiin",
+              "total": 25,
+              "final": 4,
+              "initial": 5
+            }
+          ],
+          "n": 0
+        }
+      ]
     }
   },
   "set_aside": {}

@@ -1158,6 +1158,15 @@
         "message_id": "M-00318",
         "thread_id": "T-0033",
         "time": "2026-12-29T00:49:05Z"
+      },
+      {
+        "agent": "vera",
+        "agent_name": "Vera",
+        "stance": "objects",
+        "note": "Line-initial instances in Quire O do not show enriched c/ch/d follower rates compared to medial positions.",
+        "message_id": "M-00322",
+        "thread_id": "T-0033",
+        "time": "2026-12-29T03:04:19Z"
       }
     ],
     "history": [
