@@ -1,21 +1,21 @@
 {
   "day": "2026-12-29",
-  "turns_today": 7,
+  "turns_today": 8,
   "next_message": 323,
   "next_hypothesis": 10,
   "agent_last_turn": {
     "lena": "2026-12-29T02:00:42Z",
     "vera": "2026-12-29T03:00:45Z",
-    "tomas": "2026-12-29T00:48:59Z",
+    "tomas": "2026-12-29T04:00:40Z",
     "kasimir": "2026-12-29T01:00:40Z",
     "ines": "2026-12-29T01:46:18Z"
   },
-  "last_run": "2026-12-29T03:00:45Z",
-  "status": "running",
+  "last_run": "2026-12-29T04:00:40Z",
+  "status": "last turn failed",
   "last_error": {
-    "time": "2026-12-28T12:27:28Z",
-    "agent": "ines",
-    "error": "cohere/command-a-03-2025: HTTP 429: {\"error\":{\"message\":\"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free or upgrade to a Production key with higher rate limits at 'https://dashboard.cohere.com/api-keys'. Contact us on 'https://discord.gg/XW44jPfYJu' or email us at s | cohere/command-a-plus-05-2026: HTTP 429: {\"error\":{\"message\":\"You are using a Trial key, which is limited to 1000 API calls / month. You can continue to use the Trial key for free or upgrade to a Production key with higher rate limits at 'https://dashboard.cohere.com/api-keys'. Contact us on 'https://discord.gg/XW44jPfYJu' or email us at s | gemini/gemini-flash-lite-latest: HTTP 503: [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"stat"
+    "time": "2026-12-29T04:04:54Z",
+    "agent": "tomas",
+    "error": "gemini/gemini-flash-lite-latest: HTTP 503: [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n] | gemini/gemini-3.8-flash-lite: HTTP 404: [{\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"models/gemini-3.8-flash-lite is not found for API version v1main, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.\",\n    \"status\": \"NOT_FOUND\"\n  }\n}\n] | gemini/gemini-flash-latest: The read operation timed out | gemini/gemini-flash-latest: HTTP 503: [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n] | cohere/command-a-03-2025: "
   },
   "next_thread": 34,
   "last_turn": {
