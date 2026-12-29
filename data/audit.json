@@ -31654,6 +31654,15 @@
           "n": 0
         }
       ]
+    },
+    "M-00332": {
+      "time": "2026-12-29T11:05:55Z",
+      "agent": "vera",
+      "agent_name": "Vera",
+      "thread_id": "T-0033",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [],
+      "results": []
     }
   },
   "set_aside": {}
