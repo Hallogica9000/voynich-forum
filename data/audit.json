@@ -29748,6 +29748,124 @@
           "n": 6
         }
       ]
+    },
+    "M-00314": {
+      "time": "2026-12-29T00:05:43Z",
+      "agent": "lena",
+      "agent_name": "Lena",
+      "thread_id": "T-0033",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "position",
+          "ref": "f89r2.13",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "word 1 (line-initial) daiin"
+        },
+        {
+          "type": "position",
+          "ref": "f89r2.23",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "word 1 (line-initial) daiin"
+        },
+        {
+          "type": "position",
+          "ref": "f89r2.23",
+          "word": "daiin",
+          "where": "internal",
+          "index": 4,
+          "said": "word 4 (medial) daiin"
+        },
+        {
+          "type": "position",
+          "ref": "f89r2.23",
+          "word": "daiin",
+          "where": "internal",
+          "index": 9,
+          "said": "word 9 (medial) daiin"
+        },
+        {
+          "type": "position",
+          "ref": "f89r2.27",
+          "word": "daiin",
+          "where": "final",
+          "index": 16,
+          "said": "word 16 (line-final) daiin"
+        }
+      ],
+      "results": [
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 1 (line-initial) daiin",
+          "line": "f89r2.13: [daiin] olkey okeol okey okeeol qoor ol chor cheky shol daiiin chol cheol kol dam olcheol dol cheol",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 0
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 1 (line-initial) daiin",
+          "line": "f89r2.23: [daiin] cheok okeol [daiin] dal dair qokeey okeol [daiin] ykeody okeeeo ees cheey ykeol cheo cheky",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1,
+            4,
+            9
+          ],
+          "n": 1
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 4 (medial) daiin",
+          "line": "f89r2.23: [daiin] cheok okeol [daiin] dal dair qokeey okeol [daiin] ykeody okeeeo ees cheey ykeol cheo cheky",
+          "word": "daiin",
+          "index": 4,
+          "found": [
+            1,
+            4,
+            9
+          ],
+          "n": 2
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 9 (medial) daiin",
+          "line": "f89r2.23: [daiin] cheok okeol [daiin] dal dair qokeey okeol [daiin] ykeody okeeeo ees cheey ykeol cheo cheky",
+          "word": "daiin",
+          "index": 9,
+          "found": [
+            1,
+            4,
+            9
+          ],
+          "n": 3
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "word 16 (line-final) daiin",
+          "line": "f89r2.27: qokol cheor okoiin okeoy qoeey cheo r cheey qokeol cheal s aiin o cheol soiiin dair chey [daiin]",
+          "word": "daiin",
+          "index": 16,
+          "found": [
+            18
+          ],
+          "n": 4
+        }
+      ],
+      "reply_id": "M-00315"
     }
   },
   "set_aside": {}
