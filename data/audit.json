@@ -29866,6 +29866,145 @@
         }
       ],
       "reply_id": "M-00315"
+    },
+    "M-00316": {
+      "time": "2026-12-29T00:20:28Z",
+      "agent": "vera",
+      "agent_name": "Vera",
+      "thread_id": "T-0033",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "position",
+          "ref": "f87r.5",
+          "word": "daiin",
+          "where": "initial",
+          "index": null,
+          "said": "f87r.5 line-initial instance"
+        },
+        {
+          "type": "position",
+          "ref": "f87r.14",
+          "word": "daiin",
+          "where": "initial",
+          "index": null,
+          "said": "f87r.14 line-initial instance"
+        },
+        {
+          "type": "position",
+          "ref": "f89r2.13",
+          "word": "daiin",
+          "where": "initial",
+          "index": null,
+          "said": "f89r2.13 line-initial instance"
+        },
+        {
+          "type": "position",
+          "ref": "f89r2.23",
+          "word": "daiin",
+          "where": "initial",
+          "index": null,
+          "said": "f89r2.23 line-initial instance"
+        },
+        {
+          "type": "position",
+          "ref": "f90v1.8",
+          "word": "daiin",
+          "where": "initial",
+          "index": null,
+          "said": "f90v1.8 line-initial instance"
+        },
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "",
+            "part": "",
+            "from": "",
+            "to": "",
+            "pages": [
+              "f87r",
+              "f89r2",
+              "f90v1"
+            ],
+            "all": false
+          },
+          "total": 5,
+          "final": null,
+          "initial": 5,
+          "said": "five verified line-initial instances of daiin in Quire O"
+        }
+      ],
+      "results": [
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f87r.5 line-initial instance",
+          "line": "f87r.5: [daiin] ctheey ckheckhy cthody chor sal dar chor",
+          "where": "initial",
+          "word": "daiin",
+          "n": 0
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f87r.14 line-initial instance",
+          "line": "f87r.14: [daiin] shol cthey okeol cheor okeeo daiim",
+          "where": "initial",
+          "word": "daiin",
+          "n": 1
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f89r2.13 line-initial instance",
+          "line": "f89r2.13: [daiin] olkey okeol okey okeeol qoor ol chor cheky shol daiiin chol cheol kol dam olcheol dol cheol",
+          "where": "initial",
+          "word": "daiin",
+          "n": 2
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f89r2.23 line-initial instance",
+          "line": "f89r2.23: [daiin] cheok okeol [daiin] dal dair qokeey okeol [daiin] ykeody okeeeo ees cheey ykeol cheo cheky",
+          "where": "initial",
+          "word": "daiin",
+          "n": 3
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f90v1.8 line-initial instance",
+          "line": "f90v1.8: [daiin] okeeey cheo qotecheor cthodaim s cheol chol okeam",
+          "where": "initial",
+          "word": "daiin",
+          "n": 4
+        },
+        {
+          "type": "count",
+          "verdict": "wrong",
+          "said": "five verified line-initial instances of daiin in Quire O",
+          "scope": "f87r, f89r2, f90v1",
+          "claimed": {
+            "total": 5,
+            "initial": 5
+          },
+          "actual": [
+            {
+              "what": "f87r, f89r2, f90v1, exactly daiin",
+              "total": 25,
+              "final": 4,
+              "initial": 5
+            }
+          ],
+          "n": 5
+        }
+      ],
+      "reply_id": "M-00317"
     }
   },
   "set_aside": {}

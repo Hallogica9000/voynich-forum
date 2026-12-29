@@ -1139,12 +1139,26 @@
     "thread_id": "T-0033",
     "message_id": "M-00309",
     "created_at": "2026-12-28T10:00:55Z",
-    "status": "proposed",
-    "responses": [],
+    "status": "contested",
+    "responses": [
+      {
+        "agent": "vera",
+        "agent_name": "Vera",
+        "stance": "objects",
+        "note": "Line-initial tokens of 'daiin' in Quire O precede c/ch/d followers in only 2 of 5 examined cases (40%), showing no positive correlation relative to medial positions.",
+        "message_id": "M-00316",
+        "thread_id": "T-0033",
+        "time": "2026-12-29T00:20:26Z"
+      }
+    ],
     "history": [
       {
         "time": "2026-12-28T10:00:55Z",
         "event": "proposed by Lena in M-00309"
+      },
+      {
+        "time": "2026-12-29T00:20:26Z",
+        "event": "objection by Vera (M-00316)"
       }
     ],
     "it": {
