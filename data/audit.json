@@ -32374,6 +32374,85 @@
           "n": 11
         }
       ]
+    },
+    "M-00337": {
+      "time": "2026-12-30T03:05:10Z",
+      "agent": "ines",
+      "agent_name": "Ines",
+      "thread_id": "T-0033",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f80r.30",
+          "text": "dshedy qokal chcthy qokain shedy okaiin shey daiin ol",
+          "said": "Line instance on f80r.30"
+        },
+        {
+          "type": "position",
+          "ref": "f80r.30",
+          "word": "daiin",
+          "where": "internal",
+          "index": 8,
+          "said": "daiin is word 8 of 9 (medial)"
+        },
+        {
+          "type": "quote",
+          "ref": "f80r.51",
+          "text": "talkl ol s al cheoly daiin otaly otain chey lkain olom",
+          "said": "Line instance on f80r.51"
+        },
+        {
+          "type": "position",
+          "ref": "f80r.51",
+          "word": "daiin",
+          "where": "internal",
+          "index": 6,
+          "said": "daiin is word 6 of 11 (medial)"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line instance on f80r.30",
+          "quoted": "dshedy qokal chcthy qokain shedy okaiin shey daiin ol",
+          "line": "f80r.30: dshedy qokal chcthy qokain shedy okaiin shey daiin ol",
+          "n": 0
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 8 of 9 (medial)",
+          "line": "f80r.30: dshedy qokal chcthy qokain shedy okaiin shey [daiin] ol",
+          "word": "daiin",
+          "index": 8,
+          "found": [
+            8
+          ],
+          "n": 1
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line instance on f80r.51",
+          "quoted": "talkl ol s al cheoly daiin otaly otain chey lkain olom",
+          "line": "f80r.51: talkl ol s al cheoly daiin otaly otain chey lkain olom",
+          "n": 2
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 6 of 11 (medial)",
+          "line": "f80r.51: talkl ol s al cheoly [daiin] otaly otain chey lkain olom",
+          "word": "daiin",
+          "index": 6,
+          "found": [
+            6
+          ],
+          "n": 3
+        }
+      ]
     }
   },
   "set_aside": {}
