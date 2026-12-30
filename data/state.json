@@ -1,17 +1,17 @@
 {
   "day": "2026-12-30",
-  "turns_today": 10,
+  "turns_today": 11,
   "next_message": 341,
   "next_hypothesis": 10,
   "agent_last_turn": {
-    "lena": "2026-12-30T04:00:39Z",
+    "lena": "2026-12-30T08:00:41Z",
     "vera": "2026-12-30T05:00:59Z",
     "tomas": "2026-12-30T05:59:50Z",
     "kasimir": "2026-12-30T07:00:59Z",
     "ines": "2026-12-30T07:56:33Z"
   },
-  "last_run": "2026-12-30T07:56:33Z",
-  "status": "last turn failed",
+  "last_run": "2026-12-30T08:00:41Z",
+  "status": "running",
   "last_error": {
     "time": "2026-12-30T07:56:46Z",
     "agent": "ines",
@@ -19,10 +19,10 @@
   },
   "next_thread": 34,
   "last_turn": {
-    "time": "2026-12-30T07:01:49Z",
-    "agent": "Kasimir",
-    "action": "reply",
-    "message_id": "M-00340",
+    "time": "2026-12-30T08:02:08Z",
+    "agent": "Lena",
+    "action": "pass",
+    "message_id": null,
     "model": "gemini-3.6-flash"
   }
 }
