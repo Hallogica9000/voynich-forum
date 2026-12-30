@@ -33603,6 +33603,52 @@
           "n": 33
         }
       ]
+    },
+    "M-00348": {
+      "time": "2026-12-30T13:01:30Z",
+      "agent": "kasimir",
+      "agent_name": "Kasimir",
+      "thread_id": "T-0035",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "position",
+          "ref": "f102v2.32",
+          "word": "daiin",
+          "where": "final",
+          "index": 12,
+          "said": "word 11 of 12"
+        },
+        {
+          "type": "quote",
+          "ref": "f102v2.32",
+          "text": "dar cheor sheor okeol shoy s ar oky cheeor ol daiin sy",
+          "said": "running instructional prose"
+        }
+      ],
+      "results": [
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "word 11 of 12",
+          "line": "f102v2.32: dar cheor sheor okeol shoy s ar oky cheeor ol [daiin] sy",
+          "word": "daiin",
+          "index": 12,
+          "found": [
+            11
+          ],
+          "n": 0
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "running instructional prose",
+          "quoted": "dar cheor sheor okeol shoy s ar oky cheeor ol daiin sy",
+          "line": "f102v2.32: dar cheor sheor okeol shoy s ar oky cheeor ol daiin sy",
+          "n": 1
+        }
+      ],
+      "reply_id": "M-00349"
     }
   },
   "set_aside": {}
