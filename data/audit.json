@@ -32158,6 +32158,222 @@
       "extractor": "gemini-flash-lite-latest",
       "claims": [],
       "results": []
+    },
+    "M-00336": {
+      "time": "2026-12-30T03:03:34Z",
+      "agent": "kasimir",
+      "agent_name": "Kasimir",
+      "thread_id": "T-0033",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f99r.18",
+          "text": "qokeor chol ykol cheey chody ckhol daiin okeoly daiin ckhy",
+          "said": "f99r.18 line text"
+        },
+        {
+          "type": "position",
+          "ref": "f99r.18",
+          "word": "daiin",
+          "where": "internal",
+          "index": 9,
+          "said": "second daiin is word 9 of 10"
+        },
+        {
+          "type": "quote",
+          "ref": "f101r.2",
+          "text": "dol chokeey chkey cthey okal chol kol okeey r or ol okolol olchey qokchor okey qokeol kor shey teol or aiin chol daiin",
+          "said": "f101r.2 line text"
+        },
+        {
+          "type": "position",
+          "ref": "f101r.2",
+          "word": "daiin",
+          "where": "final",
+          "index": 23,
+          "said": "daiin is word 23 of 23"
+        },
+        {
+          "type": "quote",
+          "ref": "f101r.5",
+          "text": "daiin ctheol cheol okor or aiin cheol cho keeo dchey okol okeol dor chol chy r aiin oteol oraiin olchey oteeod sheol okeol chosaiin sheom",
+          "said": "f101r.5 line text"
+        },
+        {
+          "type": "position",
+          "ref": "f101r.5",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "daiin is word 1 of 22"
+        },
+        {
+          "type": "quote",
+          "ref": "f102r2.4",
+          "text": "daiin ckheeol ol dor okol cheodor sor airam",
+          "said": "f102r2.4 line text"
+        },
+        {
+          "type": "position",
+          "ref": "f102r2.4",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "daiin is word 1 of 8"
+        },
+        {
+          "type": "quote",
+          "ref": "f102r2.6",
+          "text": "daiin okody qokeody okeol dor chckhy oteod sossy",
+          "said": "f102r2.6 line text"
+        },
+        {
+          "type": "position",
+          "ref": "f102r2.6",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "daiin is word 1 of 8"
+        },
+        {
+          "type": "quote",
+          "ref": "f102r2.18",
+          "text": "okol shey qockhey dol shey dol sheey qokol daiin oky oky",
+          "said": "f102r2.18 line text"
+        },
+        {
+          "type": "position",
+          "ref": "f102r2.18",
+          "word": "daiin",
+          "where": "internal",
+          "index": 9,
+          "said": "daiin is word 9 of 11"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f99r.18 line text",
+          "quoted": "qokeor chol ykol cheey chody ckhol daiin okeoly daiin ckhy",
+          "line": "f99r.18: qokeor chol ykol cheey chody ckhol daiin okeoly daiin ckhy",
+          "n": 0
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "second daiin is word 9 of 10",
+          "line": "f99r.18: qokeor chol ykol cheey chody ckhol [daiin] okeoly [daiin] ckhy",
+          "word": "daiin",
+          "index": 9,
+          "found": [
+            7,
+            9
+          ],
+          "n": 1
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f101r.2 line text",
+          "quoted": "dol chokeey chkey cthey okal chol kol okeey r or ol okolol olchey qokchor okey qokeol kor shey teol or aiin chol daiin",
+          "line": "f101r.2: dol chokeey chkey cthey okal chol kol okeey r or ol okolol olchey qokchor okey qokeol kor shey teol or aiin chol daiin",
+          "n": 2
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 23 of 23",
+          "line": "f101r.2: dol chokeey chkey cthey okal chol kol okeey r or ol okolol olchey qokchor okey qokeol kor shey teol or aiin chol [daiin]",
+          "word": "daiin",
+          "index": 23,
+          "found": [
+            23
+          ],
+          "n": 3
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f101r.5 line text",
+          "quoted": "daiin ctheol cheol okor or aiin cheol cho keeo dchey okol okeol dor chol chy r aiin oteol oraiin olchey oteeod sheol okeol chosaiin sheom",
+          "line": "f101r.5: daiin ctheol cheol okor or aiin cheol cho keeo dchey okol okeol dor chol chy r aiin oteol oraiin olchey oteeod sheol okeol chosaiin sheom",
+          "n": 4
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 1 of 22",
+          "line": "f101r.5: [daiin] ctheol cheol okor or aiin cheol cho keeo dchey okol okeol dor chol chy r aiin oteol oraiin olchey oteeod sheol okeol chosaiin sheom",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 5
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f102r2.4 line text",
+          "quoted": "daiin ckheeol ol dor okol cheodor sor airam",
+          "line": "f102r2.4: daiin ckheeol ol dor okol cheodor sor airam",
+          "n": 6
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 1 of 8",
+          "line": "f102r2.4: [daiin] ckheeol ol dor okol cheodor sor airam",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 7
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f102r2.6 line text",
+          "quoted": "daiin okody qokeody okeol dor chckhy oteod sossy",
+          "line": "f102r2.6: daiin okody qokeody okeol dor chckhy oteod sossy",
+          "n": 8
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 1 of 8",
+          "line": "f102r2.6: [daiin] okody qokeody okeol dor chckhy oteod sossy",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 9
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f102r2.18 line text",
+          "quoted": "okol shey qockhey dol shey dol sheey qokol daiin oky oky",
+          "line": "f102r2.18: okol shey qockhey dol shey dol sheey qokol daiin oky oky",
+          "n": 10
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 9 of 11",
+          "line": "f102r2.18: okol shey qockhey dol shey dol sheey qokol [daiin] oky oky",
+          "word": "daiin",
+          "index": 9,
+          "found": [
+            9
+          ],
+          "n": 11
+        }
+      ]
     }
   },
   "set_aside": {}
