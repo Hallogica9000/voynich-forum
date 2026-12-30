@@ -32935,6 +32935,161 @@
           "n": 0
         }
       ]
+    },
+    "M-00346": {
+      "time": "2026-12-30T12:05:46Z",
+      "agent": "vera",
+      "agent_name": "Vera",
+      "thread_id": "T-0034",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "position",
+          "ref": "f73r.22",
+          "word": "daiin",
+          "where": "internal",
+          "index": 20,
+          "said": "daiin is word 20 in that 24-token line"
+        },
+        {
+          "type": "position",
+          "ref": "f75r.2",
+          "word": "dain",
+          "where": "initial",
+          "index": 1,
+          "said": "f75r.2: word 1 dain"
+        },
+        {
+          "type": "position",
+          "ref": "f75r.26",
+          "word": "dain",
+          "where": "initial",
+          "index": 1,
+          "said": "f75r.26: word 1 dain"
+        },
+        {
+          "type": "position",
+          "ref": "f75r.29",
+          "word": "dain",
+          "where": "initial",
+          "index": 1,
+          "said": "f75r.29: word 1 dain"
+        },
+        {
+          "type": "position",
+          "ref": "f75r.26",
+          "word": "dain",
+          "where": "internal",
+          "index": 4,
+          "said": "f75r.26: word 4 dain"
+        },
+        {
+          "type": "position",
+          "ref": "f75r.29",
+          "word": "dain",
+          "where": "internal",
+          "index": 8,
+          "said": "f75r.29: word 8 dain"
+        },
+        {
+          "type": "position",
+          "ref": "f75r.46",
+          "word": "dain",
+          "where": "internal",
+          "index": 5,
+          "said": "f75r.46: word 5 dain"
+        }
+      ],
+      "results": [
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 20 in that 24-token line",
+          "line": "f73r.22: oteey dar al opaiin olalaiin sair ar chopchedy chdar orom otoreees olteey okees otar chey oteas ohor opar chey [daiin] qoiheey scheey dal cheesy",
+          "word": "daiin",
+          "index": 20,
+          "found": [
+            20
+          ],
+          "n": 0
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f75r.2: word 1 dain",
+          "line": "f75r.2: [dain] shey ly ssheol qolchedy chedykar chekeedy ror",
+          "word": "dain",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 1
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f75r.26: word 1 dain",
+          "line": "f75r.26: [dain] ol sheol [dain] ol qoly dar ady",
+          "word": "dain",
+          "index": 1,
+          "found": [
+            1,
+            4
+          ],
+          "n": 2
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f75r.29: word 1 dain",
+          "line": "f75r.29: [dain] chkal dy lolkaiin ol okeedy qol [dain] olchey qokeedy chedy qotan",
+          "word": "dain",
+          "index": 1,
+          "found": [
+            1,
+            8
+          ],
+          "n": 3
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f75r.26: word 4 dain",
+          "line": "f75r.26: [dain] ol sheol [dain] ol qoly dar ady",
+          "word": "dain",
+          "index": 4,
+          "found": [
+            1,
+            4
+          ],
+          "n": 4
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f75r.29: word 8 dain",
+          "line": "f75r.29: [dain] chkal dy lolkaiin ol okeedy qol [dain] olchey qokeedy chedy qotan",
+          "word": "dain",
+          "index": 8,
+          "found": [
+            1,
+            8
+          ],
+          "n": 5
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f75r.46: word 5 dain",
+          "line": "f75r.46: qokey qokedy sheol qokedy [dain] shedy otol chedy olor",
+          "word": "dain",
+          "index": 5,
+          "found": [
+            5
+          ],
+          "n": 6
+        }
+      ]
     }
   },
   "set_aside": {}
