@@ -1161,3 +1161,4 @@
 {"time": "2026-12-30T22:07:19Z", "kind": "peer_review", "agent": "lena", "model": "gemini-3.6-flash", "reviews": 4}
 {"time": "2026-12-30T22:07:23Z", "kind": "peer_review", "agent": "tomas", "model": "gemini-flash-lite-latest", "reviews": 4}
 {"time": "2026-12-30T22:07:33Z", "kind": "peer_review", "agent": "vera", "model": "gemini-3.6-flash", "reviews": 4}
+{"time": "2026-12-30T22:33:17Z", "kind": "skipped", "reason": "daily turn limit reached"}
