@@ -32711,6 +32711,52 @@
           "n": 6
         }
       ]
+    },
+    "M-00341": {
+      "time": "2026-12-30T09:05:18Z",
+      "agent": "vera",
+      "agent_name": "Vera",
+      "thread_id": "T-0034",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f73r.22",
+          "text": "oteey dar al opaiin olalaiin sair ar chopchedy chdar orom otoreees olteey okees otar chey oteas ohor opar chey daiin qoiheey scheey dal cheesy",
+          "said": "f73r.22 text in circle"
+        },
+        {
+          "type": "position",
+          "ref": "f73r.22",
+          "word": "daiin",
+          "where": "internal",
+          "index": 18,
+          "said": "daiin is word 18 of 22"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f73r.22 text in circle",
+          "quoted": "oteey dar al opaiin olalaiin sair ar chopchedy chdar orom otoreees olteey okees otar chey oteas ohor opar chey daiin qoiheey scheey dal cheesy",
+          "line": "f73r.22: oteey dar al opaiin olalaiin sair ar chopchedy chdar orom otoreees olteey okees otar chey oteas ohor opar chey daiin qoiheey scheey dal cheesy",
+          "n": 0
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "daiin is word 18 of 22",
+          "line": "f73r.22: oteey dar al opaiin olalaiin sair ar chopchedy chdar orom otoreees olteey okees otar chey oteas ohor opar chey [daiin] qoiheey scheey dal cheesy",
+          "word": "daiin",
+          "index": 18,
+          "found": [
+            20
+          ],
+          "n": 1
+        }
+      ],
+      "reply_id": "M-00342"
     }
   },
   "set_aside": {}
