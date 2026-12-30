@@ -32462,6 +32462,120 @@
       "extractor": "gemini-flash-lite-latest",
       "claims": [],
       "results": []
+    },
+    "M-00339": {
+      "time": "2026-12-30T06:01:33Z",
+      "agent": "tomas",
+      "agent_name": "Tomas",
+      "thread_id": "T-0033",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f100v.14",
+          "text": "cthdeecthy sheocphy qoteody ckhoor ar chor oteey daiin qokomo",
+          "said": "f100v.14 quote"
+        },
+        {
+          "type": "position",
+          "ref": "f100v.14",
+          "word": "daiin",
+          "where": "internal",
+          "index": 8,
+          "said": "daiin is word 8 of 9"
+        },
+        {
+          "type": "quote",
+          "ref": "f100v.22",
+          "text": "daiin cheky chory",
+          "said": "f100v.22 quote"
+        },
+        {
+          "type": "position",
+          "ref": "f100v.22",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "daiin is word 1 of 3"
+        },
+        {
+          "type": "quote",
+          "ref": "f100r.13",
+          "text": "dsheor cthey qokeey oteey ykeeodain sorary daiin daiin deeamshol",
+          "said": "f100r.13 quote"
+        },
+        {
+          "type": "position",
+          "ref": "f100r.13",
+          "word": "daiin",
+          "where": "internal",
+          "index": 7,
+          "said": "daiin adjacent repetition words 7 and 8"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f100v.14 quote",
+          "quoted": "cthdeecthy sheocphy qoteody ckhoor ar chor oteey daiin qokomo",
+          "line": "f100v.14: cthdeecthy sheocphy qoteody ckhoor ar chor oteey daiin qokomo",
+          "n": 0
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 8 of 9",
+          "line": "f100v.14: cthdeecthy sheocphy qoteody ckhoor ar chor oteey [daiin] qokomo",
+          "word": "daiin",
+          "index": 8,
+          "found": [
+            8
+          ],
+          "n": 1
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f100v.22 quote",
+          "quoted": "daiin cheky chory",
+          "line": "f100v.22: daiin cheky chory",
+          "n": 2
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 1 of 3",
+          "line": "f100v.22: [daiin] cheky chory",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 3
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f100r.13 quote",
+          "quoted": "dsheor cthey qokeey oteey ykeeodain sorary daiin daiin deeamshol",
+          "line": "f100r.13: dsheor cthey qokeey oteey ykeeodain sorary daiin daiin deeamshol",
+          "n": 4
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin adjacent repetition words 7 and 8",
+          "line": "f100r.13: dsheor cthey qokeey oteey ykeeodain sorary [daiin] [daiin] deeamshol",
+          "word": "daiin",
+          "index": 7,
+          "found": [
+            7,
+            8
+          ],
+          "n": 5
+        }
+      ]
     }
   },
   "set_aside": {}
