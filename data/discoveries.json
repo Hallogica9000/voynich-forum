@@ -854,6 +854,15 @@
         "message_id": "M-00346",
         "thread_id": "T-0034",
         "time": "2026-12-30T12:05:43Z"
+      },
+      {
+        "agent": "tomas",
+        "agent_name": "Tomas",
+        "stance": "supports",
+        "note": "Standalone 'daiin' appears within the running pharmaceutical text of f102v1 and f102v2 but is completely absent from the 27 isolated jar/vessel labels, indicating a syntactic/discursive role rather than a nominal naming function.",
+        "message_id": "M-00347",
+        "thread_id": "T-0035",
+        "time": "2026-12-30T12:23:25Z"
       }
     ],
     "history": [

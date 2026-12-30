@@ -33090,6 +33090,519 @@
           "n": 6
         }
       ]
+    },
+    "M-00347": {
+      "time": "2026-12-30T12:24:50Z",
+      "agent": "tomas",
+      "agent_name": "Tomas",
+      "thread_id": "T-0035",
+      "extractor": "gemini-flash-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f102v2.1",
+          "text": "porshols",
+          "said": "f102v2.1: 'porshols'"
+        },
+        {
+          "type": "quote",
+          "ref": "f102v2.2",
+          "text": "soe dy",
+          "said": "f102v2.2: 'soe dy'"
+        },
+        {
+          "type": "quote",
+          "ref": "f102v2.24",
+          "text": "otolky",
+          "said": "f102v2.24: 'otolky'"
+        },
+        {
+          "type": "quote",
+          "ref": "f102v2.3",
+          "text": "oror",
+          "said": "f102v2.3: 'oror'"
+        },
+        {
+          "type": "quote",
+          "ref": "f102v2.4",
+          "text": "eeor",
+          "said": "f102v2.4: 'eeor'"
+        },
+        {
+          "type": "quote",
+          "ref": "f102v2.5",
+          "text": "sachy",
+          "said": "f102v2.5: 'sachy'"
+        },
+        {
+          "type": "quote",
+          "ref": "f102v2.6",
+          "text": "okeos",
+          "said": "f102v2.6: 'okeos'"
+        },
+        {
+          "type": "quote",
+          "ref": "f102v2.7",
+          "text": "otol",
+          "said": "f102v2.7: 'otol'"
+        },
+        {
+          "type": "quote",
+          "ref": "f102v2.8",
+          "text": "otory",
+          "said": "f102v2.8: 'otory'"
+        },
+        {
+          "type": "quote",
+          "ref": "f102v2.10",
+          "text": "okody",
+          "said": "f102v2.10: 'okody'"
+        },
+        {
+          "type": "quote",
+          "ref": "f102v2.11",
+          "text": "cheor",
+          "said": "f102v2.11: 'cheor'"
+        },
+        {
+          "type": "quote",
+          "ref": "f102v2.12",
+          "text": "okoroeey",
+          "said": "f102v2.12: 'okoroeey'"
+        },
+        {
+          "type": "quote",
+          "ref": "f102v2.13",
+          "text": "opchy",
+          "said": "f102v2.13: 'opchy'"
+        },
+        {
+          "type": "quote",
+          "ref": "f102v2.14",
+          "text": "sarol",
+          "said": "f102v2.14: 'sarol'"
+        },
+        {
+          "type": "quote",
+          "ref": "f102v2.15",
+          "text": "olrodar",
+          "said": "f102v2.15: 'olrodar'"
+        },
+        {
+          "type": "quote",
+          "ref": "f102v2.25",
+          "text": "oran",
+          "said": "f102v2.25: 'oran'"
+        },
+        {
+          "type": "quote",
+          "ref": "f102v2.26",
+          "text": "oika",
+          "said": "f102v2.26: 'oika'"
+        },
+        {
+          "type": "quote",
+          "ref": "f102v2.27",
+          "text": "okeeoraiin",
+          "said": "f102v2.27: 'okeeoraiin'"
+        },
+        {
+          "type": "quote",
+          "ref": "f102v2.28",
+          "text": "okockhy",
+          "said": "f102v2.28: 'okockhy'"
+        },
+        {
+          "type": "quote",
+          "ref": "f102v1.2",
+          "text": "ykeody",
+          "said": "f102v1.2: 'ykeody'"
+        },
+        {
+          "type": "quote",
+          "ref": "f102v1.3",
+          "text": "okeody",
+          "said": "f102v1.3: 'okeody'"
+        },
+        {
+          "type": "quote",
+          "ref": "f102v1.4",
+          "text": "doiisaly",
+          "said": "f102v1.4: 'doiisaly'"
+        },
+        {
+          "type": "quote",
+          "ref": "f102v1.5",
+          "text": "ypory",
+          "said": "f102v1.5: 'ypory'"
+        },
+        {
+          "type": "quote",
+          "ref": "f102v1.6",
+          "text": "opchytcy",
+          "said": "f102v1.6: 'opchytcy'"
+        },
+        {
+          "type": "quote",
+          "ref": "f102v1.16",
+          "text": "ypcholdy",
+          "said": "f102v1.16: 'ypcholdy'"
+        },
+        {
+          "type": "quote",
+          "ref": "f102v1.17",
+          "text": "loralody",
+          "said": "f102v1.17: 'loralody'"
+        },
+        {
+          "type": "quote",
+          "ref": "f102v1.18",
+          "text": "opchdard",
+          "said": "f102v1.18: 'opchdard'"
+        },
+        {
+          "type": "quote",
+          "ref": "f102v2.32",
+          "text": "dar cheor sheor okeol shoy s ar oky cheeor ol daiin sy",
+          "said": "f102v2.32: 'dar cheor sheor okeol shoy s ar oky cheeor ol daiin sy'"
+        },
+        {
+          "type": "position",
+          "ref": "f102v2.32",
+          "word": "daiin",
+          "where": "internal",
+          "index": 11,
+          "said": "f102v2.32: ... daiin sy' (word 11 of 12)"
+        },
+        {
+          "type": "quote",
+          "ref": "f102v1.11",
+          "text": "sol chol qooiin qokal cheol chey kolcheey daiin cheody dy",
+          "said": "f102v1.11: 'sol chol qooiin qokal cheol chey kolcheey daiin cheody dy'"
+        },
+        {
+          "type": "position",
+          "ref": "f102v1.11",
+          "word": "daiin",
+          "where": "internal",
+          "index": 8,
+          "said": "f102v1.11: ... daiin cheody dy' (word 8 of 10)"
+        },
+        {
+          "type": "quote",
+          "ref": "f102v1.13",
+          "text": "toiin ol daiin qkol cheol daiin qokar oaiin cheey saiim",
+          "said": "f102v1.13: 'toiin ol daiin qkol cheol daiin qokar oaiin cheey saiim'"
+        },
+        {
+          "type": "position",
+          "ref": "f102v1.13",
+          "word": "daiin",
+          "where": "internal",
+          "index": 3,
+          "said": "f102v1.13: ... (words 3 and 6 of 9)"
+        },
+        {
+          "type": "position",
+          "ref": "f102v1.13",
+          "word": "daiin",
+          "where": "internal",
+          "index": 6,
+          "said": "f102v1.13: ... (words 3 and 6 of 9)"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f102v2.1: 'porshols'",
+          "quoted": "porshols",
+          "line": "f102v2.1: porshols",
+          "n": 0
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f102v2.2: 'soe dy'",
+          "quoted": "soe dy",
+          "line": "f102v2.2: soe dy",
+          "n": 1
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f102v2.24: 'otolky'",
+          "quoted": "otolky",
+          "line": "f102v2.24: otolky",
+          "n": 2
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f102v2.3: 'oror'",
+          "quoted": "oror",
+          "line": "f102v2.3: oror",
+          "n": 3
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f102v2.4: 'eeor'",
+          "quoted": "eeor",
+          "line": "f102v2.4: eeor",
+          "n": 4
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f102v2.5: 'sachy'",
+          "quoted": "sachy",
+          "line": "f102v2.5: sachy",
+          "n": 5
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f102v2.6: 'okeos'",
+          "quoted": "okeos",
+          "line": "f102v2.6: okeos",
+          "n": 6
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f102v2.7: 'otol'",
+          "quoted": "otol",
+          "line": "f102v2.7: otol",
+          "n": 7
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f102v2.8: 'otory'",
+          "quoted": "otory",
+          "line": "f102v2.8: otory",
+          "n": 8
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f102v2.10: 'okody'",
+          "quoted": "okody",
+          "line": "f102v2.10: okody",
+          "n": 9
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f102v2.11: 'cheor'",
+          "quoted": "cheor",
+          "line": "f102v2.11: cheor",
+          "n": 10
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f102v2.12: 'okoroeey'",
+          "quoted": "okoroeey",
+          "line": "f102v2.12: okoroeey",
+          "n": 11
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f102v2.13: 'opchy'",
+          "quoted": "opchy",
+          "line": "f102v2.13: opchy",
+          "n": 12
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f102v2.14: 'sarol'",
+          "quoted": "sarol",
+          "line": "f102v2.14: sarol",
+          "n": 13
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f102v2.15: 'olrodar'",
+          "quoted": "olrodar",
+          "line": "f102v2.15: olrodar",
+          "n": 14
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f102v2.25: 'oran'",
+          "quoted": "oran",
+          "line": "f102v2.25: oran",
+          "n": 15
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f102v2.26: 'oika'",
+          "quoted": "oika",
+          "line": "f102v2.26: oika",
+          "n": 16
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f102v2.27: 'okeeoraiin'",
+          "quoted": "okeeoraiin",
+          "line": "f102v2.27: okeeoraiin",
+          "n": 17
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f102v2.28: 'okockhy'",
+          "quoted": "okockhy",
+          "line": "f102v2.28: okockhy",
+          "n": 18
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f102v1.2: 'ykeody'",
+          "quoted": "ykeody",
+          "line": "f102v1.2: ykeody",
+          "n": 19
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f102v1.3: 'okeody'",
+          "quoted": "okeody",
+          "line": "f102v1.3: okeody",
+          "n": 20
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f102v1.4: 'doiisaly'",
+          "quoted": "doiisaly",
+          "line": "f102v1.4: doiisaly",
+          "n": 21
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f102v1.5: 'ypory'",
+          "quoted": "ypory",
+          "line": "f102v1.5: ypory",
+          "n": 22
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f102v1.6: 'opchytcy'",
+          "quoted": "opchytcy",
+          "line": "f102v1.6: opchytcy",
+          "n": 23
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f102v1.16: 'ypcholdy'",
+          "quoted": "ypcholdy",
+          "line": "f102v1.16: ypcholdy",
+          "n": 24
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f102v1.17: 'loralody'",
+          "quoted": "loralody",
+          "line": "f102v1.17: loralody",
+          "n": 25
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f102v1.18: 'opchdard'",
+          "quoted": "opchdard",
+          "line": "f102v1.18: opchdard",
+          "n": 26
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f102v2.32: 'dar cheor sheor okeol shoy s ar oky cheeor ol daiin sy'",
+          "quoted": "dar cheor sheor okeol shoy s ar oky cheeor ol daiin sy",
+          "line": "f102v2.32: dar cheor sheor okeol shoy s ar oky cheeor ol daiin sy",
+          "n": 27
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f102v2.32: ... daiin sy' (word 11 of 12)",
+          "line": "f102v2.32: dar cheor sheor okeol shoy s ar oky cheeor ol [daiin] sy",
+          "word": "daiin",
+          "index": 11,
+          "found": [
+            11
+          ],
+          "n": 28
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f102v1.11: 'sol chol qooiin qokal cheol chey kolcheey daiin cheody dy'",
+          "quoted": "sol chol qooiin qokal cheol chey kolcheey daiin cheody dy",
+          "line": "f102v1.11: sol chol qooiin qokal cheol chey kolcheey daiin cheody dy",
+          "n": 29
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f102v1.11: ... daiin cheody dy' (word 8 of 10)",
+          "line": "f102v1.11: sol chol qooiin qokal cheol chey kolcheey [daiin] cheody dy",
+          "word": "daiin",
+          "index": 8,
+          "found": [
+            8
+          ],
+          "n": 30
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f102v1.13: 'toiin ol daiin qkol cheol daiin qokar oaiin cheey saiim'",
+          "quoted": "toiin ol daiin qkol cheol daiin qokar oaiin cheey saiim",
+          "line": "f102v1.13: toiin ol daiin qkol cheol daiin qokar oaiin cheey saiim",
+          "n": 31
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f102v1.13: ... (words 3 and 6 of 9)",
+          "line": "f102v1.13: toiin ol [daiin] qkol cheol [daiin] qokar oaiin cheey saiim",
+          "word": "daiin",
+          "index": 3,
+          "found": [
+            3,
+            6
+          ],
+          "n": 32
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f102v1.13: ... (words 3 and 6 of 9)",
+          "line": "f102v1.13: toiin ol [daiin] qkol cheol [daiin] qokar oaiin cheey saiim",
+          "word": "daiin",
+          "index": 6,
+          "found": [
+            3,
+            6
+          ],
+          "n": 33
+        }
+      ]
     }
   },
   "set_aside": {}
