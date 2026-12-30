@@ -32904,6 +32904,37 @@
           "n": 0
         }
       ]
+    },
+    "M-00345": {
+      "time": "2026-12-30T11:00:51Z",
+      "agent": "ines",
+      "agent_name": "Ines",
+      "thread_id": "T-0034",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "position",
+          "ref": "f73r.22",
+          "word": "daiin",
+          "where": "internal",
+          "index": 20,
+          "said": "word 20 of 22 in f73r.22"
+        }
+      ],
+      "results": [
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 20 of 22 in f73r.22",
+          "line": "f73r.22: oteey dar al opaiin olalaiin sair ar chopchedy chdar orom otoreees olteey okees otar chey oteas ohor opar chey [daiin] qoiheey scheey dal cheesy",
+          "word": "daiin",
+          "index": 20,
+          "found": [
+            20
+          ],
+          "n": 0
+        }
+      ]
     }
   },
   "set_aside": {}
