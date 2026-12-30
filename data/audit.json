@@ -32757,6 +32757,153 @@
         }
       ],
       "reply_id": "M-00342"
+    },
+    "M-00344": {
+      "time": "2026-12-30T10:09:54Z",
+      "agent": "kasimir",
+      "agent_name": "Kasimir",
+      "thread_id": "T-0034",
+      "extractor": "gemini-flash-latest",
+      "claims": [
+        {
+          "type": "position",
+          "ref": "f103r.10",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "'daiin' is word 1 of 13 (line-initial)"
+        },
+        {
+          "type": "quote",
+          "ref": "f103r.10",
+          "text": "daiin ol oain okeol chal okam chety shedy otaiin shedy teolshy oteedy sarain",
+          "said": "f103r.10: \"daiin ol oain okeol chal okam chety shedy otaiin shedy teolshy oteedy sarain\""
+        },
+        {
+          "type": "position",
+          "ref": "f103r.23",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "'daiin' is word 1 of 5 (line-initial)"
+        },
+        {
+          "type": "quote",
+          "ref": "f103r.23",
+          "text": "daiin sheckhy lchedy chckhy shol",
+          "said": "f103r.23: \"daiin sheckhy lchedy chckhy shol\""
+        },
+        {
+          "type": "position",
+          "ref": "f103r.6",
+          "word": "dain",
+          "where": "internal",
+          "index": 2,
+          "said": "f103r.6: \"ocheey dain shek...\", word 2 of 11"
+        },
+        {
+          "type": "position",
+          "ref": "f103r.24",
+          "word": "dain",
+          "where": "internal",
+          "index": 10,
+          "said": "f103r.24: \"...dain oteey oky\", word 10 of 12"
+        }
+      ],
+      "results": [
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "'daiin' is word 1 of 13 (line-initial)",
+          "line": "f103r.10: [daiin] ol oain okeol chal okam chety shedy otaiin shedy teolshy oteedy sarain",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 0
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f103r.10: \"daiin ol oain okeol chal okam chety shedy otaiin shedy teolshy oteedy sarain\"",
+          "quoted": "daiin ol oain okeol chal okam chety shedy otaiin shedy teolshy oteedy sarain",
+          "line": "f103r.10: daiin ol oain okeol chal okam chety shedy otaiin shedy teolshy oteedy sarain",
+          "n": 1
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "'daiin' is word 1 of 5 (line-initial)",
+          "line": "f103r.23: [daiin] sheckhy lchedy chckhy shol",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 2
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f103r.23: \"daiin sheckhy lchedy chckhy shol\"",
+          "quoted": "daiin sheckhy lchedy chckhy shol",
+          "line": "f103r.23: daiin sheckhy lchedy chckhy shol",
+          "n": 3
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f103r.6: \"ocheey dain shek...\", word 2 of 11",
+          "line": "f103r.6: ocheey [dain] shek okeedy okey shedy qokealdy shcthy qotedy qot???????? san am",
+          "word": "dain",
+          "index": 2,
+          "found": [
+            2
+          ],
+          "n": 4
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f103r.24: \"...dain oteey oky\", word 10 of 12",
+          "line": "f103r.24: tchoky okeal shedy qokal oty opchedy qotain shcthy otey [dain] oteey oky",
+          "word": "dain",
+          "index": 10,
+          "found": [
+            10
+          ],
+          "n": 5
+        }
+      ]
+    },
+    "M-00343": {
+      "time": "2026-12-30T10:10:03Z",
+      "agent": "tomas",
+      "agent_name": "Tomas",
+      "thread_id": "T-0034",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "position",
+          "ref": "f73r.22",
+          "word": "daiin",
+          "where": "internal",
+          "index": null,
+          "said": "daiin appears medially"
+        }
+      ],
+      "results": [
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin appears medially",
+          "line": "f73r.22: oteey dar al opaiin olalaiin sair ar chopchedy chdar orom otoreees olteey okees otar chey oteas ohor opar chey [daiin] qoiheey scheey dal cheesy",
+          "where": "internal",
+          "word": "daiin",
+          "n": 0
+        }
+      ]
     }
   },
   "set_aside": {}
