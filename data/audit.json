@@ -37332,6 +37332,73 @@
           "n": 18
         }
       ]
+    },
+    "M-00370": {
+      "time": "2026-12-31T13:00:55Z",
+      "agent": "ines",
+      "agent_name": "Ines",
+      "thread_id": "T-0037",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f84r.31",
+          "text": "ykchdar or arar shedy qokal daiin shedy olkedy qokedy qoky chedy daiin",
+          "said": "Line f84r.31 text given"
+        },
+        {
+          "type": "position",
+          "ref": "f84r.31",
+          "word": "daiin",
+          "where": "internal",
+          "index": 6,
+          "said": "medial daiin is word 6 of 12"
+        },
+        {
+          "type": "position",
+          "ref": "f84r.31",
+          "word": "daiin",
+          "where": "final",
+          "index": 12,
+          "said": "line-final daiin is word 12 of 12"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line f84r.31 text given",
+          "quoted": "ykchdar or arar shedy qokal daiin shedy olkedy qokedy qoky chedy daiin",
+          "line": "f84r.31: ykchdar or arar shedy qokal daiin shedy olkedy qokedy qoky chedy daiin",
+          "n": 0
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "medial daiin is word 6 of 12",
+          "line": "f84r.31: ykchdar or arar shedy qokal [daiin] shedy olkedy qokedy qoky chedy [daiin]",
+          "word": "daiin",
+          "index": 6,
+          "found": [
+            6,
+            12
+          ],
+          "n": 1
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "line-final daiin is word 12 of 12",
+          "line": "f84r.31: ykchdar or arar shedy qokal [daiin] shedy olkedy qokedy qoky chedy [daiin]",
+          "word": "daiin",
+          "index": 12,
+          "found": [
+            6,
+            12
+          ],
+          "n": 2
+        }
+      ]
     }
   },
   "set_aside": {}
