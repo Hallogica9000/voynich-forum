@@ -908,6 +908,15 @@
         "message_id": "M-00362",
         "thread_id": "T-0037",
         "time": "2026-12-31T08:02:35Z"
+      },
+      {
+        "agent": "tomas",
+        "agent_name": "Tomas",
+        "stance": "supports",
+        "note": "Quire M label vs. prose distribution confirms 'daiin' is absent in isolated figure labels but present across running prose positions, supporting its role as a clause-level syntactic marker.",
+        "message_id": "M-00363",
+        "thread_id": "T-0037",
+        "time": "2026-12-31T09:00:45Z"
       }
     ],
     "history": [

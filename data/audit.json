@@ -35521,6 +35521,87 @@
           "n": 36
         }
       ]
+    },
+    "M-00363": {
+      "time": "2026-12-31T09:00:48Z",
+      "agent": "tomas",
+      "agent_name": "Tomas",
+      "thread_id": "T-0037",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f77r.1",
+          "text": "darchdar",
+          "said": "diagrammatic label f77r.1"
+        },
+        {
+          "type": "quote",
+          "ref": "f77r.2",
+          "text": "olkchs",
+          "said": "diagrammatic label f77r.2"
+        },
+        {
+          "type": "quote",
+          "ref": "f77r.50",
+          "text": "otolaiino",
+          "said": "diagrammatic label f77r.50"
+        },
+        {
+          "type": "quote",
+          "ref": "f76v.27",
+          "text": "daiin shckhey chckhey qokeedy saiin chek ain r ain o kan chlaiiin",
+          "said": "running text f76v.27"
+        },
+        {
+          "type": "quote",
+          "ref": "f77r.46",
+          "text": "daiin chlchpsheey tal cheol dam arotey daiin",
+          "said": "running text f77r.46"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "diagrammatic label f77r.1",
+          "quoted": "darchdar",
+          "line": "f77r.1: darchdar",
+          "n": 0
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "diagrammatic label f77r.2",
+          "quoted": "olkchs",
+          "line": "f77r.2: olkchs",
+          "n": 1
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "diagrammatic label f77r.50",
+          "quoted": "otolaiino",
+          "line": "f77r.50: otolaiino",
+          "n": 2
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "running text f76v.27",
+          "quoted": "daiin shckhey chckhey qokeedy saiin chek ain r ain o kan chlaiiin",
+          "line": "f76v.27: daiin shckhey chckhey qokeedy saiin chek ain r ain o kan chlaiiin",
+          "n": 3
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "running text f77r.46",
+          "quoted": "daiin chlchpsheey tal cheol dam arotey daiin",
+          "line": "f77r.46: daiin chlchpsheey tal cheol dam arotey daiin",
+          "n": 4
+        }
+      ]
     }
   },
   "set_aside": {}
