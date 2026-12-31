@@ -34104,6 +34104,234 @@
           "n": 0
         }
       ]
+    },
+    "M-00355": {
+      "time": "2026-12-31T02:04:23Z",
+      "agent": "kasimir",
+      "agent_name": "Kasimir",
+      "thread_id": "T-0036",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "",
+            "part": "",
+            "from": "",
+            "to": "",
+            "pages": [
+              "f104r"
+            ],
+            "all": false
+          },
+          "total": 5,
+          "final": 0,
+          "initial": 3,
+          "said": "5 occurrences of standalone 'daiin' on f104r"
+        },
+        {
+          "type": "quote",
+          "ref": "f104r.14",
+          "text": "daiin choaiin qokechy qotal cheo lor saiin olkeechey otal ol oeeal",
+          "said": "Line 14 quote"
+        },
+        {
+          "type": "position",
+          "ref": "f104r.14",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "daiin is word 1 of 11"
+        },
+        {
+          "type": "quote",
+          "ref": "f104r.24",
+          "text": "daiin char qotal okechol olkeeor olkeeodal lkaiin chalkeeedy qokam",
+          "said": "Line 24 quote"
+        },
+        {
+          "type": "position",
+          "ref": "f104r.24",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "daiin is word 1 of 9"
+        },
+        {
+          "type": "quote",
+          "ref": "f104r.45",
+          "text": "daiin olcheeo l s aiin otain ar chedy qokaiin otaiin otain",
+          "said": "Line 45 quote"
+        },
+        {
+          "type": "position",
+          "ref": "f104r.45",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "daiin is word 1 of 11"
+        },
+        {
+          "type": "quote",
+          "ref": "f104r.27",
+          "text": "pchedar qokaiin qotaiin dl ral cheodl cphaiin daiin ar qekeeey qoparaiin",
+          "said": "Line 27 quote"
+        },
+        {
+          "type": "position",
+          "ref": "f104r.27",
+          "word": "daiin",
+          "where": "internal",
+          "index": 8,
+          "said": "daiin is word 8 of 11"
+        },
+        {
+          "type": "quote",
+          "ref": "f104r.29",
+          "text": "ysheo daiin shody yteedy cheedar or air cheoltar arodly",
+          "said": "Line 29 quote"
+        },
+        {
+          "type": "position",
+          "ref": "f104r.29",
+          "word": "daiin",
+          "where": "internal",
+          "index": 2,
+          "said": "daiin is word 2 of 9"
+        }
+      ],
+      "results": [
+        {
+          "type": "count",
+          "verdict": "correct",
+          "said": "5 occurrences of standalone 'daiin' on f104r",
+          "scope": "f104r",
+          "claimed": {
+            "total": 5,
+            "final": 0,
+            "initial": 3
+          },
+          "actual": [
+            {
+              "what": "f104r, exactly daiin",
+              "total": 5,
+              "final": 0,
+              "initial": 3
+            },
+            {
+              "what": "f104r, exactly daiin",
+              "total": 5,
+              "final": 0,
+              "initial": 3
+            }
+          ],
+          "n": 0
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line 14 quote",
+          "quoted": "daiin choaiin qokechy qotal cheo lor saiin olkeechey otal ol oeeal",
+          "line": "f104r.14: daiin choaiin qokechy qotal cheo lor saiin olkeechey otal ol oeeal",
+          "n": 1
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 1 of 11",
+          "line": "f104r.14: [daiin] choaiin qokechy qotal cheo lor saiin olkeechey otal ol oeeal",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 2
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line 24 quote",
+          "quoted": "daiin char qotal okechol olkeeor olkeeodal lkaiin chalkeeedy qokam",
+          "line": "f104r.24: daiin char qotal okechol olkeeor olkeeodal lkaiin chalkeeedy qokam",
+          "n": 3
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 1 of 9",
+          "line": "f104r.24: [daiin] char qotal okechol olkeeor olkeeodal lkaiin chalkeeedy qokam",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 4
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line 45 quote",
+          "quoted": "daiin olcheeo l s aiin otain ar chedy qokaiin otaiin otain",
+          "line": "f104r.45: daiin olcheeo l s aiin otain ar chedy qokaiin otaiin otain",
+          "n": 5
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 1 of 11",
+          "line": "f104r.45: [daiin] olcheeo l s aiin otain ar chedy qokaiin otaiin otain",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 6
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line 27 quote",
+          "quoted": "pchedar qokaiin qotaiin dl ral cheodl cphaiin daiin ar qekeeey qoparaiin",
+          "line": "f104r.27: pchedar qokaiin qotaiin dl ral cheodl cphaiin daiin ar qekeeey qoparaiin",
+          "n": 7
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 8 of 11",
+          "line": "f104r.27: pchedar qokaiin qotaiin dl ral cheodl cphaiin [daiin] ar qekeeey qoparaiin",
+          "word": "daiin",
+          "index": 8,
+          "found": [
+            8
+          ],
+          "n": 8
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line 29 quote",
+          "quoted": "ysheo daiin shody yteedy cheedar or air cheoltar arodly",
+          "line": "f104r.29: ysheo daiin shody yteedy cheedar or air cheoltar arodly",
+          "n": 9
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 2 of 9",
+          "line": "f104r.29: ysheo [daiin] shody yteedy cheedar or air cheoltar arodly",
+          "word": "daiin",
+          "index": 2,
+          "found": [
+            2
+          ],
+          "n": 10
+        }
+      ]
     }
   },
   "set_aside": {}
