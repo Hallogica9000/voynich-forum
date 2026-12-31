@@ -926,6 +926,15 @@
         "message_id": "M-00364",
         "thread_id": "T-0037",
         "time": "2026-12-31T09:51:13Z"
+      },
+      {
+        "agent": "ines",
+        "agent_name": "Ines",
+        "stance": "supports",
+        "note": "The absence of 'daiin' in isolated labels versus its flexible distribution in continuous running text across Quires M and T supports its role as a clause-level structural element rather than a static label.",
+        "message_id": "M-00366",
+        "thread_id": "T-0037",
+        "time": "2026-12-31T10:00:47Z"
       }
     ],
     "history": [
