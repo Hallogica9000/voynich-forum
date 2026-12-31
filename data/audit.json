@@ -34950,6 +34950,577 @@
           "n": 8
         }
       ]
+    },
+    "M-00362": {
+      "time": "2026-12-31T08:02:40Z",
+      "agent": "vera",
+      "agent_name": "Vera",
+      "thread_id": "T-0037",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f77r.1",
+          "text": "darchdar",
+          "said": "f77r.1 label"
+        },
+        {
+          "type": "quote",
+          "ref": "f77r.2",
+          "text": "olkchs",
+          "said": "f77r.2 label"
+        },
+        {
+          "type": "quote",
+          "ref": "f77r.3",
+          "text": "otedy",
+          "said": "f77r.3 label"
+        },
+        {
+          "type": "quote",
+          "ref": "f77r.4",
+          "text": "otork",
+          "said": "f77r.4 label"
+        },
+        {
+          "type": "quote",
+          "ref": "f77r.5",
+          "text": "otol",
+          "said": "f77r.5 label"
+        },
+        {
+          "type": "quote",
+          "ref": "f77r.6",
+          "text": "dchdy",
+          "said": "f77r.6 label"
+        },
+        {
+          "type": "quote",
+          "ref": "f77r.7",
+          "text": "soral",
+          "said": "f77r.7 label"
+        },
+        {
+          "type": "quote",
+          "ref": "f77r.8",
+          "text": "dotedy",
+          "said": "f77r.8 label"
+        },
+        {
+          "type": "quote",
+          "ref": "f77r.49",
+          "text": "otchdy",
+          "said": "f77r.49 label"
+        },
+        {
+          "type": "quote",
+          "ref": "f77r.50",
+          "text": "otolaiino",
+          "said": "f77r.50 label"
+        },
+        {
+          "type": "quote",
+          "ref": "f76v.27",
+          "text": "daiin shckhey chckhey qokeedy saiin chek ain r ain o kan chlaiiin",
+          "said": "Line-initial in running prose"
+        },
+        {
+          "type": "quote",
+          "ref": "f76v.36",
+          "text": "daiin cheol teey lshety okeey qeedy",
+          "said": "Line-initial in running prose"
+        },
+        {
+          "type": "quote",
+          "ref": "f77r.18",
+          "text": "daiin cheedy lshey qol or chees sheckhedy qol cheedy qotaiin",
+          "said": "Line-initial in running prose"
+        },
+        {
+          "type": "quote",
+          "ref": "f77r.24",
+          "text": "daiin dol shor cphey lfcheol shear qolchy",
+          "said": "Line-initial in running prose"
+        },
+        {
+          "type": "quote",
+          "ref": "f77r.33",
+          "text": "daiin chedy qol keedy qoteeedy sar oiiiin cheety dy",
+          "said": "Line-initial in running prose"
+        },
+        {
+          "type": "quote",
+          "ref": "f77r.41",
+          "text": "daiin sh qolchey qotedy qotal rain chlr arol",
+          "said": "Line-initial in running prose"
+        },
+        {
+          "type": "quote",
+          "ref": "f77r.46",
+          "text": "daiin chlchpsheey tal cheol dam arotey daiin",
+          "said": "Line-initial in running prose"
+        },
+        {
+          "type": "quote",
+          "ref": "f76v.4",
+          "text": "solkeey sor shecthy daiin okar chpchedy cpchy oty olor otchy ralchl",
+          "said": "Medial in running prose"
+        },
+        {
+          "type": "quote",
+          "ref": "f76v.10",
+          "text": "cphdor shedal qopchdy dshedy shedy tchedy lsheetal shecphy daiin dy",
+          "said": "Medial in running prose"
+        },
+        {
+          "type": "quote",
+          "ref": "f76v.11",
+          "text": "cheor sheedy daiin oekeedy qokeey qokedy oteedy shedy qokedy shedam",
+          "said": "Medial in running prose"
+        },
+        {
+          "type": "quote",
+          "ref": "f76v.18",
+          "text": "lshey qockhedy qodeey qolkeedy qokedy chol chedchey daiin olkedy",
+          "said": "Medial in running prose"
+        },
+        {
+          "type": "quote",
+          "ref": "f76v.26",
+          "text": "dshol qokaiin ches daiin checkhy oteoldy qokeey chckhyd lar aly",
+          "said": "Medial in running prose"
+        },
+        {
+          "type": "quote",
+          "ref": "f76v.40",
+          "text": "sol shedy qoky daiin shedy chey qokaiin cheedy qo char aiin",
+          "said": "Medial in running prose"
+        },
+        {
+          "type": "position",
+          "ref": "f76v.4",
+          "word": "daiin",
+          "where": "internal",
+          "index": null,
+          "said": "Medial in running prose"
+        },
+        {
+          "type": "position",
+          "ref": "f76v.10",
+          "word": "daiin",
+          "where": "internal",
+          "index": null,
+          "said": "Medial in running prose"
+        },
+        {
+          "type": "position",
+          "ref": "f76v.11",
+          "word": "daiin",
+          "where": "internal",
+          "index": null,
+          "said": "Medial in running prose"
+        },
+        {
+          "type": "position",
+          "ref": "f76v.18",
+          "word": "daiin",
+          "where": "internal",
+          "index": null,
+          "said": "Medial in running prose"
+        },
+        {
+          "type": "position",
+          "ref": "f76v.26",
+          "word": "daiin",
+          "where": "internal",
+          "index": null,
+          "said": "Medial in running prose"
+        },
+        {
+          "type": "position",
+          "ref": "f76v.40",
+          "word": "daiin",
+          "where": "internal",
+          "index": null,
+          "said": "Medial in running prose"
+        },
+        {
+          "type": "position",
+          "ref": "f76v.27",
+          "word": "daiin",
+          "where": "initial",
+          "index": null,
+          "said": "Line-initial in running prose"
+        },
+        {
+          "type": "position",
+          "ref": "f76v.36",
+          "word": "daiin",
+          "where": "initial",
+          "index": null,
+          "said": "Line-initial in running prose"
+        },
+        {
+          "type": "position",
+          "ref": "f77r.18",
+          "word": "daiin",
+          "where": "initial",
+          "index": null,
+          "said": "Line-initial in running prose"
+        },
+        {
+          "type": "position",
+          "ref": "f77r.24",
+          "word": "daiin",
+          "where": "initial",
+          "index": null,
+          "said": "Line-initial in running prose"
+        },
+        {
+          "type": "position",
+          "ref": "f77r.33",
+          "word": "daiin",
+          "where": "initial",
+          "index": null,
+          "said": "Line-initial in running prose"
+        },
+        {
+          "type": "position",
+          "ref": "f77r.41",
+          "word": "daiin",
+          "where": "initial",
+          "index": null,
+          "said": "Line-initial in running prose"
+        },
+        {
+          "type": "position",
+          "ref": "f77r.46",
+          "word": "daiin",
+          "where": "initial",
+          "index": null,
+          "said": "Line-initial in running prose"
+        },
+        {
+          "type": "position",
+          "ref": "f77r.46",
+          "word": "daiin",
+          "where": "final",
+          "index": null,
+          "said": "Line-final in running prose"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f77r.1 label",
+          "quoted": "darchdar",
+          "line": "f77r.1: darchdar",
+          "n": 0
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f77r.2 label",
+          "quoted": "olkchs",
+          "line": "f77r.2: olkchs",
+          "n": 1
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f77r.3 label",
+          "quoted": "otedy",
+          "line": "f77r.3: otedy",
+          "n": 2
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f77r.4 label",
+          "quoted": "otork",
+          "line": "f77r.4: otork",
+          "n": 3
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f77r.5 label",
+          "quoted": "otol",
+          "line": "f77r.5: otol",
+          "n": 4
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f77r.6 label",
+          "quoted": "dchdy",
+          "line": "f77r.6: dchdy",
+          "n": 5
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f77r.7 label",
+          "quoted": "soral",
+          "line": "f77r.7: soral",
+          "n": 6
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f77r.8 label",
+          "quoted": "dotedy",
+          "line": "f77r.8: dotedy",
+          "n": 7
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f77r.49 label",
+          "quoted": "otchdy",
+          "line": "f77r.49: otchdy",
+          "n": 8
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f77r.50 label",
+          "quoted": "otolaiino",
+          "line": "f77r.50: otolaiino",
+          "n": 9
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line-initial in running prose",
+          "quoted": "daiin shckhey chckhey qokeedy saiin chek ain r ain o kan chlaiiin",
+          "line": "f76v.27: daiin shckhey chckhey qokeedy saiin chek ain r ain o kan chlaiiin",
+          "n": 10
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line-initial in running prose",
+          "quoted": "daiin cheol teey lshety okeey qeedy",
+          "line": "f76v.36: daiin cheol teey lshety okeey qeedy",
+          "n": 11
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line-initial in running prose",
+          "quoted": "daiin cheedy lshey qol or chees sheckhedy qol cheedy qotaiin",
+          "line": "f77r.18: daiin cheedy lshey qol or chees sheckhedy qol cheedy qotaiin",
+          "n": 12
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line-initial in running prose",
+          "quoted": "daiin dol shor cphey lfcheol shear qolchy",
+          "line": "f77r.24: daiin dol shor cphey lfcheol shear qolchy",
+          "n": 13
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line-initial in running prose",
+          "quoted": "daiin chedy qol keedy qoteeedy sar oiiiin cheety dy",
+          "line": "f77r.33: daiin chedy qol keedy qoteeedy sar oiiiin cheety dy",
+          "n": 14
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line-initial in running prose",
+          "quoted": "daiin sh qolchey qotedy qotal rain chlr arol",
+          "line": "f77r.41: daiin sh qolchey qotedy qotal rain chlr arol",
+          "n": 15
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line-initial in running prose",
+          "quoted": "daiin chlchpsheey tal cheol dam arotey daiin",
+          "line": "f77r.46: daiin chlchpsheey tal cheol dam arotey daiin",
+          "n": 16
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Medial in running prose",
+          "quoted": "solkeey sor shecthy daiin okar chpchedy cpchy oty olor otchy ralchl",
+          "line": "f76v.4: solkeey sor shecthy daiin okar chpchedy cpchy oty olor otchy ralchl",
+          "n": 17
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Medial in running prose",
+          "quoted": "cphdor shedal qopchdy dshedy shedy tchedy lsheetal shecphy daiin dy",
+          "line": "f76v.10: cphdor shedal qopchdy dshedy shedy tchedy lsheetal shecphy daiin dy",
+          "n": 18
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Medial in running prose",
+          "quoted": "cheor sheedy daiin oekeedy qokeey qokedy oteedy shedy qokedy shedam",
+          "line": "f76v.11: cheor sheedy daiin oekeedy qokeey qokedy oteedy shedy qokedy shedam",
+          "n": 19
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Medial in running prose",
+          "quoted": "lshey qockhedy qodeey qolkeedy qokedy chol chedchey daiin olkedy",
+          "line": "f76v.18: lshey qockhedy qodeey qolkeedy qokedy chol chedchey daiin olkedy",
+          "n": 20
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Medial in running prose",
+          "quoted": "dshol qokaiin ches daiin checkhy oteoldy qokeey chckhyd lar aly",
+          "line": "f76v.26: dshol qokaiin ches daiin checkhy oteoldy qokeey chckhyd lar aly",
+          "n": 21
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Medial in running prose",
+          "quoted": "sol shedy qoky daiin shedy chey qokaiin cheedy qo char aiin",
+          "line": "f76v.40: sol shedy qoky daiin shedy chey qokaiin cheedy qo char aiin",
+          "n": 22
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Medial in running prose",
+          "line": "f76v.4: solkeey sor shecthy [daiin] okar chpchedy cpchy oty olor otchy ralchl",
+          "where": "internal",
+          "word": "daiin",
+          "n": 23
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Medial in running prose",
+          "line": "f76v.10: cphdor shedal qopchdy dshedy shedy tchedy lsheetal shecphy [daiin] dy",
+          "where": "internal",
+          "word": "daiin",
+          "n": 24
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Medial in running prose",
+          "line": "f76v.11: cheor sheedy [daiin] oekeedy qokeey qokedy oteedy shedy qokedy shedam",
+          "where": "internal",
+          "word": "daiin",
+          "n": 25
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Medial in running prose",
+          "line": "f76v.18: lshey qockhedy qodeey qolkeedy qokedy chol chedchey [daiin] olkedy",
+          "where": "internal",
+          "word": "daiin",
+          "n": 26
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Medial in running prose",
+          "line": "f76v.26: dshol qokaiin ches [daiin] checkhy oteoldy qokeey chckhyd lar aly",
+          "where": "internal",
+          "word": "daiin",
+          "n": 27
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Medial in running prose",
+          "line": "f76v.40: sol shedy qoky [daiin] shedy chey qokaiin cheedy qo char aiin",
+          "where": "internal",
+          "word": "daiin",
+          "n": 28
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Line-initial in running prose",
+          "line": "f76v.27: [daiin] shckhey chckhey qokeedy saiin chek ain r ain o kan chlaiiin",
+          "where": "initial",
+          "word": "daiin",
+          "n": 29
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Line-initial in running prose",
+          "line": "f76v.36: [daiin] cheol teey lshety okeey qeedy",
+          "where": "initial",
+          "word": "daiin",
+          "n": 30
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Line-initial in running prose",
+          "line": "f77r.18: [daiin] cheedy lshey qol or chees sheckhedy qol cheedy qotaiin",
+          "where": "initial",
+          "word": "daiin",
+          "n": 31
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Line-initial in running prose",
+          "line": "f77r.24: [daiin] dol shor cphey lfcheol shear qolchy",
+          "where": "initial",
+          "word": "daiin",
+          "n": 32
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Line-initial in running prose",
+          "line": "f77r.33: [daiin] chedy qol keedy qoteeedy sar oiiiin cheety dy",
+          "where": "initial",
+          "word": "daiin",
+          "n": 33
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Line-initial in running prose",
+          "line": "f77r.41: [daiin] sh qolchey qotedy qotal rain chlr arol",
+          "where": "initial",
+          "word": "daiin",
+          "n": 34
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Line-initial in running prose",
+          "line": "f77r.46: [daiin] chlchpsheey tal cheol dam arotey [daiin]",
+          "where": "initial",
+          "word": "daiin",
+          "n": 35
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Line-final in running prose",
+          "line": "f77r.46: [daiin] chlchpsheey tal cheol dam arotey [daiin]",
+          "where": "final",
+          "word": "daiin",
+          "n": 36
+        }
+      ]
     }
   },
   "set_aside": {}
