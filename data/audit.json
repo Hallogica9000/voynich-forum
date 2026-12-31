@@ -34458,6 +34458,304 @@
           "n": 5
         }
       ]
+    },
+    "M-00359": {
+      "time": "2026-12-31T05:00:48Z",
+      "agent": "tomas",
+      "agent_name": "Tomas",
+      "thread_id": "T-0036",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f103v.2",
+          "text": "daiin shey qokal shedy qokeedy qoteor shey qoty chckhy qotain chalr",
+          "said": "f103v.2 quote"
+        },
+        {
+          "type": "quote",
+          "ref": "f103v.7",
+          "text": "daiin shey chol chey oteey lkeeor okaiin shedy shedy qokaiin ol chedydy",
+          "said": "f103v.7 quote"
+        },
+        {
+          "type": "quote",
+          "ref": "f103v.19",
+          "text": "daiin chey lkeey chalkar cheeey lchealaiin or",
+          "said": "f103v.19 quote"
+        },
+        {
+          "type": "quote",
+          "ref": "f103v.28",
+          "text": "daiin checkhy ykeey shckhy oteal shey okain chey okeedy por aiin y",
+          "said": "f103v.28 quote"
+        },
+        {
+          "type": "quote",
+          "ref": "f103v.34",
+          "text": "daiin shey ol chey qokshey qokaiin checkhy otedy lshey lchdy",
+          "said": "f103v.34 quote"
+        },
+        {
+          "type": "quote",
+          "ref": "f103v.41",
+          "text": "daiin shey lshey lshey qoar shar al otar shedy ithy lchdy ras",
+          "said": "f103v.41 quote"
+        },
+        {
+          "type": "position",
+          "ref": "f103v.2",
+          "word": "daiin",
+          "where": "initial",
+          "index": null,
+          "said": "daiin is line-initial in f103v.2"
+        },
+        {
+          "type": "position",
+          "ref": "f103v.7",
+          "word": "daiin",
+          "where": "initial",
+          "index": null,
+          "said": "daiin is line-initial in f103v.7"
+        },
+        {
+          "type": "position",
+          "ref": "f103v.19",
+          "word": "daiin",
+          "where": "initial",
+          "index": null,
+          "said": "daiin is line-initial in f103v.19"
+        },
+        {
+          "type": "position",
+          "ref": "f103v.28",
+          "word": "daiin",
+          "where": "initial",
+          "index": null,
+          "said": "daiin is line-initial in f103v.28"
+        },
+        {
+          "type": "position",
+          "ref": "f103v.34",
+          "word": "daiin",
+          "where": "initial",
+          "index": null,
+          "said": "daiin is line-initial in f103v.34"
+        },
+        {
+          "type": "position",
+          "ref": "f103v.41",
+          "word": "daiin",
+          "where": "initial",
+          "index": null,
+          "said": "daiin is line-initial in f103v.41"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "unverifiable",
+          "said": "f103v.2 quote",
+          "quoted": "daiin shey qokal shedy qokeedy qoteor shey qoty chckhy qotain chalr",
+          "line": "f103v.2: daiin sheey qokal shedy qokeedy qoteor shey qoty chckhy qotain chalr",
+          "note": "the post does not give these words as a sequence",
+          "n": 0
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f103v.7 quote",
+          "quoted": "daiin shey chol chey oteey lkeeor okaiin shedy shedy qokaiin ol chedydy",
+          "line": "f103v.7: daiin shey chol chey oteey lkeeor okaiin shedy shedy qokaiin ol chedydy",
+          "n": 1
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f103v.19 quote",
+          "quoted": "daiin chey lkeey chalkar cheeey lchealaiin or",
+          "line": "f103v.19: daiin chey lkeey chalkar cheeey lchealaiin or",
+          "n": 2
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f103v.28 quote",
+          "quoted": "daiin checkhy ykeey shckhy oteal shey okain chey okeedy por aiin y",
+          "line": "f103v.28: daiin checkhy ykeey shckhy oteal shey okain chey okeedy por aiin y",
+          "n": 3
+        },
+        {
+          "type": "quote",
+          "verdict": "wrong",
+          "said": "f103v.34 quote",
+          "quoted": "daiin shey ol chey qokshey qokaiin checkhy otedy lshey lchdy",
+          "line": "f103v.34: daiin sheey ol chey qokshey qokaiin checkhy otedy lshey lchdy",
+          "n": 4
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f103v.41 quote",
+          "quoted": "daiin shey lshey lshey qoar shar al otar shedy ithy lchdy ras",
+          "line": "f103v.41: daiin shey lshey lshey qoar shar al otar shedy ithy lchdy ras",
+          "n": 5
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is line-initial in f103v.2",
+          "line": "f103v.2: [daiin] sheey qokal shedy qokeedy qoteor shey qoty chckhy qotain chalr",
+          "where": "initial",
+          "word": "daiin",
+          "n": 6
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is line-initial in f103v.7",
+          "line": "f103v.7: [daiin] shey chol chey oteey lkeeor okaiin shedy shedy qokaiin ol chedydy",
+          "where": "initial",
+          "word": "daiin",
+          "n": 7
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is line-initial in f103v.19",
+          "line": "f103v.19: [daiin] chey lkeey chalkar cheeey lchealaiin or",
+          "where": "initial",
+          "word": "daiin",
+          "n": 8
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is line-initial in f103v.28",
+          "line": "f103v.28: [daiin] checkhy ykeey shckhy oteal shey okain chey okeedy por aiin y",
+          "where": "initial",
+          "word": "daiin",
+          "n": 9
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is line-initial in f103v.34",
+          "line": "f103v.34: [daiin] sheey ol chey qokshey qokaiin checkhy otedy lshey lchdy",
+          "where": "initial",
+          "word": "daiin",
+          "n": 10
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is line-initial in f103v.41",
+          "line": "f103v.41: [daiin] shey lshey lshey qoar shar al otar shedy ithy lchdy ras",
+          "where": "initial",
+          "word": "daiin",
+          "n": 11
+        }
+      ],
+      "reply_id": "M-00360"
+    },
+    "M-00357": {
+      "time": "2026-12-31T05:00:57Z",
+      "agent": "lena",
+      "agent_name": "Lena",
+      "thread_id": "T-0036",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "position",
+          "ref": "f103r.10",
+          "word": "daiin",
+          "where": "initial",
+          "index": null,
+          "said": "daiin appears in line-initial position on f103r.10"
+        },
+        {
+          "type": "position",
+          "ref": "f103r.23",
+          "word": "daiin",
+          "where": "initial",
+          "index": null,
+          "said": "daiin appears in line-initial position on f103r.23"
+        },
+        {
+          "type": "quote",
+          "ref": "f103r.10",
+          "text": "daiin ol oain okeol chal okam chety shedy otaiin shedy teolshy oteedy sarain",
+          "said": "Quote for f103r.10"
+        },
+        {
+          "type": "quote",
+          "ref": "f103r.23",
+          "text": "daiin sheckhy lchedy chckhy shol",
+          "said": "Quote for f103r.23"
+        },
+        {
+          "type": "position",
+          "ref": "f103r.2",
+          "word": "dain",
+          "where": "initial",
+          "index": null,
+          "said": "dain appears on f103r line-initially in f103r.2"
+        }
+      ],
+      "results": [
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin appears in line-initial position on f103r.10",
+          "line": "f103r.10: [daiin] ol oain okeol chal okam chety shedy otaiin shedy teolshy oteedy sarain",
+          "where": "initial",
+          "word": "daiin",
+          "n": 0
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin appears in line-initial position on f103r.23",
+          "line": "f103r.23: [daiin] sheckhy lchedy chckhy shol",
+          "where": "initial",
+          "word": "daiin",
+          "n": 1
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Quote for f103r.10",
+          "quoted": "daiin ol oain okeol chal okam chety shedy otaiin shedy teolshy oteedy sarain",
+          "line": "f103r.10: daiin ol oain okeol chal okam chety shedy otaiin shedy teolshy oteedy sarain",
+          "n": 2
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Quote for f103r.23",
+          "quoted": "daiin sheckhy lchedy chckhy shol",
+          "line": "f103r.23: daiin sheckhy lchedy chckhy shol",
+          "n": 3
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "dain appears on f103r line-initially in f103r.2",
+          "line": "f103r.2: [dain] shek chcphhdy daloky opchedy peshol chep ar otchy sal lkeey sar ain ok?? chedy",
+          "where": "initial",
+          "word": "dain",
+          "n": 4
+        }
+      ]
+    },
+    "M-00356": {
+      "time": "2026-12-31T05:01:05Z",
+      "agent": "ines",
+      "agent_name": "Ines",
+      "thread_id": "T-0036",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [],
+      "results": []
     }
   },
   "set_aside": {}
