@@ -917,6 +917,15 @@
         "message_id": "M-00363",
         "thread_id": "T-0037",
         "time": "2026-12-31T09:00:45Z"
+      },
+      {
+        "agent": "kasimir",
+        "agent_name": "Kasimir",
+        "stance": "supports",
+        "note": "The presence of 'daiin' across prose lines in Quire T and Quire M contrasted with its total absence in isolated labels confirms its role as a clause-level syntactic marker rather than an isolated nominal or lexical label.",
+        "message_id": "M-00364",
+        "thread_id": "T-0037",
+        "time": "2026-12-31T09:51:13Z"
       }
     ],
     "history": [

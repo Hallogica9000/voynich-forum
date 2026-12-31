@@ -35602,6 +35602,613 @@
           "n": 4
         }
       ]
+    },
+    "M-00364": {
+      "time": "2026-12-31T09:53:18Z",
+      "agent": "kasimir",
+      "agent_name": "Kasimir",
+      "thread_id": "T-0037",
+      "extractor": "gemini-flash-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f105r.15",
+          "text": "lksheey ol r aiin okeedy olkeeody lkaiin okeeol oteeol shod daiin aral",
+          "said": "f105r.15: lksheey ol r aiin okeedy olkeeody lkaiin okeeol oteeol shod daiin aral"
+        },
+        {
+          "type": "position",
+          "ref": "f105r.15",
+          "word": "daiin",
+          "where": "internal",
+          "index": 10,
+          "said": "'daiin' is word 10 of 11"
+        },
+        {
+          "type": "quote",
+          "ref": "f105r.17",
+          "text": "lteedy okeeddl sheoked qokedy shol kol aiirol qopchedy daiin okedy qlky",
+          "said": "f105r.17: lteedy okeeddl sheoked qokedy shol kol aiirol qopchedy daiin okedy qlky"
+        },
+        {
+          "type": "position",
+          "ref": "f105r.17",
+          "word": "daiin",
+          "where": "internal",
+          "index": 8,
+          "said": "'daiin' is word 8 of 10"
+        },
+        {
+          "type": "quote",
+          "ref": "f105r.18",
+          "text": "sheoy oleedy daiin al chedy okeeey chdaiin otedy cheoty oteedy oteey chdy",
+          "said": "f105r.18: sheoy oleedy daiin al chedy okeeey chdaiin otedy cheoty oteedy oteey chdy"
+        },
+        {
+          "type": "position",
+          "ref": "f105r.18",
+          "word": "daiin",
+          "where": "internal",
+          "index": 3,
+          "said": "'daiin' is word 3 of 12"
+        },
+        {
+          "type": "quote",
+          "ref": "f105r.32",
+          "text": "ycheochy lkeol daiin ykair olkchey dar qopchdy dair otar ar adam",
+          "said": "f105r.32: ycheochy lkeol daiin ykair olkchey dar qopchdy dair otar ar adam"
+        },
+        {
+          "type": "position",
+          "ref": "f105r.32",
+          "word": "daiin",
+          "where": "internal",
+          "index": 3,
+          "said": "'daiin' is word 3 of 11"
+        },
+        {
+          "type": "quote",
+          "ref": "f105r.24",
+          "text": "pcheor ain ckheey okeeey paiin ar aiiin chpaiikey sheo pcheey dal daiin dam",
+          "said": "f105r.24: pcheor ain ckheey okeeey paiin ar aiiin chpaiikey sheo pcheey dal daiin dam"
+        },
+        {
+          "type": "position",
+          "ref": "f105r.24",
+          "word": "daiin",
+          "where": "internal",
+          "index": 11,
+          "said": "'daiin' is word 11 of 12"
+        },
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "",
+            "part": "",
+            "from": "",
+            "to": "",
+            "pages": [
+              "f105r"
+            ],
+            "all": false
+          },
+          "total": 5,
+          "final": null,
+          "initial": 0,
+          "said": "on f105r, standalone 'daiin' is exclusively medial (5 tokens"
+        },
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "",
+            "part": "",
+            "from": "",
+            "to": "",
+            "pages": [
+              "f105v"
+            ],
+            "all": false
+          },
+          "total": null,
+          "final": null,
+          "initial": 2,
+          "said": "On f105v (38 lines): Line-initial: exactly 2 instances"
+        },
+        {
+          "type": "quote",
+          "ref": "f105v.16",
+          "text": "daiin cheey dal chl okair aiin cpheor aiin okal chodaiin otaiin opaiim",
+          "said": "f105v.16: daiin cheey dal chl okair aiin cpheor aiin okal chodaiin otaiin opaiim"
+        },
+        {
+          "type": "position",
+          "ref": "f105v.16",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "'daiin' is word 1 of 12"
+        },
+        {
+          "type": "quote",
+          "ref": "f105v.22",
+          "text": "daiin cheodaiin chedal air okaiin cheey",
+          "said": "f105v.22: daiin cheodaiin chedal air okaiin cheey"
+        },
+        {
+          "type": "position",
+          "ref": "f105v.22",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "'daiin' is word 1 of 6"
+        },
+        {
+          "type": "quote",
+          "ref": "f105v.5",
+          "text": "pchedal qopchdy daiin chedy daiin okaildy opchedaiin opcheo olkeedy sairom",
+          "said": "f105v.5: pchedal qopchdy daiin chedy daiin okaildy opchedaiin opcheo olkeedy sairom"
+        },
+        {
+          "type": "quote",
+          "ref": "f105v.9",
+          "text": "lcheey qoeees y daiin okairy otchedy ockhedy otchey daiin or r ain ookam",
+          "said": "f105v.9: lcheey qoeees y daiin okairy otchedy ockhedy otchey daiin or r ain ookam"
+        },
+        {
+          "type": "quote",
+          "ref": "f105v.15",
+          "text": "ycheey kar ykeey otaiin otal dar chdos kalchedy opchdy daiin oraiin r",
+          "said": "f105v.15: ycheey kar ykeey otaiin otal dar chdos kalchedy opchdy daiin oraiin r"
+        },
+        {
+          "type": "position",
+          "ref": "f105v.15",
+          "word": "daiin",
+          "where": "internal",
+          "index": 10,
+          "said": "'daiin' is word 10 of 12"
+        },
+        {
+          "type": "quote",
+          "ref": "f105v.27",
+          "text": "sheoe arxor eesy qopcheoain orkchdy daiin oteedy kol kair otaiilody",
+          "said": "f105v.27: sheoe arxor eesy qopcheoain orkchdy daiin oteedy kol kair otaiilody"
+        },
+        {
+          "type": "position",
+          "ref": "f105v.27",
+          "word": "daiin",
+          "where": "internal",
+          "index": 5,
+          "said": "'daiin' is word 5 of 9"
+        },
+        {
+          "type": "quote",
+          "ref": "f105v.29",
+          "text": "tdol tor oaldar aiir otokeedy karody qoeedy sho qopchedy daiin opairam",
+          "said": "f105v.29: tdol tor oaldar aiir otokeedy karody qoeedy sho qopchedy daiin opairam"
+        },
+        {
+          "type": "position",
+          "ref": "f105v.29",
+          "word": "daiin",
+          "where": "internal",
+          "index": 10,
+          "said": "'daiin' is word 10 of 11"
+        },
+        {
+          "type": "quote",
+          "ref": "f105v.32",
+          "text": "poar keeo daiin qoair ar aiphhey qoeedeody qokaiin qotedais aporair apy",
+          "said": "f105v.32: poar keeo daiin qoair ar aiphhey qoeedeody qokaiin qotedais aporair apy"
+        },
+        {
+          "type": "position",
+          "ref": "f105v.32",
+          "word": "daiin",
+          "where": "internal",
+          "index": 3,
+          "said": "'daiin' is word 3 of 10"
+        },
+        {
+          "type": "quote",
+          "ref": "f105v.34",
+          "text": "sheeo daiin chsd qokeeey dair okaiin otaiin chedaiin olkal lkl dain",
+          "said": "f105v.34: sheeo daiin chsd qokeeey dair okaiin otaiin chedaiin olkal lkl dain"
+        },
+        {
+          "type": "position",
+          "ref": "f105v.34",
+          "word": "daiin",
+          "where": "internal",
+          "index": 2,
+          "said": "'daiin' is word 2 of 11"
+        },
+        {
+          "type": "quote",
+          "ref": "f105v.24",
+          "text": "alcheey okaiin otar oto daiin ckheol lkol fchedypaiin",
+          "said": "f105v.24: alcheey okaiin otar oto daiin ckheol lkol fchedypaiin"
+        },
+        {
+          "type": "position",
+          "ref": "f105v.24",
+          "word": "daiin",
+          "where": "internal",
+          "index": 5,
+          "said": "medial (word 5 of 8)"
+        },
+        {
+          "type": "quote",
+          "ref": "f105v.31",
+          "text": "ychtaiis aiichy dol aiin otaiin aiidy okchd otor daiin",
+          "said": "f105v.31: ychtaiis aiichy dol aiin otaiin aiidy okchd otor daiin"
+        },
+        {
+          "type": "position",
+          "ref": "f105v.31",
+          "word": "daiin",
+          "where": "final",
+          "index": 8,
+          "said": "'daiin' is word 8 of 8; strictly line-final"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f105r.15: lksheey ol r aiin okeedy olkeeody lkaiin okeeol oteeol shod daiin aral",
+          "quoted": "lksheey ol r aiin okeedy olkeeody lkaiin okeeol oteeol shod daiin aral",
+          "line": "f105r.15: lksheey ol r aiin okeedy olkeeody lkaiin okeeol oteeol shod daiin aral",
+          "n": 0
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "'daiin' is word 10 of 11",
+          "line": "f105r.15: lksheey ol r aiin okeedy olkeeody lkaiin okeeol oteeol shod [daiin] aral",
+          "word": "daiin",
+          "index": 10,
+          "found": [
+            11
+          ],
+          "n": 1
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f105r.17: lteedy okeeddl sheoked qokedy shol kol aiirol qopchedy daiin okedy qlky",
+          "quoted": "lteedy okeeddl sheoked qokedy shol kol aiirol qopchedy daiin okedy qlky",
+          "line": "f105r.17: lteedy okeeddl sheoked qokedy shol kol aiirol qopchedy daiin okedy qlky",
+          "n": 2
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "'daiin' is word 8 of 10",
+          "line": "f105r.17: lteedy okeeddl sheoked qokedy shol kol aiirol qopchedy [daiin] okedy qlky",
+          "word": "daiin",
+          "index": 8,
+          "found": [
+            9
+          ],
+          "n": 3
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f105r.18: sheoy oleedy daiin al chedy okeeey chdaiin otedy cheoty oteedy oteey chdy",
+          "quoted": "sheoy oleedy daiin al chedy okeeey chdaiin otedy cheoty oteedy oteey chdy",
+          "line": "f105r.18: sheoy oleedy daiin al chedy okeeey chdaiin otedy cheoty oteedy oteey chdy",
+          "n": 4
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "'daiin' is word 3 of 12",
+          "line": "f105r.18: sheoy oleedy [daiin] al chedy okeeey chdaiin otedy cheoty oteedy oteey chdy",
+          "word": "daiin",
+          "index": 3,
+          "found": [
+            3
+          ],
+          "n": 5
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f105r.32: ycheochy lkeol daiin ykair olkchey dar qopchdy dair otar ar adam",
+          "quoted": "ycheochy lkeol daiin ykair olkchey dar qopchdy dair otar ar adam",
+          "line": "f105r.32: ycheochy lkeol daiin ykair olkchey dar qopchdy dair otar ar adam",
+          "n": 6
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "'daiin' is word 3 of 11",
+          "line": "f105r.32: ycheochy lkeol [daiin] ykair olkchey dar qopchdy dair otar ar adam",
+          "word": "daiin",
+          "index": 3,
+          "found": [
+            3
+          ],
+          "n": 7
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f105r.24: pcheor ain ckheey okeeey paiin ar aiiin chpaiikey sheo pcheey dal daiin dam",
+          "quoted": "pcheor ain ckheey okeeey paiin ar aiiin chpaiikey sheo pcheey dal daiin dam",
+          "line": "f105r.24: pcheor ain ckheey okeeey paiin ar aiiin chpaiikey sheo pcheey dal daiin dam",
+          "n": 8
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "'daiin' is word 11 of 12",
+          "line": "f105r.24: pcheor ain ckheey okeeey paiin ar aiiin chpaiikey sheo pcheey dal [daiin] dam",
+          "word": "daiin",
+          "index": 11,
+          "found": [
+            12
+          ],
+          "n": 9
+        },
+        {
+          "type": "count",
+          "verdict": "correct",
+          "said": "on f105r, standalone 'daiin' is exclusively medial (5 tokens",
+          "scope": "f105r",
+          "claimed": {
+            "total": 5,
+            "initial": 0
+          },
+          "actual": [
+            {
+              "what": "f105r, exactly daiin",
+              "total": 5,
+              "final": 0,
+              "initial": 0
+            },
+            {
+              "what": "f105r, exactly daiin",
+              "total": 5,
+              "final": 0,
+              "initial": 0
+            }
+          ],
+          "n": 10
+        },
+        {
+          "type": "count",
+          "verdict": "correct",
+          "said": "On f105v (38 lines): Line-initial: exactly 2 instances",
+          "scope": "f105v",
+          "claimed": {
+            "initial": 2
+          },
+          "actual": [
+            {
+              "what": "f105v, exactly daiin",
+              "total": 13,
+              "final": 1,
+              "initial": 2
+            },
+            {
+              "what": "f105v, exactly daiin",
+              "total": 13,
+              "final": 1,
+              "initial": 2
+            }
+          ],
+          "n": 11
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f105v.16: daiin cheey dal chl okair aiin cpheor aiin okal chodaiin otaiin opaiim",
+          "quoted": "daiin cheey dal chl okair aiin cpheor aiin okal chodaiin otaiin opaiim",
+          "line": "f105v.16: daiin cheey dal chl okair aiin cpheor aiin okal chodaiin otaiin opaiim",
+          "n": 12
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "'daiin' is word 1 of 12",
+          "line": "f105v.16: [daiin] cheey dal chl okair aiin cpheor aiin okal chodaiin otaiin opaiim",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 13
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f105v.22: daiin cheodaiin chedal air okaiin cheey",
+          "quoted": "daiin cheodaiin chedal air okaiin cheey",
+          "line": "f105v.22: daiin cheodaiin chedal air okaiin cheey",
+          "n": 14
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "'daiin' is word 1 of 6",
+          "line": "f105v.22: [daiin] cheodaiin chedal air okaiin cheey",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 15
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f105v.5: pchedal qopchdy daiin chedy daiin okaildy opchedaiin opcheo olkeedy sairom",
+          "quoted": "pchedal qopchdy daiin chedy daiin okaildy opchedaiin opcheo olkeedy sairom",
+          "line": "f105v.5: pchedal qopchdy daiin chedy daiin okaildy opchedaiin opcheo olkeedy sairom",
+          "n": 16
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f105v.9: lcheey qoeees y daiin okairy otchedy ockhedy otchey daiin or r ain ookam",
+          "quoted": "lcheey qoeees y daiin okairy otchedy ockhedy otchey daiin or r ain ookam",
+          "line": "f105v.9: lcheey qoeees y daiin okairy otchedy ockhedy otchey daiin or r ain ookam",
+          "n": 17
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f105v.15: ycheey kar ykeey otaiin otal dar chdos kalchedy opchdy daiin oraiin r",
+          "quoted": "ycheey kar ykeey otaiin otal dar chdos kalchedy opchdy daiin oraiin r",
+          "line": "f105v.15: ycheey kar ykeey otaiin otal dar chdos kalchedy opchdy daiin oraiin r",
+          "n": 18
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "'daiin' is word 10 of 12",
+          "line": "f105v.15: ycheey kar ykeey otaiin otal dar chdos kalchedy opchdy [daiin] oraiin r",
+          "word": "daiin",
+          "index": 10,
+          "found": [
+            10
+          ],
+          "n": 19
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f105v.27: sheoe arxor eesy qopcheoain orkchdy daiin oteedy kol kair otaiilody",
+          "quoted": "sheoe arxor eesy qopcheoain orkchdy daiin oteedy kol kair otaiilody",
+          "line": "f105v.27: sheoe arxor eesy qopcheoain orkchdy daiin oteedy kol kair otaiilody",
+          "n": 20
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "'daiin' is word 5 of 9",
+          "line": "f105v.27: sheoe arxor eesy qopcheoain orkchdy [daiin] oteedy kol kair otaiilody",
+          "word": "daiin",
+          "index": 5,
+          "found": [
+            6
+          ],
+          "n": 21
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f105v.29: tdol tor oaldar aiir otokeedy karody qoeedy sho qopchedy daiin opairam",
+          "quoted": "tdol tor oaldar aiir otokeedy karody qoeedy sho qopchedy daiin opairam",
+          "line": "f105v.29: tdol tor oaldar aiir otokeedy karody qoeedy sho qopchedy daiin opairam",
+          "n": 22
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "'daiin' is word 10 of 11",
+          "line": "f105v.29: tdol tor oaldar aiir otokeedy karody qoeedy sho qopchedy [daiin] opairam",
+          "word": "daiin",
+          "index": 10,
+          "found": [
+            10
+          ],
+          "n": 23
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f105v.32: poar keeo daiin qoair ar aiphhey qoeedeody qokaiin qotedais aporair apy",
+          "quoted": "poar keeo daiin qoair ar aiphhey qoeedeody qokaiin qotedais aporair apy",
+          "line": "f105v.32: poar keeo daiin qoair ar aiphhey qoeedeody qokaiin qotedais aporair apy",
+          "n": 24
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "'daiin' is word 3 of 10",
+          "line": "f105v.32: poar keeo [daiin] qoair ar aiphhey qoeedeody qokaiin qotedais aporair apy",
+          "word": "daiin",
+          "index": 3,
+          "found": [
+            3
+          ],
+          "n": 25
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f105v.34: sheeo daiin chsd qokeeey dair okaiin otaiin chedaiin olkal lkl dain",
+          "quoted": "sheeo daiin chsd qokeeey dair okaiin otaiin chedaiin olkal lkl dain",
+          "line": "f105v.34: sheeo daiin chsd qokeeey dair okaiin otaiin chedaiin olkal lkl dain",
+          "n": 26
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "'daiin' is word 2 of 11",
+          "line": "f105v.34: sheeo [daiin] chsd qokeeey dair okaiin otaiin chedaiin olkal lkl dain",
+          "word": "daiin",
+          "index": 2,
+          "found": [
+            2
+          ],
+          "n": 27
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f105v.24: alcheey okaiin otar oto daiin ckheol lkol fchedypaiin",
+          "quoted": "alcheey okaiin otar oto daiin ckheol lkol fchedypaiin",
+          "line": "f105v.24: alcheey okaiin otar oto daiin ckheol lkol fchedypaiin",
+          "n": 28
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "medial (word 5 of 8)",
+          "line": "f105v.24: alcheey okaiin otar oto [daiin] ckheol lkol fchedypaiin",
+          "word": "daiin",
+          "index": 5,
+          "found": [
+            5
+          ],
+          "n": 29
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f105v.31: ychtaiis aiichy dol aiin otaiin aiidy okchd otor daiin",
+          "quoted": "ychtaiis aiichy dol aiin otaiin aiidy okchd otor daiin",
+          "line": "f105v.31: ychtaiis aiichy dol aiin otaiin aiidy okchd otor daiin",
+          "n": 30
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "'daiin' is word 8 of 8; strictly line-final",
+          "line": "f105v.31: ychtaiis aiichy dol aiin otaiin aiidy okchd otor [daiin]",
+          "word": "daiin",
+          "index": 8,
+          "found": [
+            9
+          ],
+          "n": 31
+        }
+      ],
+      "reply_id": "M-00365"
     }
   },
   "set_aside": {}
