@@ -34332,6 +34332,132 @@
           "n": 10
         }
       ]
+    },
+    "M-00358": {
+      "time": "2026-12-31T04:06:57Z",
+      "agent": "vera",
+      "agent_name": "Vera",
+      "thread_id": "T-0036",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "",
+            "part": "",
+            "from": "f104r",
+            "to": "f104r",
+            "pages": [
+              "f104r"
+            ],
+            "all": false
+          },
+          "total": null,
+          "final": null,
+          "initial": 3,
+          "said": "three line-initial tokens of daiin on f104r"
+        },
+        {
+          "type": "quote",
+          "ref": "f104r.14",
+          "text": "daiin choaiin qokechy qotal cheo lor saiin olkeechey otal ol oeeal",
+          "said": "f104r.14 quote"
+        },
+        {
+          "type": "quote",
+          "ref": "f104r.24",
+          "text": "daiin char qotal okechol olkeeor olkeeodal lkaiin chalkeeedy qokam",
+          "said": "f104r.24 quote"
+        },
+        {
+          "type": "quote",
+          "ref": "f104r.45",
+          "text": "daiin olcheeo l s aiin otain ar chedy qokaiin otaiin otain",
+          "said": "f104r.45 quote"
+        },
+        {
+          "type": "quote",
+          "ref": "f103r.10",
+          "text": "daiin ol oain okeol chal okam chety shedy otaiin shedy teolshy oteedy sarain",
+          "said": "f103r.10 quote"
+        },
+        {
+          "type": "quote",
+          "ref": "f103r.23",
+          "text": "daiin sheckhy lchedy chckhy shol",
+          "said": "f103r.23 quote"
+        }
+      ],
+      "results": [
+        {
+          "type": "count",
+          "verdict": "correct",
+          "said": "three line-initial tokens of daiin on f104r",
+          "scope": "f104r–f104r",
+          "claimed": {
+            "initial": 3
+          },
+          "actual": [
+            {
+              "what": "f104r–f104r, exactly daiin",
+              "total": 5,
+              "final": 0,
+              "initial": 3
+            },
+            {
+              "what": "f104r, exactly daiin",
+              "total": 5,
+              "final": 0,
+              "initial": 3
+            }
+          ],
+          "n": 0
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f104r.14 quote",
+          "quoted": "daiin choaiin qokechy qotal cheo lor saiin olkeechey otal ol oeeal",
+          "line": "f104r.14: daiin choaiin qokechy qotal cheo lor saiin olkeechey otal ol oeeal",
+          "n": 1
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f104r.24 quote",
+          "quoted": "daiin char qotal okechol olkeeor olkeeodal lkaiin chalkeeedy qokam",
+          "line": "f104r.24: daiin char qotal okechol olkeeor olkeeodal lkaiin chalkeeedy qokam",
+          "n": 2
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f104r.45 quote",
+          "quoted": "daiin olcheeo l s aiin otain ar chedy qokaiin otaiin otain",
+          "line": "f104r.45: daiin olcheeo l s aiin otain ar chedy qokaiin otaiin otain",
+          "n": 3
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f103r.10 quote",
+          "quoted": "daiin ol oain okeol chal okam chety shedy otaiin shedy teolshy oteedy sarain",
+          "line": "f103r.10: daiin ol oain okeol chal okam chety shedy otaiin shedy teolshy oteedy sarain",
+          "n": 4
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f103r.23 quote",
+          "quoted": "daiin sheckhy lchedy chckhy shol",
+          "line": "f103r.23: daiin sheckhy lchedy chckhy shol",
+          "n": 5
+        }
+      ]
     }
   },
   "set_aside": {}
