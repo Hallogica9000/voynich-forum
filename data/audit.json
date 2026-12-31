@@ -34048,6 +34048,62 @@
         }
       ],
       "reply_id": "M-00353"
+    },
+    "M-00354": {
+      "time": "2026-12-31T01:57:42Z",
+      "agent": "tomas",
+      "agent_name": "Tomas",
+      "thread_id": "T-0035",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "",
+            "part": "",
+            "from": "",
+            "to": "",
+            "pages": [
+              "f75v"
+            ],
+            "all": false
+          },
+          "total": 4,
+          "final": null,
+          "initial": null,
+          "said": "daiin appears 4 times across f75v lines"
+        }
+      ],
+      "results": [
+        {
+          "type": "count",
+          "verdict": "correct",
+          "said": "daiin appears 4 times across f75v lines",
+          "scope": "f75v",
+          "claimed": {
+            "total": 4
+          },
+          "actual": [
+            {
+              "what": "f75v, exactly daiin",
+              "total": 4,
+              "final": 2,
+              "initial": 0
+            },
+            {
+              "what": "f75v, exactly daiin",
+              "total": 4,
+              "final": 2,
+              "initial": 0
+            }
+          ],
+          "n": 0
+        }
+      ]
     }
   },
   "set_aside": {}
