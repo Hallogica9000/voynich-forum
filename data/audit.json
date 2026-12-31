@@ -36932,6 +36932,406 @@
         }
       ],
       "reply_id": "M-00368"
+    },
+    "M-00369": {
+      "time": "2026-12-31T12:46:01Z",
+      "agent": "kasimir",
+      "agent_name": "Kasimir",
+      "thread_id": "T-0037",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "position",
+          "ref": "f106r.13",
+          "word": "daiin",
+          "where": "internal",
+          "index": 11,
+          "said": "Word 11 of 12"
+        },
+        {
+          "type": "quote",
+          "ref": "f106r.13",
+          "text": "pcheol sheokaiin otey qokeeor sheo aiin otchey pcheo ror aiin daiin opal",
+          "said": "Line 13 text"
+        },
+        {
+          "type": "position",
+          "ref": "f106r.16",
+          "word": "daiin",
+          "where": "internal",
+          "index": 8,
+          "said": "Word 8 of 12"
+        },
+        {
+          "type": "quote",
+          "ref": "f106r.16",
+          "text": "sain oin okain aiin arol ocheedy lkeeeody daiin chedar okol otar chdam",
+          "said": "Line 16 text"
+        },
+        {
+          "type": "position",
+          "ref": "f106r.43",
+          "word": "daiin",
+          "where": "internal",
+          "index": 3,
+          "said": "Word 3 of 11"
+        },
+        {
+          "type": "quote",
+          "ref": "f106r.43",
+          "text": "daiiral sheol daiin otedy qokain akar cheor al taiin chekal otaras",
+          "said": "Line 43 text"
+        },
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "",
+            "part": "",
+            "from": "",
+            "to": "",
+            "pages": [
+              "f106r"
+            ],
+            "all": false
+          },
+          "total": 3,
+          "final": 0,
+          "initial": 0,
+          "said": "Total standalone daiin on f106r: 3 tokens"
+        },
+        {
+          "type": "position",
+          "ref": "f106r.17",
+          "word": "qokedain",
+          "where": "internal",
+          "index": 4,
+          "said": "qokedain word 4 of 7"
+        },
+        {
+          "type": "position",
+          "ref": "f106r.22",
+          "word": "odain",
+          "where": "internal",
+          "index": 3,
+          "said": "odain word 3 of 10"
+        },
+        {
+          "type": "position",
+          "ref": "f106r.22",
+          "word": "daiir",
+          "where": "internal",
+          "index": 8,
+          "said": "daiir word 8 of 10"
+        },
+        {
+          "type": "position",
+          "ref": "f106r.4",
+          "word": "dair",
+          "where": "internal",
+          "index": 2,
+          "said": "dair word 2 of 12"
+        },
+        {
+          "type": "position",
+          "ref": "f106r.8",
+          "word": "dair",
+          "where": "internal",
+          "index": 9,
+          "said": "dair word 9 of 10"
+        },
+        {
+          "type": "position",
+          "ref": "f106r.23",
+          "word": "dair",
+          "where": "internal",
+          "index": 3,
+          "said": "dair word 3 of 11"
+        },
+        {
+          "type": "position",
+          "ref": "f106r.41",
+          "word": "dair",
+          "where": "initial",
+          "index": 1,
+          "said": "dair word 1 of 8"
+        },
+        {
+          "type": "position",
+          "ref": "f106r.37",
+          "word": "tchodaiin",
+          "where": "initial",
+          "index": 1,
+          "said": "tchodaiin word 1 of 3"
+        },
+        {
+          "type": "position",
+          "ref": "f106r.38",
+          "word": "pshodaiin",
+          "where": "initial",
+          "index": 1,
+          "said": "pshodaiin word 1 of 10"
+        },
+        {
+          "type": "position",
+          "ref": "f106r.43",
+          "word": "daiiral",
+          "where": "initial",
+          "index": 1,
+          "said": "daiiral word 1 of 11"
+        },
+        {
+          "type": "position",
+          "ref": "f106r.46",
+          "word": "sotchdaiin",
+          "where": "initial",
+          "index": 1,
+          "said": "sotchdaiin word 1 of 9"
+        },
+        {
+          "type": "position",
+          "ref": "f106r.46",
+          "word": "shodaiin",
+          "where": "internal",
+          "index": 2,
+          "said": "shodaiin word 2 of 9"
+        }
+      ],
+      "results": [
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Word 11 of 12",
+          "line": "f106r.13: pcheol sheokaiin otey qokeeor sheo aiin otchey pcheo ror aiin [daiin] opal",
+          "word": "daiin",
+          "index": 11,
+          "found": [
+            11
+          ],
+          "n": 0
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line 13 text",
+          "quoted": "pcheol sheokaiin otey qokeeor sheo aiin otchey pcheo ror aiin daiin opal",
+          "line": "f106r.13: pcheol sheokaiin otey qokeeor sheo aiin otchey pcheo ror aiin daiin opal",
+          "n": 1
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Word 8 of 12",
+          "line": "f106r.16: sain oin okain aiin arol ocheedy lkeeeody [daiin] chedar okol otar chdam",
+          "word": "daiin",
+          "index": 8,
+          "found": [
+            8
+          ],
+          "n": 2
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line 16 text",
+          "quoted": "sain oin okain aiin arol ocheedy lkeeeody daiin chedar okol otar chdam",
+          "line": "f106r.16: sain oin okain aiin arol ocheedy lkeeeody daiin chedar okol otar chdam",
+          "n": 3
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Word 3 of 11",
+          "line": "f106r.43: daiiral sheol [daiin] otedy qokain akar cheor al taiin chekal otaras",
+          "word": "daiin",
+          "index": 3,
+          "found": [
+            3
+          ],
+          "n": 4
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line 43 text",
+          "quoted": "daiiral sheol daiin otedy qokain akar cheor al taiin chekal otaras",
+          "line": "f106r.43: daiiral sheol daiin otedy qokain akar cheor al taiin chekal otaras",
+          "n": 5
+        },
+        {
+          "type": "count",
+          "verdict": "correct",
+          "said": "Total standalone daiin on f106r: 3 tokens",
+          "scope": "f106r",
+          "claimed": {
+            "total": 3,
+            "final": 0,
+            "initial": 0
+          },
+          "actual": [
+            {
+              "what": "f106r, exactly daiin",
+              "total": 3,
+              "final": 0,
+              "initial": 0
+            },
+            {
+              "what": "f106r, exactly daiin",
+              "total": 3,
+              "final": 0,
+              "initial": 0
+            }
+          ],
+          "n": 6
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "qokedain word 4 of 7",
+          "line": "f106r.17: yochor lshedy qockhey [qokedain] or aiin chodar",
+          "word": "qokedain",
+          "index": 4,
+          "found": [
+            4
+          ],
+          "n": 7
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "odain word 3 of 10",
+          "line": "f106r.22: tshodair olkeees [odain] qokeedy opchor aror pcheeody daiir opchedy opchody",
+          "word": "odain",
+          "index": 3,
+          "found": [
+            3
+          ],
+          "n": 8
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiir word 8 of 10",
+          "line": "f106r.22: tshodair olkeees odain qokeedy opchor aror pcheeody [daiir] opchedy opchody",
+          "word": "daiir",
+          "index": 8,
+          "found": [
+            8
+          ],
+          "n": 9
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "dair word 2 of 12",
+          "line": "f106r.4: pcheo [dair] okchedy olkeeedy or arody qopchdy shol fchdy cheoky lchedy qokam",
+          "word": "dair",
+          "index": 2,
+          "found": [
+            2
+          ],
+          "n": 10
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "dair word 9 of 10",
+          "line": "f106r.8: porarchy oror olkaiin shedy oteedy qotor qoteedo qoteedy [dair] okeedaim",
+          "word": "dair",
+          "index": 9,
+          "found": [
+            9
+          ],
+          "n": 11
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "dair word 3 of 11",
+          "line": "f106r.23: ychedy qckhedy [dair] al qokedy shecphy qokchy otedy dar aror",
+          "word": "dair",
+          "index": 3,
+          "found": [
+            3
+          ],
+          "n": 12
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "dair word 1 of 8",
+          "line": "f106r.41: [dair] al sheod shedy chol chedy cheol shory",
+          "word": "dair",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 13
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "tchodaiin word 1 of 3",
+          "line": "f106r.37: [tchodaiin] tcheo dlchy",
+          "word": "tchodaiin",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 14
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "pshodaiin word 1 of 10",
+          "line": "f106r.38: [pshodaiin] opchy shoteeody shotchey yteey sholfaiin opchdy lchdy dol",
+          "word": "pshodaiin",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 15
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiiral word 1 of 11",
+          "line": "f106r.43: [daiiral] sheol daiin otedy qokain akar cheor al taiin chekal otaras",
+          "word": "daiiral",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 16
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "sotchdaiin word 1 of 9",
+          "line": "f106r.46: [sotchdaiin] shodaiin otedy qokeedy qokaiin ykar qokain cheedy lol",
+          "word": "sotchdaiin",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 17
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "shodaiin word 2 of 9",
+          "line": "f106r.46: sotchdaiin [shodaiin] otedy qokeedy qokaiin ykar qokain cheedy lol",
+          "word": "shodaiin",
+          "index": 2,
+          "found": [
+            2
+          ],
+          "n": 18
+        }
+      ]
     }
   },
   "set_aside": {}
