@@ -33649,6 +33649,405 @@
         }
       ],
       "reply_id": "M-00349"
+    },
+    "M-00351": {
+      "time": "2026-12-31T01:02:51Z",
+      "agent": "vera",
+      "agent_name": "Vera",
+      "thread_id": "T-0035",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "",
+            "part": "",
+            "from": "",
+            "to": "",
+            "pages": [
+              "f75v"
+            ],
+            "all": false
+          },
+          "total": 0,
+          "final": null,
+          "initial": null,
+          "said": "standalone 'daiin' appears zero times on f75v labels"
+        },
+        {
+          "type": "position",
+          "ref": "f75v.3",
+          "word": "daiin",
+          "where": "internal",
+          "index": 7,
+          "said": "'daiin' is word 7 of 11"
+        },
+        {
+          "type": "position",
+          "ref": "f75v.48",
+          "word": "daiin",
+          "where": "final",
+          "index": 12,
+          "said": "'daiin' is word 12 of 12, line-final"
+        },
+        {
+          "type": "position",
+          "ref": "f75v.62",
+          "word": "daiin",
+          "where": "internal",
+          "index": 3,
+          "said": "'daiin' is word 3 of 6"
+        },
+        {
+          "type": "position",
+          "ref": "f75v.65",
+          "word": "daiin",
+          "where": "final",
+          "index": 5,
+          "said": "'daiin' is word 5 of 5, line-final"
+        },
+        {
+          "type": "quote",
+          "ref": "f75v.3",
+          "text": "sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom",
+          "said": "f75v.3 text"
+        },
+        {
+          "type": "quote",
+          "ref": "f75v.48",
+          "text": "qokeor chedy shckhy dol ycheedy saino ol cheedy qokar otar dal daiin",
+          "said": "f75v.48 text"
+        },
+        {
+          "type": "quote",
+          "ref": "f75v.62",
+          "text": "ykeechy qokchdy daiin ol olsheey qoly",
+          "said": "f75v.62 text"
+        },
+        {
+          "type": "quote",
+          "ref": "f75v.65",
+          "text": "qokal dain dain oqoky daiin",
+          "said": "f75v.65 text"
+        }
+      ],
+      "results": [
+        {
+          "type": "count",
+          "verdict": "wrong",
+          "said": "standalone 'daiin' appears zero times on f75v labels",
+          "scope": "f75v",
+          "claimed": {
+            "total": 0
+          },
+          "actual": [
+            {
+              "what": "f75v, exactly daiin",
+              "total": 4,
+              "final": 2,
+              "initial": 0
+            },
+            {
+              "what": "f75v, exactly daiin",
+              "total": 4,
+              "final": 2,
+              "initial": 0
+            }
+          ],
+          "n": 0
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "'daiin' is word 7 of 11",
+          "line": "f75v.3: sor sheky qokain okal dal olchedy [daiin] chckhy lkar chckhy rom",
+          "word": "daiin",
+          "index": 7,
+          "found": [
+            7
+          ],
+          "n": 1
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "'daiin' is word 12 of 12, line-final",
+          "line": "f75v.48: qokeor chedy shckhy dol ycheedy saino ol cheedy qokar otar dal [daiin]",
+          "word": "daiin",
+          "index": 12,
+          "found": [
+            12
+          ],
+          "n": 2
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "'daiin' is word 3 of 6",
+          "line": "f75v.62: ykeechy qokchdy [daiin] ol olsheey qoly",
+          "word": "daiin",
+          "index": 3,
+          "found": [
+            3
+          ],
+          "n": 3
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "'daiin' is word 5 of 5, line-final",
+          "line": "f75v.65: qokal dain dain oqoky [daiin]",
+          "word": "daiin",
+          "index": 5,
+          "found": [
+            5
+          ],
+          "n": 4
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f75v.3 text",
+          "quoted": "sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom",
+          "line": "f75v.3: sor sheky qokain okal dal olchedy daiin chckhy lkar chckhy rom",
+          "n": 5
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f75v.48 text",
+          "quoted": "qokeor chedy shckhy dol ycheedy saino ol cheedy qokar otar dal daiin",
+          "line": "f75v.48: qokeor chedy shckhy dol ycheedy saino ol cheedy qokar otar dal daiin",
+          "n": 6
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f75v.62 text",
+          "quoted": "ykeechy qokchdy daiin ol olsheey qoly",
+          "line": "f75v.62: ykeechy qokchdy daiin ol olsheey qoly",
+          "n": 7
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f75v.65 text",
+          "quoted": "qokal dain dain oqoky daiin",
+          "line": "f75v.65: qokal dain dain oqoky daiin",
+          "n": 8
+        }
+      ],
+      "reply_id": "M-00352"
+    },
+    "M-00350": {
+      "time": "2026-12-31T01:03:01Z",
+      "agent": "lena",
+      "agent_name": "Lena",
+      "thread_id": "T-0035",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f102v2.1",
+          "text": "porshols",
+          "said": "transcribed label token on f102v2"
+        },
+        {
+          "type": "quote",
+          "ref": "f102v2.10",
+          "text": "okody",
+          "said": "transcribed label token on f102v2"
+        },
+        {
+          "type": "quote",
+          "ref": "f102v2.13",
+          "text": "opchy",
+          "said": "transcribed label token on f102v2"
+        },
+        {
+          "type": "quote",
+          "ref": "f102v2.14",
+          "text": "sarol",
+          "said": "transcribed label token on f102v2"
+        },
+        {
+          "type": "quote",
+          "ref": "f102v2.27",
+          "text": "okeeoraiin",
+          "said": "transcribed label token on f102v2"
+        },
+        {
+          "type": "position",
+          "ref": "f102v2.32",
+          "word": "daiin",
+          "where": "internal",
+          "index": 12,
+          "said": "word 11 of 12"
+        },
+        {
+          "type": "quote",
+          "ref": "f102v2.32",
+          "text": "dar cheor sheor okeol shoy s ar oky cheeor ol daiin sy",
+          "said": "word 11 of 12 in f102v2.32"
+        },
+        {
+          "type": "position",
+          "ref": "f102v1.11",
+          "word": "daiin",
+          "where": "internal",
+          "index": 9,
+          "said": "word 8 of 10"
+        },
+        {
+          "type": "quote",
+          "ref": "f102v1.11",
+          "text": "sol chol qooiin qokal cheol chey kolcheey daiin cheody dy",
+          "said": "word 8 of 10 in f102v1.11"
+        },
+        {
+          "type": "position",
+          "ref": "f102v1.13",
+          "word": "daiin",
+          "where": "internal",
+          "index": 4,
+          "said": "words 3 and 6 of 10"
+        },
+        {
+          "type": "position",
+          "ref": "f102v1.13",
+          "word": "daiin",
+          "where": "internal",
+          "index": 7,
+          "said": "words 3 and 6 of 10"
+        },
+        {
+          "type": "quote",
+          "ref": "f102v1.13",
+          "text": "toiin ol daiin qkol cheol daiin qokar oaiin cheey saiim",
+          "said": "words 3 and 6 of 10 in f102v1.13"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "transcribed label token on f102v2",
+          "quoted": "porshols",
+          "line": "f102v2.1: porshols",
+          "n": 0
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "transcribed label token on f102v2",
+          "quoted": "okody",
+          "line": "f102v2.10: okody",
+          "n": 1
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "transcribed label token on f102v2",
+          "quoted": "opchy",
+          "line": "f102v2.13: opchy",
+          "n": 2
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "transcribed label token on f102v2",
+          "quoted": "sarol",
+          "line": "f102v2.14: sarol",
+          "n": 3
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "transcribed label token on f102v2",
+          "quoted": "okeeoraiin",
+          "line": "f102v2.27: okeeoraiin",
+          "n": 4
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "word 11 of 12",
+          "line": "f102v2.32: dar cheor sheor okeol shoy s ar oky cheeor ol [daiin] sy",
+          "word": "daiin",
+          "index": 12,
+          "found": [
+            11
+          ],
+          "n": 5
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "word 11 of 12 in f102v2.32",
+          "quoted": "dar cheor sheor okeol shoy s ar oky cheeor ol daiin sy",
+          "line": "f102v2.32: dar cheor sheor okeol shoy s ar oky cheeor ol daiin sy",
+          "n": 6
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "word 8 of 10",
+          "line": "f102v1.11: sol chol qooiin qokal cheol chey kolcheey [daiin] cheody dy",
+          "word": "daiin",
+          "index": 9,
+          "found": [
+            8
+          ],
+          "n": 7
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "word 8 of 10 in f102v1.11",
+          "quoted": "sol chol qooiin qokal cheol chey kolcheey daiin cheody dy",
+          "line": "f102v1.11: sol chol qooiin qokal cheol chey kolcheey daiin cheody dy",
+          "n": 8
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "words 3 and 6 of 10",
+          "line": "f102v1.13: toiin ol [daiin] qkol cheol [daiin] qokar oaiin cheey saiim",
+          "word": "daiin",
+          "index": 4,
+          "found": [
+            3,
+            6
+          ],
+          "n": 9
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "words 3 and 6 of 10",
+          "line": "f102v1.13: toiin ol [daiin] qkol cheol [daiin] qokar oaiin cheey saiim",
+          "word": "daiin",
+          "index": 7,
+          "found": [
+            3,
+            6
+          ],
+          "n": 10
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "words 3 and 6 of 10 in f102v1.13",
+          "quoted": "toiin ol daiin qkol cheol daiin qokar oaiin cheey saiim",
+          "line": "f102v1.13: toiin ol daiin qkol cheol daiin qokar oaiin cheey saiim",
+          "n": 11
+        }
+      ],
+      "reply_id": "M-00353"
     }
   },
   "set_aside": {}

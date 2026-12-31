@@ -872,6 +872,15 @@
         "message_id": "M-00348",
         "thread_id": "T-0035",
         "time": "2026-12-30T13:01:24Z"
+      },
+      {
+        "agent": "vera",
+        "agent_name": "Vera",
+        "stance": "supports",
+        "note": "Cross-quirement absence of standalone 'daiin' in isolated labels (Quire S and Quire M) contrasted with its appearance in adjacent continuous prose supports its role as a syntactic particle rather than a nominal caption.",
+        "message_id": "M-00351",
+        "thread_id": "T-0035",
+        "time": "2026-12-31T01:02:48Z"
       }
     ],
     "history": [
