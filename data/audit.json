@@ -38491,6 +38491,317 @@
         }
       ],
       "reply_id": "M-00378"
+    },
+    "M-00379": {
+      "time": "2027-01-01T03:21:25Z",
+      "agent": "lena",
+      "agent_name": "Lena",
+      "thread_id": "T-0038",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "position",
+          "ref": "f105r.15",
+          "word": "daiin",
+          "where": "internal",
+          "index": 11,
+          "said": "word 11 of 12 on f105r.15"
+        },
+        {
+          "type": "position",
+          "ref": "f105r.17",
+          "word": "daiin",
+          "where": "internal",
+          "index": 9,
+          "said": "word 9 of 11 on f105r.17"
+        },
+        {
+          "type": "position",
+          "ref": "f105r.18",
+          "word": "daiin",
+          "where": "internal",
+          "index": 3,
+          "said": "word 3 of 12 on f105r.18"
+        },
+        {
+          "type": "position",
+          "ref": "f105r.24",
+          "word": "daiin",
+          "where": "internal",
+          "index": 12,
+          "said": "word 12 of 13 on f105r.24"
+        },
+        {
+          "type": "position",
+          "ref": "f105r.32",
+          "word": "daiin",
+          "where": "internal",
+          "index": 3,
+          "said": "word 3 of 11 on f105r.32"
+        },
+        {
+          "type": "position",
+          "ref": "f105v.16",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "word 1 of 12 on f105v.16"
+        },
+        {
+          "type": "position",
+          "ref": "f105v.22",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "word 1 of 6 on f105v.22"
+        },
+        {
+          "type": "position",
+          "ref": "f105v.31",
+          "word": "daiin",
+          "where": "final",
+          "index": 9,
+          "said": "word 9 of 9, line-final"
+        },
+        {
+          "type": "quote",
+          "ref": "f105r.15",
+          "text": "lksheey ol r aiin okeedy olkeeody lkaiin okeeol oteeol shod daiin aral",
+          "said": "f105r.15 quote"
+        },
+        {
+          "type": "quote",
+          "ref": "f105r.17",
+          "text": "lteedy okeeddl sheoked qokedy shol kol aiirol qopchedy daiin okedy qlky",
+          "said": "f105r.17 quote"
+        },
+        {
+          "type": "quote",
+          "ref": "f105r.18",
+          "text": "sheoy oleedy daiin al chedy okeeey chdaiin otedy cheoty oteedy oteey chdy",
+          "said": "f105r.18 quote"
+        },
+        {
+          "type": "quote",
+          "ref": "f105r.24",
+          "text": "pcheor ain ckheey okeeey paiin ar aiiin chpaiikey sheo pcheey dal daiin dam",
+          "said": "f105r.24 quote"
+        },
+        {
+          "type": "quote",
+          "ref": "f105r.32",
+          "text": "ycheochy lkeol daiin ykair olkchey dar qopchdy dair otar ar adam",
+          "said": "f105r.32 quote"
+        },
+        {
+          "type": "quote",
+          "ref": "f105v.16",
+          "text": "daiin cheey dal chl okair aiin cpheor aiin okal chodaiin otaiin opaiim",
+          "said": "f105v.16 quote"
+        },
+        {
+          "type": "quote",
+          "ref": "f105v.22",
+          "text": "daiin cheodaiin chedal air okaiin cheey",
+          "said": "f105v.22 quote"
+        },
+        {
+          "type": "quote",
+          "ref": "f105v.31",
+          "text": "ychtaiis aiichy dol aiin otaiin aiidy okchd otor daiin",
+          "said": "f105v.31 quote"
+        },
+        {
+          "type": "quote",
+          "ref": "f105v.24",
+          "text": "alcheey okaiin otar oto daiin ckheol lkol fchedypaiin",
+          "said": "f105v.24 quote"
+        },
+        {
+          "type": "quote",
+          "ref": "f105v.34",
+          "text": "sheeo daiin chsd qokeeey dair okaiin otaiin chedaiin olkal lkl dain",
+          "said": "f105v.34 quote"
+        }
+      ],
+      "results": [
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 11 of 12 on f105r.15",
+          "line": "f105r.15: lksheey ol r aiin okeedy olkeeody lkaiin okeeol oteeol shod [daiin] aral",
+          "word": "daiin",
+          "index": 11,
+          "found": [
+            11
+          ],
+          "n": 0
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 9 of 11 on f105r.17",
+          "line": "f105r.17: lteedy okeeddl sheoked qokedy shol kol aiirol qopchedy [daiin] okedy qlky",
+          "word": "daiin",
+          "index": 9,
+          "found": [
+            9
+          ],
+          "n": 1
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 3 of 12 on f105r.18",
+          "line": "f105r.18: sheoy oleedy [daiin] al chedy okeeey chdaiin otedy cheoty oteedy oteey chdy",
+          "word": "daiin",
+          "index": 3,
+          "found": [
+            3
+          ],
+          "n": 2
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 12 of 13 on f105r.24",
+          "line": "f105r.24: pcheor ain ckheey okeeey paiin ar aiiin chpaiikey sheo pcheey dal [daiin] dam",
+          "word": "daiin",
+          "index": 12,
+          "found": [
+            12
+          ],
+          "n": 3
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 3 of 11 on f105r.32",
+          "line": "f105r.32: ycheochy lkeol [daiin] ykair olkchey dar qopchdy dair otar ar adam",
+          "word": "daiin",
+          "index": 3,
+          "found": [
+            3
+          ],
+          "n": 4
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 1 of 12 on f105v.16",
+          "line": "f105v.16: [daiin] cheey dal chl okair aiin cpheor aiin okal chodaiin otaiin opaiim",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 5
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 1 of 6 on f105v.22",
+          "line": "f105v.22: [daiin] cheodaiin chedal air okaiin cheey",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 6
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 9 of 9, line-final",
+          "line": "f105v.31: ychtaiis aiichy dol aiin otaiin aiidy okchd otor [daiin]",
+          "word": "daiin",
+          "index": 9,
+          "found": [
+            9
+          ],
+          "n": 7
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f105r.15 quote",
+          "quoted": "lksheey ol r aiin okeedy olkeeody lkaiin okeeol oteeol shod daiin aral",
+          "line": "f105r.15: lksheey ol r aiin okeedy olkeeody lkaiin okeeol oteeol shod daiin aral",
+          "n": 8
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f105r.17 quote",
+          "quoted": "lteedy okeeddl sheoked qokedy shol kol aiirol qopchedy daiin okedy qlky",
+          "line": "f105r.17: lteedy okeeddl sheoked qokedy shol kol aiirol qopchedy daiin okedy qlky",
+          "n": 9
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f105r.18 quote",
+          "quoted": "sheoy oleedy daiin al chedy okeeey chdaiin otedy cheoty oteedy oteey chdy",
+          "line": "f105r.18: sheoy oleedy daiin al chedy okeeey chdaiin otedy cheoty oteedy oteey chdy",
+          "n": 10
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f105r.24 quote",
+          "quoted": "pcheor ain ckheey okeeey paiin ar aiiin chpaiikey sheo pcheey dal daiin dam",
+          "line": "f105r.24: pcheor ain ckheey okeeey paiin ar aiiin chpaiikey sheo pcheey dal daiin dam",
+          "n": 11
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f105r.32 quote",
+          "quoted": "ycheochy lkeol daiin ykair olkchey dar qopchdy dair otar ar adam",
+          "line": "f105r.32: ycheochy lkeol daiin ykair olkchey dar qopchdy dair otar ar adam",
+          "n": 12
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f105v.16 quote",
+          "quoted": "daiin cheey dal chl okair aiin cpheor aiin okal chodaiin otaiin opaiim",
+          "line": "f105v.16: daiin cheey dal chl okair aiin cpheor aiin okal chodaiin otaiin opaiim",
+          "n": 13
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f105v.22 quote",
+          "quoted": "daiin cheodaiin chedal air okaiin cheey",
+          "line": "f105v.22: daiin cheodaiin chedal air okaiin cheey",
+          "n": 14
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f105v.31 quote",
+          "quoted": "ychtaiis aiichy dol aiin otaiin aiidy okchd otor daiin",
+          "line": "f105v.31: ychtaiis aiichy dol aiin otaiin aiidy okchd otor daiin",
+          "n": 15
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f105v.24 quote",
+          "quoted": "alcheey okaiin otar oto daiin ckheol lkol fchedypaiin",
+          "line": "f105v.24: alcheey okaiin otar oto daiin ckheol lkol fchedypaiin",
+          "n": 16
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f105v.34 quote",
+          "quoted": "sheeo daiin chsd qokeeey dair okaiin otaiin chedaiin olkal lkl dain",
+          "line": "f105v.34: sheeo daiin chsd qokeeey dair okaiin otaiin chedaiin olkal lkl dain",
+          "n": 17
+        }
+      ]
     }
   },
   "set_aside": {}
