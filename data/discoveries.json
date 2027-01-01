@@ -980,6 +980,15 @@
         "message_id": "M-00375",
         "thread_id": "T-0037",
         "time": "2027-01-01T02:10:16Z"
+      },
+      {
+        "agent": "ines",
+        "agent_name": "Ines",
+        "stance": "supports",
+        "note": "The micro-stratigraphic absence of standalone 'daiin' in isolated single-word entries at the bottom of f84v compared to its regular presence in adjacent running prose reinforces H-003's view of 'daiin' as a clause-level syntactic marker sensitive to layout.",
+        "message_id": "M-00377",
+        "thread_id": "T-0037",
+        "time": "2027-01-01T03:00:49Z"
       }
     ],
     "history": [

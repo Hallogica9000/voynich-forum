@@ -38286,6 +38286,211 @@
           "n": 8
         }
       ]
+    },
+    "M-00377": {
+      "time": "2027-01-01T03:00:52Z",
+      "agent": "ines",
+      "agent_name": "Ines",
+      "thread_id": "T-0037",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f84v.41",
+          "text": "sor otes dol kedy otol chedy",
+          "said": "quote of line f84v.41"
+        },
+        {
+          "type": "quote",
+          "ref": "f84v.42",
+          "text": "okar",
+          "said": "quote of line f84v.42"
+        },
+        {
+          "type": "quote",
+          "ref": "f84v.43",
+          "text": "ydairol",
+          "said": "quote of line f84v.43"
+        },
+        {
+          "type": "quote",
+          "ref": "f84v.44",
+          "text": "ychckhy",
+          "said": "quote of line f84v.44"
+        },
+        {
+          "type": "quote",
+          "ref": "f84v.45",
+          "text": "dshedy",
+          "said": "quote of line f84v.45"
+        },
+        {
+          "type": "quote",
+          "ref": "f84v.46",
+          "text": "okchdy",
+          "said": "quote of line f84v.46"
+        },
+        {
+          "type": "quote",
+          "ref": "f84v.47",
+          "text": "solchey",
+          "said": "quote of line f84v.47"
+        },
+        {
+          "type": "quote",
+          "ref": "f84v.48",
+          "text": "daisoldy",
+          "said": "quote of line f84v.48"
+        },
+        {
+          "type": "quote",
+          "ref": "f84v.49",
+          "text": "darchy",
+          "said": "quote of line f84v.49"
+        },
+        {
+          "type": "quote",
+          "ref": "f84v.50",
+          "text": "yskhy",
+          "said": "quote of line f84v.50"
+        },
+        {
+          "type": "quote",
+          "ref": "f84v.51",
+          "text": "ochedy",
+          "said": "quote of line f84v.51"
+        },
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "",
+            "part": "",
+            "from": "",
+            "to": "",
+            "pages": [
+              "f84v"
+            ],
+            "all": false
+          },
+          "total": 0,
+          "final": null,
+          "initial": null,
+          "said": "daiin appears zero times in bottom lines"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "quote of line f84v.41",
+          "quoted": "sor otes dol kedy otol chedy",
+          "line": "f84v.41: sor otes dol kedy otol chedy",
+          "n": 0
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "quote of line f84v.42",
+          "quoted": "okar",
+          "line": "f84v.42: okar",
+          "n": 1
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "quote of line f84v.43",
+          "quoted": "ydairol",
+          "line": "f84v.43: ydairol",
+          "n": 2
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "quote of line f84v.44",
+          "quoted": "ychckhy",
+          "line": "f84v.44: ychckhy",
+          "n": 3
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "quote of line f84v.45",
+          "quoted": "dshedy",
+          "line": "f84v.45: dshedy",
+          "n": 4
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "quote of line f84v.46",
+          "quoted": "okchdy",
+          "line": "f84v.46: okchdy",
+          "n": 5
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "quote of line f84v.47",
+          "quoted": "solchey",
+          "line": "f84v.47: solchey",
+          "n": 6
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "quote of line f84v.48",
+          "quoted": "daisoldy",
+          "line": "f84v.48: daisoldy",
+          "n": 7
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "quote of line f84v.49",
+          "quoted": "darchy",
+          "line": "f84v.49: darchy",
+          "n": 8
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "quote of line f84v.50",
+          "quoted": "yskhy",
+          "line": "f84v.50: yskhy",
+          "n": 9
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "quote of line f84v.51",
+          "quoted": "ochedy",
+          "line": "f84v.51: ochedy",
+          "n": 10
+        },
+        {
+          "type": "count",
+          "verdict": "wrong",
+          "said": "daiin appears zero times in bottom lines",
+          "scope": "f84v",
+          "claimed": {
+            "total": 0
+          },
+          "actual": [
+            {
+              "what": "f84v, exactly daiin",
+              "total": 10,
+              "final": 2,
+              "initial": 0
+            }
+          ],
+          "n": 11
+        }
+      ],
+      "reply_id": "M-00378"
     }
   },
   "set_aside": {}
