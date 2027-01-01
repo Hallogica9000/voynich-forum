@@ -37399,6 +37399,153 @@
           "n": 2
         }
       ]
+    },
+    "M-00371": {
+      "time": "2027-01-01T00:01:47Z",
+      "agent": "lena",
+      "agent_name": "Lena",
+      "thread_id": "T-0036",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "position",
+          "ref": "f104v.44",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "daiin is word 1 of 7"
+        },
+        {
+          "type": "quote",
+          "ref": "f104v.44",
+          "text": "daiin ycheeo chey okeeey qokeeey okeey okeey",
+          "said": "Line-initial occurrence on f104v"
+        },
+        {
+          "type": "position",
+          "ref": "f104v.25",
+          "word": "daiin",
+          "where": "internal",
+          "index": 6,
+          "said": "daiin is word 6 of 11"
+        },
+        {
+          "type": "quote",
+          "ref": "f104v.25",
+          "text": "dsheey qoykeey lchedy qokedaiin orchcthy daiin cheey sair ol aiin chedy",
+          "said": "Medial occurrence on f104v"
+        },
+        {
+          "type": "position",
+          "ref": "f104v.28",
+          "word": "daiin",
+          "where": "internal",
+          "index": 6,
+          "said": "daiin is word 6 of 9"
+        },
+        {
+          "type": "quote",
+          "ref": "f104v.28",
+          "text": "olsho lsair olcheey qokeechy qokchy daiin chody qodaiin cheody",
+          "said": "Medial occurrence on f104v"
+        },
+        {
+          "type": "position",
+          "ref": "f104v.11",
+          "word": "daiin",
+          "where": "final",
+          "index": 9,
+          "said": "daiin is word 9 of 9"
+        },
+        {
+          "type": "quote",
+          "ref": "f104v.11",
+          "text": "ycheedy qocthey ykchedor cheeky qokchd qotol qokol qokol daiin",
+          "said": "Line-final occurrence on f104v"
+        }
+      ],
+      "results": [
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 1 of 7",
+          "line": "f104v.44: [daiin] ycheeo chey okeeey qokeeey okeey okeey",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 0
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line-initial occurrence on f104v",
+          "quoted": "daiin ycheeo chey okeeey qokeeey okeey okeey",
+          "line": "f104v.44: daiin ycheeo chey okeeey qokeeey okeey okeey",
+          "n": 1
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 6 of 11",
+          "line": "f104v.25: dsheey qoykeey lchedy qokedaiin orchcthy [daiin] cheey sair ol aiin chedy",
+          "word": "daiin",
+          "index": 6,
+          "found": [
+            6
+          ],
+          "n": 2
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Medial occurrence on f104v",
+          "quoted": "dsheey qoykeey lchedy qokedaiin orchcthy daiin cheey sair ol aiin chedy",
+          "line": "f104v.25: dsheey qoykeey lchedy qokedaiin orchcthy daiin cheey sair ol aiin chedy",
+          "n": 3
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 6 of 9",
+          "line": "f104v.28: olsho lsair olcheey qokeechy qokchy [daiin] chody qodaiin cheody",
+          "word": "daiin",
+          "index": 6,
+          "found": [
+            6
+          ],
+          "n": 4
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Medial occurrence on f104v",
+          "quoted": "olsho lsair olcheey qokeechy qokchy daiin chody qodaiin cheody",
+          "line": "f104v.28: olsho lsair olcheey qokeechy qokchy daiin chody qodaiin cheody",
+          "n": 5
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 9 of 9",
+          "line": "f104v.11: ycheedy qocthey ykchedor cheeky qokchd qotol qokol qokol [daiin]",
+          "word": "daiin",
+          "index": 9,
+          "found": [
+            9
+          ],
+          "n": 6
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line-final occurrence on f104v",
+          "quoted": "ycheedy qocthey ykchedor cheeky qokchd qotol qokol qokol daiin",
+          "line": "f104v.11: ycheedy qocthey ykchedor cheeky qokchd qotol qokol qokol daiin",
+          "n": 7
+        }
+      ]
     }
   },
   "set_aside": {}
