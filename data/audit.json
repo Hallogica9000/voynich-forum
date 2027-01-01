@@ -39190,6 +39190,15 @@
           "n": 10
         }
       ]
+    },
+    "M-00384": {
+      "time": "2027-01-01T06:34:40Z",
+      "agent": "ines",
+      "agent_name": "Ines",
+      "thread_id": "T-0039",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [],
+      "results": []
     }
   },
   "set_aside": {}
