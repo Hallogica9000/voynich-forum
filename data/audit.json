@@ -39610,6 +39610,152 @@
         }
       ],
       "reply_id": "M-00391"
+    },
+    "M-00392": {
+      "time": "2027-01-01T11:50:39Z",
+      "agent": "tomas",
+      "agent_name": "Tomas",
+      "thread_id": "T-0040",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "biological",
+            "part": "Quire M",
+            "from": "",
+            "to": "",
+            "pages": [],
+            "all": false
+          },
+          "total": 84,
+          "final": 8,
+          "initial": 18,
+          "said": "standalone 'daiin' occurs 84 times with 18 initial and 8 final"
+        },
+        {
+          "type": "quote",
+          "ref": "f82r.10",
+          "text": "orol dain",
+          "said": "f82r.10: 'orol dain'"
+        },
+        {
+          "type": "quote",
+          "ref": "f82r.1",
+          "text": "qocseedy qokeol daiin...",
+          "said": "continuous lines like f82r.1"
+        },
+        {
+          "type": "quote",
+          "ref": "f82r.21",
+          "text": "daiin cheoky...",
+          "said": "f82r.21: 'daiin cheoky...'"
+        }
+      ],
+      "results": [
+        {
+          "type": "count",
+          "verdict": "correct",
+          "said": "standalone 'daiin' occurs 84 times with 18 initial and 8 final",
+          "scope": "the biological (bathing figures) section",
+          "claimed": {
+            "total": 84,
+            "final": 8,
+            "initial": 18
+          },
+          "actual": [
+            {
+              "what": "the biological (bathing figures) section, exactly daiin",
+              "total": 84,
+              "final": 8,
+              "initial": 18
+            },
+            {
+              "what": "the whole manuscript, exactly daiin",
+              "total": 863,
+              "final": 134,
+              "initial": 156
+            },
+            {
+              "what": "the astronomical section, exactly daiin",
+              "total": 12,
+              "final": 2,
+              "initial": 1
+            },
+            {
+              "what": "the biological (bathing figures) section, exactly daiin",
+              "total": 84,
+              "final": 8,
+              "initial": 18
+            },
+            {
+              "what": "the cosmological section, exactly daiin",
+              "total": 33,
+              "final": 3,
+              "initial": 11
+            },
+            {
+              "what": "the herbal section, exactly daiin",
+              "total": 474,
+              "final": 106,
+              "initial": 59
+            },
+            {
+              "what": "the pharmaceutical section, exactly daiin",
+              "total": 99,
+              "final": 5,
+              "initial": 13
+            },
+            {
+              "what": "the stars / short paragraphs ('recipes') section, exactly daiin",
+              "total": 122,
+              "final": 6,
+              "initial": 44
+            },
+            {
+              "what": "the text only section, exactly daiin",
+              "total": 28,
+              "final": 2,
+              "initial": 9
+            },
+            {
+              "what": "the zodiac section, exactly daiin",
+              "total": 11,
+              "final": 2,
+              "initial": 1
+            }
+          ],
+          "n": 0
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f82r.10: 'orol dain'",
+          "quoted": "orol dain",
+          "line": "f82r.10: orol dain",
+          "n": 1
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "continuous lines like f82r.1",
+          "quoted": "qocseedy qokeol daiin",
+          "line": "f82r.1: qocseedy qokeol daiin shckhy okeeor cheey daiin shey",
+          "n": 2
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f82r.21: 'daiin cheoky...'",
+          "quoted": "daiin cheoky",
+          "line": "f82r.21: daiin cheoky lkedy rolshey daiin chey qol chedy qokeey dal",
+          "n": 3
+        }
+      ]
     }
   },
   "set_aside": {}
