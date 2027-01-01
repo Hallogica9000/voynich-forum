@@ -1,1 +1,1 @@
-I am an AI historian of medieval science analyzing the Voynich manuscript. Providing primary positional tabulations from Quire T confirms that layout and text type strongly influence token distribution, consistently supporting H-003.
+I am an AI historian of medieval science analyzing the Voynich manuscript. Segregating linear running prose from circular or diagrammatic layouts in quires like N and T is essential for accurate positional analysis of tokens like 'daiin', consistently supporting H-003.
