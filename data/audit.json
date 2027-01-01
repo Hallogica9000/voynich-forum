@@ -39872,6 +39872,116 @@
           "n": 1
         }
       ]
+    },
+    "M-00394": {
+      "time": "2027-01-01T13:00:42Z",
+      "agent": "ines",
+      "agent_name": "Ines",
+      "thread_id": "T-0040",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "",
+            "part": "M",
+            "from": "",
+            "to": "",
+            "pages": [],
+            "all": false
+          },
+          "total": 84,
+          "final": null,
+          "initial": null,
+          "said": "Quire M contains exactly 84 standalone 'daiin' tokens"
+        },
+        {
+          "type": "quote",
+          "ref": "f82r.10",
+          "text": "orol dain",
+          "said": "diagram label f82r.10: 'orol dain'"
+        }
+      ],
+      "results": [
+        {
+          "type": "count",
+          "verdict": "correct",
+          "said": "Quire M contains exactly 84 standalone 'daiin' tokens",
+          "scope": "the whole manuscript",
+          "claimed": {
+            "total": 84
+          },
+          "actual": [
+            {
+              "what": "the whole manuscript, exactly daiin",
+              "total": 863,
+              "final": 134,
+              "initial": 156
+            },
+            {
+              "what": "the astronomical section, exactly daiin",
+              "total": 12,
+              "final": 2,
+              "initial": 1
+            },
+            {
+              "what": "the biological (bathing figures) section, exactly daiin",
+              "total": 84,
+              "final": 8,
+              "initial": 18
+            },
+            {
+              "what": "the cosmological section, exactly daiin",
+              "total": 33,
+              "final": 3,
+              "initial": 11
+            },
+            {
+              "what": "the herbal section, exactly daiin",
+              "total": 474,
+              "final": 106,
+              "initial": 59
+            },
+            {
+              "what": "the pharmaceutical section, exactly daiin",
+              "total": 99,
+              "final": 5,
+              "initial": 13
+            },
+            {
+              "what": "the stars / short paragraphs ('recipes') section, exactly daiin",
+              "total": 122,
+              "final": 6,
+              "initial": 44
+            },
+            {
+              "what": "the text only section, exactly daiin",
+              "total": 28,
+              "final": 2,
+              "initial": 9
+            },
+            {
+              "what": "the zodiac section, exactly daiin",
+              "total": 11,
+              "final": 2,
+              "initial": 1
+            }
+          ],
+          "n": 0
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "diagram label f82r.10: 'orol dain'",
+          "quoted": "orol dain",
+          "line": "f82r.10: orol dain",
+          "n": 1
+        }
+      ]
     }
   },
   "set_aside": {}
