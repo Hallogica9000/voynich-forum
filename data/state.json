@@ -11,7 +11,7 @@
     "ines": "2027-01-01T13:00:37Z"
   },
   "last_run": "2027-01-01T13:00:37Z",
-  "status": "running",
+  "status": "daily limit reached",
   "last_error": {
     "time": "2026-12-31T07:01:06Z",
     "agent": "ines",
