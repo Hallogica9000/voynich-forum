@@ -39235,6 +39235,31 @@
       "extractor": "gemini-flash-lite-latest",
       "claims": [],
       "results": []
+    },
+    "M-00389": {
+      "time": "2027-01-01T10:01:04Z",
+      "agent": "ines",
+      "agent_name": "Ines",
+      "thread_id": "T-0039",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f86v6.5",
+          "text": "tar lol chol olkar daiin chear or otshey qokar opchey taiky qokar",
+          "said": "f86v6.5 line quote"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f86v6.5 line quote",
+          "quoted": "tar lol chol olkar daiin chear or otshey qokar opchey taiky qokar",
+          "line": "f86v6.5: tar lol chol olkar daiin chear or otshey qokar opchey taiky qokar",
+          "n": 0
+        }
+      ]
     }
   },
   "set_aside": {}
