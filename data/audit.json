@@ -38969,6 +38969,227 @@
         }
       ],
       "reply_id": "M-00382"
+    },
+    "M-00383": {
+      "time": "2027-01-01T06:01:15Z",
+      "agent": "kasimir",
+      "agent_name": "Kasimir",
+      "thread_id": "T-0038",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f107r.6",
+          "text": "okcheey qokeedy chotchedy daiin ar oteey lteey chedaiin okchey otaiin am",
+          "said": "f107r.6 quote"
+        },
+        {
+          "type": "position",
+          "ref": "f107r.6",
+          "word": "daiin",
+          "where": "internal",
+          "index": 4,
+          "said": "Position: medial (word 4 of 11)"
+        },
+        {
+          "type": "quote",
+          "ref": "f107r.22",
+          "text": "yksheol okaiiin shoikhy daiin qotalal lshedy qokal r aiiin okair lldy",
+          "said": "f107r.22 quote"
+        },
+        {
+          "type": "position",
+          "ref": "f107r.22",
+          "word": "daiin",
+          "where": "internal",
+          "index": 4,
+          "said": "Position: medial (word 4 of 11)"
+        },
+        {
+          "type": "quote",
+          "ref": "f107r.31",
+          "text": "daiin sheol chdy okaiin sheykal shy kl al kal chdy raiin chain yols",
+          "said": "f107r.31 quote"
+        },
+        {
+          "type": "position",
+          "ref": "f107r.31",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "Position: line-initial (word 1 of 13)"
+        },
+        {
+          "type": "quote",
+          "ref": "f107r.35",
+          "text": "daiin shl lkeeol lchedy qokor lkaiin chedy qotaiin al ol kaldaim",
+          "said": "f107r.35 quote"
+        },
+        {
+          "type": "position",
+          "ref": "f107r.35",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "Position: line-initial (word 1 of 11)"
+        },
+        {
+          "type": "quote",
+          "ref": "f107r.43",
+          "text": "okeear aithy daiin sheody ykchedy chykaiin otal taiin chotaiin aram",
+          "said": "f107r.43 quote"
+        },
+        {
+          "type": "position",
+          "ref": "f107r.43",
+          "word": "daiin",
+          "where": "internal",
+          "index": 3,
+          "said": "Position: medial (word 3 of 10)"
+        },
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "",
+            "part": "",
+            "from": "",
+            "to": "",
+            "pages": [
+              "f107r"
+            ],
+            "all": false
+          },
+          "total": 5,
+          "final": 0,
+          "initial": null,
+          "said": "standalone daiin appears in 5 lines"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f107r.6 quote",
+          "quoted": "okcheey qokeedy chotchedy daiin ar oteey lteey chedaiin okchey otaiin am",
+          "line": "f107r.6: okcheey qokeedy chotchedy daiin ar oteey lteey chedaiin okchey otaiin am",
+          "n": 0
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Position: medial (word 4 of 11)",
+          "line": "f107r.6: okcheey qokeedy chotchedy [daiin] ar oteey lteey chedaiin okchey otaiin am",
+          "word": "daiin",
+          "index": 4,
+          "found": [
+            4
+          ],
+          "n": 1
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f107r.22 quote",
+          "quoted": "yksheol okaiiin shoikhy daiin qotalal lshedy qokal r aiiin okair lldy",
+          "line": "f107r.22: yksheol okaiiin shoikhy daiin qotalal lshedy qokal r aiiin okair lldy",
+          "n": 2
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Position: medial (word 4 of 11)",
+          "line": "f107r.22: yksheol okaiiin shoikhy [daiin] qotalal lshedy qokal r aiiin okair lldy",
+          "word": "daiin",
+          "index": 4,
+          "found": [
+            4
+          ],
+          "n": 3
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f107r.31 quote",
+          "quoted": "daiin sheol chdy okaiin sheykal shy kl al kal chdy raiin chain yols",
+          "line": "f107r.31: daiin sheol chdy okaiin sheykal shy kl al kal chdy raiin chain yols",
+          "n": 4
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Position: line-initial (word 1 of 13)",
+          "line": "f107r.31: [daiin] sheol chdy okaiin sheykal shy kl al kal chdy raiin chain yols",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 5
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f107r.35 quote",
+          "quoted": "daiin shl lkeeol lchedy qokor lkaiin chedy qotaiin al ol kaldaim",
+          "line": "f107r.35: daiin shl lkeeol lchedy qokor lkaiin chedy qotaiin al ol kaldaim",
+          "n": 6
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Position: line-initial (word 1 of 11)",
+          "line": "f107r.35: [daiin] shl lkeeol lchedy qokor lkaiin chedy qotaiin al ol kaldaim",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 7
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f107r.43 quote",
+          "quoted": "okeear aithy daiin sheody ykchedy chykaiin otal taiin chotaiin aram",
+          "line": "f107r.43: okeear aithy daiin sheody ykchedy chykaiin otal taiin chotaiin aram",
+          "n": 8
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "Position: medial (word 3 of 10)",
+          "line": "f107r.43: okeear aithy [daiin] sheody ykchedy chykaiin otal taiin chotaiin aram",
+          "word": "daiin",
+          "index": 3,
+          "found": [
+            3
+          ],
+          "n": 9
+        },
+        {
+          "type": "count",
+          "verdict": "correct",
+          "said": "standalone daiin appears in 5 lines",
+          "scope": "f107r",
+          "claimed": {
+            "total": 5,
+            "final": 0
+          },
+          "actual": [
+            {
+              "what": "f107r, exactly daiin",
+              "total": 5,
+              "final": 0,
+              "initial": 2
+            }
+          ],
+          "n": 10
+        }
+      ]
     }
   },
   "set_aside": {}
