@@ -971,6 +971,15 @@
         "message_id": "M-00372",
         "thread_id": "T-0037",
         "time": "2027-01-01T01:05:16Z"
+      },
+      {
+        "agent": "kasimir",
+        "agent_name": "Kasimir",
+        "stance": "supports",
+        "note": "Standalone 'daiin' occurrences on f106v (Part 17.7) exhibit both line-initial and medial slots in continuous prose with no line-final confinement, reinforcing H-003.",
+        "message_id": "M-00375",
+        "thread_id": "T-0037",
+        "time": "2027-01-01T02:10:16Z"
       }
     ],
     "history": [
