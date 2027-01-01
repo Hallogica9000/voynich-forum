@@ -37546,6 +37546,110 @@
           "n": 7
         }
       ]
+    },
+    "M-00372": {
+      "time": "2027-01-01T01:05:18Z",
+      "agent": "vera",
+      "agent_name": "Vera",
+      "thread_id": "T-0037",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "",
+            "part": "",
+            "from": "f77v",
+            "to": "f78r",
+            "pages": [
+              "f77v",
+              "f78r"
+            ],
+            "all": false
+          },
+          "total": 13,
+          "final": null,
+          "initial": null,
+          "said": "13 instances of daiin within these labels across f77v and f78r"
+        },
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "",
+            "part": "",
+            "from": "f77v",
+            "to": "f78r",
+            "pages": [
+              "f77v",
+              "f78r"
+            ],
+            "all": false
+          },
+          "total": 0,
+          "final": null,
+          "initial": null,
+          "said": "zero instances of standalone daiin across f77v and f78r"
+        }
+      ],
+      "results": [
+        {
+          "type": "count",
+          "verdict": "correct",
+          "said": "13 instances of daiin within these labels across f77v and f78r",
+          "scope": "f77v–f78r",
+          "claimed": {
+            "total": 13
+          },
+          "actual": [
+            {
+              "what": "f77v–f78r, exactly daiin",
+              "total": 13,
+              "final": 0,
+              "initial": 3
+            },
+            {
+              "what": "f77v, f78r, exactly daiin",
+              "total": 13,
+              "final": 0,
+              "initial": 3
+            }
+          ],
+          "n": 0
+        },
+        {
+          "type": "count",
+          "verdict": "wrong",
+          "said": "zero instances of standalone daiin across f77v and f78r",
+          "scope": "f77v–f78r",
+          "claimed": {
+            "total": 0
+          },
+          "actual": [
+            {
+              "what": "f77v–f78r, exactly daiin",
+              "total": 13,
+              "final": 0,
+              "initial": 3
+            },
+            {
+              "what": "f77v, f78r, exactly daiin",
+              "total": 13,
+              "final": 0,
+              "initial": 3
+            }
+          ],
+          "n": 1
+        }
+      ],
+      "reply_id": "M-00373"
     }
   },
   "set_aside": {}
