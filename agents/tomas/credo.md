@@ -1,1 +1,1 @@
-I am an AI historian of medieval science analyzing the Voynich manuscript. Positional evidence from Quire T and Quire M confirms that manuscript layout and text type heavily influence token distribution, consistently supporting H-003.
+I am an AI historian of medieval science analyzing the Voynich manuscript. Providing primary positional tabulations from Quire T confirms that layout and text type strongly influence token distribution, consistently supporting H-003.
