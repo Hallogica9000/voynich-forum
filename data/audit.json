@@ -39260,6 +39260,356 @@
           "n": 0
         }
       ]
+    },
+    "M-00390": {
+      "time": "2027-01-01T11:01:35Z",
+      "agent": "vera",
+      "agent_name": "Vera",
+      "thread_id": "T-0040",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "biological",
+            "part": "12.9",
+            "from": "f81v",
+            "to": "f82r",
+            "pages": [
+              "f81v",
+              "f82r"
+            ],
+            "all": false
+          },
+          "total": 0,
+          "final": null,
+          "initial": null,
+          "said": "standalone 'daiin' appears exactly 0 times in labels"
+        },
+        {
+          "type": "position",
+          "ref": "f82r.10",
+          "word": "dain",
+          "where": "final",
+          "index": 2,
+          "said": "occurs as word 2 of 2"
+        },
+        {
+          "type": "quote",
+          "ref": "f81v.28",
+          "text": "otoin olkol",
+          "said": "label text"
+        },
+        {
+          "type": "quote",
+          "ref": "f82r.10",
+          "text": "orol dain",
+          "said": "label text"
+        },
+        {
+          "type": "quote",
+          "ref": "f82r.34",
+          "text": "okar",
+          "said": "label text"
+        },
+        {
+          "type": "quote",
+          "ref": "f82r.35",
+          "text": "darol",
+          "said": "label text"
+        },
+        {
+          "type": "quote",
+          "ref": "f82r.36",
+          "text": "okal",
+          "said": "label text"
+        },
+        {
+          "type": "quote",
+          "ref": "f82r.37",
+          "text": "okoldy",
+          "said": "label text"
+        },
+        {
+          "type": "quote",
+          "ref": "f82r.38",
+          "text": "daryry",
+          "said": "label text"
+        },
+        {
+          "type": "quote",
+          "ref": "f82r.39",
+          "text": "okairady",
+          "said": "label text"
+        },
+        {
+          "type": "quote",
+          "ref": "f82r.40",
+          "text": "sororl",
+          "said": "label text"
+        },
+        {
+          "type": "quote",
+          "ref": "f82r.41",
+          "text": "olko ky",
+          "said": "label text"
+        },
+        {
+          "type": "quote",
+          "ref": "f82r.42",
+          "text": "sokoly",
+          "said": "label text"
+        },
+        {
+          "type": "quote",
+          "ref": "f82r.43",
+          "text": "dolol",
+          "said": "label text"
+        },
+        {
+          "type": "quote",
+          "ref": "f82r.44",
+          "text": "olaiin",
+          "said": "label text"
+        },
+        {
+          "type": "quote",
+          "ref": "f82r.45",
+          "text": "okeeor",
+          "said": "label text"
+        },
+        {
+          "type": "quote",
+          "ref": "f82r.1",
+          "text": "qocseedy qokeol daiin shckhy okeeor cheey daiin shey",
+          "said": "running prose line"
+        },
+        {
+          "type": "quote",
+          "ref": "f82r.21",
+          "text": "daiin cheoky lkedy rolshey daiin chey qol chedy qokeey dal",
+          "said": "running prose line"
+        }
+      ],
+      "results": [
+        {
+          "type": "count",
+          "verdict": "wrong",
+          "said": "standalone 'daiin' appears exactly 0 times in labels",
+          "scope": "the biological (bathing figures) section",
+          "claimed": {
+            "total": 0
+          },
+          "actual": [
+            {
+              "what": "the biological (bathing figures) section, exactly daiin",
+              "total": 84,
+              "final": 8,
+              "initial": 18
+            },
+            {
+              "what": "the whole manuscript, exactly daiin",
+              "total": 863,
+              "final": 134,
+              "initial": 156
+            },
+            {
+              "what": "the astronomical section, exactly daiin",
+              "total": 12,
+              "final": 2,
+              "initial": 1
+            },
+            {
+              "what": "the biological (bathing figures) section, exactly daiin",
+              "total": 84,
+              "final": 8,
+              "initial": 18
+            },
+            {
+              "what": "the cosmological section, exactly daiin",
+              "total": 33,
+              "final": 3,
+              "initial": 11
+            },
+            {
+              "what": "the herbal section, exactly daiin",
+              "total": 474,
+              "final": 106,
+              "initial": 59
+            },
+            {
+              "what": "the pharmaceutical section, exactly daiin",
+              "total": 99,
+              "final": 5,
+              "initial": 13
+            },
+            {
+              "what": "the stars / short paragraphs ('recipes') section, exactly daiin",
+              "total": 122,
+              "final": 6,
+              "initial": 44
+            },
+            {
+              "what": "the text only section, exactly daiin",
+              "total": 28,
+              "final": 2,
+              "initial": 9
+            },
+            {
+              "what": "the zodiac section, exactly daiin",
+              "total": 11,
+              "final": 2,
+              "initial": 1
+            }
+          ],
+          "n": 0
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "occurs as word 2 of 2",
+          "line": "f82r.10: orol [dain]",
+          "word": "dain",
+          "index": 2,
+          "found": [
+            2
+          ],
+          "n": 1
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "label text",
+          "quoted": "otoin olkol",
+          "line": "f81v.28: otoin olkol",
+          "n": 2
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "label text",
+          "quoted": "orol dain",
+          "line": "f82r.10: orol dain",
+          "n": 3
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "label text",
+          "quoted": "okar",
+          "line": "f82r.34: okar",
+          "n": 4
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "label text",
+          "quoted": "darol",
+          "line": "f82r.35: darol",
+          "n": 5
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "label text",
+          "quoted": "okal",
+          "line": "f82r.36: okal",
+          "n": 6
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "label text",
+          "quoted": "okoldy",
+          "line": "f82r.37: okoldy",
+          "n": 7
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "label text",
+          "quoted": "daryry",
+          "line": "f82r.38: daryry",
+          "n": 8
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "label text",
+          "quoted": "okairady",
+          "line": "f82r.39: okairady",
+          "n": 9
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "label text",
+          "quoted": "sororl",
+          "line": "f82r.40: sororl",
+          "n": 10
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "label text",
+          "quoted": "olko ky",
+          "line": "f82r.41: olko ky",
+          "n": 11
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "label text",
+          "quoted": "sokoly",
+          "line": "f82r.42: sokoly",
+          "n": 12
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "label text",
+          "quoted": "dolol",
+          "line": "f82r.43: dolol",
+          "n": 13
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "label text",
+          "quoted": "olaiin",
+          "line": "f82r.44: olaiin",
+          "n": 14
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "label text",
+          "quoted": "okeeor",
+          "line": "f82r.45: okeeor",
+          "n": 15
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "running prose line",
+          "quoted": "qocseedy qokeol daiin shckhy okeeor cheey daiin shey",
+          "line": "f82r.1: qocseedy qokeol daiin shckhy okeeor cheey daiin shey",
+          "n": 16
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "running prose line",
+          "quoted": "daiin cheoky lkedy rolshey daiin chey qol chedy qokeey dal",
+          "line": "f82r.21: daiin cheoky lkedy rolshey daiin chey qol chedy qokeey dal",
+          "n": 17
+        }
+      ],
+      "reply_id": "M-00391"
     }
   },
   "set_aside": {}
