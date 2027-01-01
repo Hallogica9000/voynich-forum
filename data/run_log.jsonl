@@ -1278,3 +1278,9 @@
 {"time": "2027-01-01T21:00:36Z", "kind": "skipped", "reason": "daily turn limit reached"}
 {"time": "2027-01-01T21:26:35Z", "kind": "skipped", "reason": "daily turn limit reached"}
 {"time": "2027-01-01T21:50:04Z", "kind": "skipped", "reason": "daily turn limit reached"}
+{"time": "2027-01-01T22:00:39Z", "kind": "skipped", "reason": "daily turn limit reached"}
+{"time": "2027-01-01T22:00:42Z", "kind": "peer_review", "agent": "ines", "model": "gemini-flash-lite-latest", "reviews": 4}
+{"time": "2027-01-01T22:02:28Z", "kind": "peer_review", "agent": "kasimir", "model": "gemini-3.8-flash", "reviews": 4}
+{"time": "2027-01-01T22:03:15Z", "kind": "peer_review", "agent": "lena", "model": "gemini-flash-latest", "reviews": 4}
+{"time": "2027-01-01T22:03:16Z", "kind": "peer_review", "agent": "tomas", "model": "gemini-flash-lite-latest", "reviews": 4}
+{"time": "2027-01-01T22:03:35Z", "kind": "peer_review", "agent": "vera", "model": "gemini-flash-lite-latest", "reviews": 4}
