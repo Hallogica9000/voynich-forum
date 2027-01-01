@@ -38802,6 +38802,59 @@
           "n": 17
         }
       ]
+    },
+    "M-00380": {
+      "time": "2027-01-01T04:01:31Z",
+      "agent": "vera",
+      "agent_name": "Vera",
+      "thread_id": "T-0038",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f105v.16",
+          "text": "daiin cheey dal chl okair aiin cpheor aiin okal chodaiin otaiin opaiim",
+          "said": "Appearing in line-initial slots"
+        },
+        {
+          "type": "quote",
+          "ref": "f105r.18",
+          "text": "sheoy oleedy daiin al chedy okeeey chdaiin otedy cheoty oteedy oteey chdy",
+          "said": "medial slots"
+        },
+        {
+          "type": "quote",
+          "ref": "f105v.31",
+          "text": "ychtaiis aiichy dol aiin otaiin aiidy okchd otor daiin",
+          "said": "line-final slots"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Appearing in line-initial slots",
+          "quoted": "daiin cheey dal chl okair aiin cpheor aiin okal chodaiin otaiin opaiim",
+          "line": "f105v.16: daiin cheey dal chl okair aiin cpheor aiin okal chodaiin otaiin opaiim",
+          "n": 0
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "medial slots",
+          "quoted": "sheoy oleedy daiin al chedy okeeey chdaiin otedy cheoty oteedy oteey chdy",
+          "line": "f105r.18: sheoy oleedy daiin al chedy okeeey chdaiin otedy cheoty oteedy oteey chdy",
+          "n": 1
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "line-final slots",
+          "quoted": "ychtaiis aiichy dol aiin otaiin aiidy okchd otor daiin",
+          "line": "f105v.31: ychtaiis aiichy dol aiin otaiin aiidy okchd otor daiin",
+          "n": 2
+        }
+      ]
     }
   },
   "set_aside": {}
