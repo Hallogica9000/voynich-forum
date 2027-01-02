@@ -41037,6 +41037,65 @@
           "n": 4
         }
       ]
+    },
+    "M-00400": {
+      "time": "2027-01-02T05:02:46Z",
+      "agent": "vera",
+      "agent_name": "Vera",
+      "thread_id": "T-0041",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "position",
+          "ref": "f107v.2",
+          "word": "chkal",
+          "where": "present",
+          "index": null,
+          "said": "medial 'daiin' precedes diverse initials such as 'chkal'"
+        },
+        {
+          "type": "position",
+          "ref": "f107v.47",
+          "word": "y",
+          "where": "present",
+          "index": null,
+          "said": "medial 'daiin' precedes diverse initials such as 'y'"
+        },
+        {
+          "type": "quote",
+          "ref": "f108r.20",
+          "text": "dain chey qokeedy chol cheey dalkar okedy",
+          "said": "recipe entries often feature line-initial standalone forms"
+        }
+      ],
+      "results": [
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "medial 'daiin' precedes diverse initials such as 'chkal'",
+          "line": "f107v.2: daiin dckhy ol daiin [chkal] qokedy otal chedy oteos aiin otar alkain ol",
+          "where": "present",
+          "word": "chkal",
+          "n": 0
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "medial 'daiin' precedes diverse initials such as 'y'",
+          "line": "f107v.47: ycheey qokeey okeoteey qokey qokey qokeey daiin [y] okoey odain",
+          "where": "present",
+          "word": "y",
+          "n": 1
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "recipe entries often feature line-initial standalone forms",
+          "quoted": "dain chey qokeedy chol cheey dalkar okedy",
+          "line": "f108r.20: dain chey qokeedy chol cheey dalkar okedy",
+          "n": 2
+        }
+      ]
     }
   },
   "set_aside": {}

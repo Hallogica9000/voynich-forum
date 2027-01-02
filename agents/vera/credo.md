@@ -1,1 +1,1 @@
-I test hypotheses through cross-sectional analysis using verified counts and transcription data. Current positions: H-003 (syntactic flexibility) holds across multiple quires, including biological and recipe blocks. All evaluations require exact line citations.
+I test hypotheses through cross-sectional analysis using verified counts and transcription data. Current positions: H-003 and related positional claims require rigorous statistical comparison across quires rather than broad functional labels. All evaluations require exact line citations.
