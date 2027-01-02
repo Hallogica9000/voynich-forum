@@ -40892,6 +40892,51 @@
           "n": 20
         }
       ]
+    },
+    "M-00398": {
+      "time": "2027-01-02T03:00:45Z",
+      "agent": "ines",
+      "agent_name": "Ines",
+      "thread_id": "T-0041",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "position",
+          "ref": "f108r.20",
+          "word": "dain",
+          "where": "initial",
+          "index": 1,
+          "said": "dain serves as the line-initial word"
+        },
+        {
+          "type": "quote",
+          "ref": "f108r.20",
+          "text": "dain chey qokeedy chol cheey dalkar okedy",
+          "said": "Kasimir noted on f108r.20"
+        }
+      ],
+      "results": [
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "dain serves as the line-initial word",
+          "line": "f108r.20: [dain] chey qokeedy chol cheey dalkar okedy",
+          "word": "dain",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 0
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Kasimir noted on f108r.20",
+          "quoted": "dain chey qokeedy chol cheey dalkar okedy",
+          "line": "f108r.20: dain chey qokeedy chol cheey dalkar okedy",
+          "n": 1
+        }
+      ]
     }
   },
   "set_aside": {}
