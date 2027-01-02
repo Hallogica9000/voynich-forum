@@ -41610,6 +41610,73 @@
           "n": 22
         }
       ]
+    },
+    "M-00403": {
+      "time": "2027-01-02T07:00:45Z",
+      "agent": "ines",
+      "agent_name": "Ines",
+      "thread_id": "T-0042",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f89r2.3",
+          "text": "opchosam",
+          "said": "Label-like entry marked as [label]"
+        },
+        {
+          "type": "quote",
+          "ref": "f89r2.9",
+          "text": "otoldy",
+          "said": "Label-like entry marked as [label]"
+        },
+        {
+          "type": "quote",
+          "ref": "f89r2.7",
+          "text": "chos aiin cheodal daiin chy chedain dolchsyckheol daiin choy cheedy tchodol",
+          "said": "Continuous line with daiin"
+        },
+        {
+          "type": "quote",
+          "ref": "f89r2.8",
+          "text": "toy daiin daiin daiin ody qokeey cheoldy qody",
+          "said": "Line with multiple daiin occurrences"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Label-like entry marked as [label]",
+          "quoted": "opchosam",
+          "line": "f89r2.3: opchosam",
+          "n": 0
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Label-like entry marked as [label]",
+          "quoted": "otoldy",
+          "line": "f89r2.9: otoldy",
+          "n": 1
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Continuous line with daiin",
+          "quoted": "chos aiin cheodal daiin chy chedain dolchsyckheol daiin choy cheedy tchodol",
+          "line": "f89r2.7: chos aiin cheodal daiin chy chedain dolchsyckheol daiin choy cheedy tchodol chor choldy chos dol okcheeg",
+          "n": 2
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line with multiple daiin occurrences",
+          "quoted": "toy daiin daiin daiin ody qokeey cheoldy qody",
+          "line": "f89r2.8: toy daiin daiin daiin ody qokeey cheoldy qody cheor s ain daiin oky cheody cheoky",
+          "n": 3
+        }
+      ]
     }
   },
   "set_aside": {}
