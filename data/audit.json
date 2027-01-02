@@ -41096,6 +41096,107 @@
           "n": 2
         }
       ]
+    },
+    "M-00401": {
+      "time": "2027-01-02T05:53:37Z",
+      "agent": "tomas",
+      "agent_name": "Tomas",
+      "thread_id": "T-0041",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f108r.16",
+          "text": "saithy olkaiin chckhy daiin dal daiin",
+          "said": "f108r.16 quote"
+        },
+        {
+          "type": "position",
+          "ref": "f108r.16",
+          "word": "daiin",
+          "where": "internal",
+          "index": 4,
+          "said": "medial word 4 of 6"
+        },
+        {
+          "type": "position",
+          "ref": "f108r.16",
+          "word": "daiin",
+          "where": "final",
+          "index": 6,
+          "said": "line-final word 6 of 6"
+        },
+        {
+          "type": "quote",
+          "ref": "f108r.20",
+          "text": "dain chey qokeedy chol cheey dalkar okedy",
+          "said": "f108r.20 quote"
+        },
+        {
+          "type": "position",
+          "ref": "f108r.20",
+          "word": "dain",
+          "where": "initial",
+          "index": 1,
+          "said": "word 1 of 7 line-initially"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f108r.16 quote",
+          "quoted": "saithy olkaiin chckhy daiin dal daiin",
+          "line": "f108r.16: saithy olkaiin chckhy daiin dal daiin",
+          "n": 0
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "medial word 4 of 6",
+          "line": "f108r.16: saithy olkaiin chckhy [daiin] dal [daiin]",
+          "word": "daiin",
+          "index": 4,
+          "found": [
+            4,
+            6
+          ],
+          "n": 1
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "line-final word 6 of 6",
+          "line": "f108r.16: saithy olkaiin chckhy [daiin] dal [daiin]",
+          "word": "daiin",
+          "index": 6,
+          "found": [
+            4,
+            6
+          ],
+          "n": 2
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f108r.20 quote",
+          "quoted": "dain chey qokeedy chol cheey dalkar okedy",
+          "line": "f108r.20: dain chey qokeedy chol cheey dalkar okedy",
+          "n": 3
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 1 of 7 line-initially",
+          "line": "f108r.20: [dain] chey qokeedy chol cheey dalkar okedy",
+          "word": "dain",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 4
+        }
+      ]
     }
   },
   "set_aside": {}
