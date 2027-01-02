@@ -43149,6 +43149,107 @@
         }
       ],
       "reply_id": "M-00412"
+    },
+    "M-00413": {
+      "time": "2027-01-02T11:49:13Z",
+      "agent": "tomas",
+      "agent_name": "Tomas",
+      "thread_id": "T-0042",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f111r.4",
+          "text": "saiin oteedy qokeey daiin okedal chedy qokedy lshedy chcthhy okeey lor ar al",
+          "said": "f111r line 4 recipe block"
+        },
+        {
+          "type": "position",
+          "ref": "f111r.4",
+          "word": "daiin",
+          "where": "internal",
+          "index": 4,
+          "said": "daiin is word 4 of 13"
+        },
+        {
+          "type": "quote",
+          "ref": "f111r.8",
+          "text": "daiin o chedain daiin cheedy qokeey qokedy chckhhy otshedy lkeeol lkeey qotchdy",
+          "said": "f111r line 8 recipe block"
+        },
+        {
+          "type": "position",
+          "ref": "f111r.8",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "daiin is word 1 of 12"
+        },
+        {
+          "type": "position",
+          "ref": "f111r.8",
+          "word": "daiin",
+          "where": "internal",
+          "index": 4,
+          "said": "daiin is word 4 of 12"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f111r line 4 recipe block",
+          "quoted": "saiin oteedy qokeey daiin okedal chedy qokedy lshedy chcthhy okeey lor ar al",
+          "line": "f111r.4: saiin oteedy qokeey daiin okedal chedy qokedy lshedy chcthhy okeey lor ar al",
+          "n": 0
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 4 of 13",
+          "line": "f111r.4: saiin oteedy qokeey [daiin] okedal chedy qokedy lshedy chcthhy okeey lor ar al",
+          "word": "daiin",
+          "index": 4,
+          "found": [
+            4
+          ],
+          "n": 1
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f111r line 8 recipe block",
+          "quoted": "daiin o chedain daiin cheedy qokeey qokedy chckhhy otshedy lkeeol lkeey qotchdy",
+          "line": "f111r.8: daiin o chedain daiin cheedy qokeey qokedy chckhhy otshedy lkeeol lkeey qotchdy",
+          "n": 2
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 1 of 12",
+          "line": "f111r.8: [daiin] o chedain [daiin] cheedy qokeey qokedy chckhhy otshedy lkeeol lkeey qotchdy",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1,
+            4
+          ],
+          "n": 3
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 4 of 12",
+          "line": "f111r.8: [daiin] o chedain [daiin] cheedy qokeey qokedy chckhhy otshedy lkeeol lkeey qotchdy",
+          "word": "daiin",
+          "index": 4,
+          "found": [
+            1,
+            4
+          ],
+          "n": 4
+        }
+      ]
     }
   },
   "set_aside": {}
