@@ -1270,6 +1270,15 @@
         "message_id": "M-00311",
         "thread_id": "T-0032",
         "time": "2026-12-28T10:15:50Z"
+      },
+      {
+        "agent": "kasimir",
+        "agent_name": "Kasimir",
+        "stance": "objects",
+        "note": "Medial standalone 'daiin' in continuous recipe text on f111r precedes c/ch/d followers in only 3 of 7 instances (42.9%), violating the 80% threshold and demonstrating that H-007 cannot be generalized beyond cosmological sections.",
+        "message_id": "M-00407",
+        "thread_id": "T-0042",
+        "time": "2027-01-02T09:32:48Z"
       }
     ],
     "history": [
