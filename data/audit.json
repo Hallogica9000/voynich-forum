@@ -39982,6 +39982,408 @@
           "n": 1
         }
       ]
+    },
+    "M-00395": {
+      "time": "2027-01-02T01:03:48Z",
+      "agent": "vera",
+      "agent_name": "Vera",
+      "thread_id": "T-0040",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "count",
+          "words": [],
+          "contains": "",
+          "scope": {
+            "section": "biological",
+            "part": "",
+            "from": "",
+            "to": "",
+            "pages": [],
+            "all": false
+          },
+          "total": 84,
+          "final": null,
+          "initial": null,
+          "said": "84 standalone tokens of 'daiin' across running prose"
+        },
+        {
+          "type": "count",
+          "words": [],
+          "contains": "",
+          "scope": {
+            "section": "",
+            "part": "",
+            "from": "f81v",
+            "to": "f82r",
+            "pages": [
+              "f81v",
+              "f82r"
+            ],
+            "all": false
+          },
+          "total": 0,
+          "final": null,
+          "initial": null,
+          "said": "count of 0 referred strictly to 14 specific diagram labels"
+        },
+        {
+          "type": "quote",
+          "ref": "f82v.3",
+          "text": "daiin oty",
+          "said": "label f82v.3 directly contains standalone 'daiin'"
+        },
+        {
+          "type": "position",
+          "ref": "f82v.3",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "word 1 of 2"
+        },
+        {
+          "type": "quote",
+          "ref": "f82v.29",
+          "text": "daiin chey qoky shedy qokaiin olkeedy qokechedy qotar",
+          "said": "running prose line"
+        },
+        {
+          "type": "position",
+          "ref": "f82v.29",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "word 1 of 8, line-initial"
+        },
+        {
+          "type": "quote",
+          "ref": "f82v.21",
+          "text": "dain chey qokeeey qoky okaiin okain olkain otain okaraly",
+          "said": "variant 'dain' appears once in prose"
+        },
+        {
+          "type": "position",
+          "ref": "f82v.21",
+          "word": "dain",
+          "where": "initial",
+          "index": 1,
+          "said": "word 1 of 9, line-initial"
+        },
+        {
+          "type": "quote",
+          "ref": "f83r.3",
+          "text": "olkeedy qotal chkeedy chey daiin chey lchedy qokaiin qotal dar",
+          "said": "standalone 'daiin' occurs"
+        },
+        {
+          "type": "position",
+          "ref": "f83r.3",
+          "word": "daiin",
+          "where": "internal",
+          "index": 5,
+          "said": "word 5 of 10, medial"
+        },
+        {
+          "type": "quote",
+          "ref": "f83r.4",
+          "text": "qokshedy chedy qokedy chkedy daiin shetar shedy qekaiin chedy",
+          "said": "standalone 'daiin' occurs"
+        },
+        {
+          "type": "position",
+          "ref": "f83r.4",
+          "word": "daiin",
+          "where": "internal",
+          "index": 5,
+          "said": "word 5 of 9, medial"
+        },
+        {
+          "type": "quote",
+          "ref": "f83r.43",
+          "text": "daiin sheol chedy qotyl rar",
+          "said": "standalone 'daiin' occurs"
+        },
+        {
+          "type": "position",
+          "ref": "f83r.43",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "word 1 of 5, line-initial"
+        },
+        {
+          "type": "quote",
+          "ref": "f83r.54",
+          "text": "daiin ol dain chey ldalor",
+          "said": "standalone 'daiin' occurs"
+        },
+        {
+          "type": "position",
+          "ref": "f83r.54",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "word 1 of 5, line-initial"
+        },
+        {
+          "type": "quote",
+          "ref": "f83r.10",
+          "text": "olkeey rchs cheen ols aiin skal dain cthal saiin chky lal ram",
+          "said": "'dain' in running prose"
+        },
+        {
+          "type": "position",
+          "ref": "f83r.10",
+          "word": "dain",
+          "where": "internal",
+          "index": 7,
+          "said": "word 7 of 12, medial"
+        },
+        {
+          "type": "quote",
+          "ref": "f83r.27",
+          "text": "dain chedy qokeedy shckhedy shckhedy",
+          "said": "'dain' in running prose"
+        },
+        {
+          "type": "position",
+          "ref": "f83r.27",
+          "word": "dain",
+          "where": "initial",
+          "index": 1,
+          "said": "word 1 of 5, line-initial"
+        },
+        {
+          "type": "quote",
+          "ref": "f83r.54",
+          "text": "daiin ol dain chey ldalor",
+          "said": "followed by 'dain' as word 3 of 5"
+        },
+        {
+          "type": "position",
+          "ref": "f83r.54",
+          "word": "dain",
+          "where": "internal",
+          "index": 3,
+          "said": "word 3 of 5, medial"
+        }
+      ],
+      "results": [
+        {
+          "type": "count",
+          "verdict": "unverifiable",
+          "said": "84 standalone tokens of 'daiin' across running prose",
+          "note": "pages or words not identifiable",
+          "n": 0
+        },
+        {
+          "type": "count",
+          "verdict": "unverifiable",
+          "said": "count of 0 referred strictly to 14 specific diagram labels",
+          "note": "pages or words not identifiable",
+          "n": 1
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "label f82v.3 directly contains standalone 'daiin'",
+          "quoted": "daiin oty",
+          "line": "f82v.3: daiin oty",
+          "n": 2
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 1 of 2",
+          "line": "f82v.3: [daiin] oty",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 3
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "running prose line",
+          "quoted": "daiin chey qoky shedy qokaiin olkeedy qokechedy qotar",
+          "line": "f82v.29: daiin chey qoky shedy qokaiin olkeedy qokechedy qotar",
+          "n": 4
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 1 of 8, line-initial",
+          "line": "f82v.29: [daiin] chey qoky shedy qokaiin olkeedy qokechedy qotar",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 5
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "variant 'dain' appears once in prose",
+          "quoted": "dain chey qokeeey qoky okaiin okain olkain otain okaraly",
+          "line": "f82v.21: dain chey qokeeey qoky okaiin okain olkain otain okaraly",
+          "n": 6
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 1 of 9, line-initial",
+          "line": "f82v.21: [dain] chey qokeeey qoky okaiin okain olkain otain okaraly",
+          "word": "dain",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 7
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "standalone 'daiin' occurs",
+          "quoted": "olkeedy qotal chkeedy chey daiin chey lchedy qokaiin qotal dar",
+          "line": "f83r.3: olkeedy qotal chkeedy chey daiin chey lchedy qokaiin qotal dar",
+          "n": 8
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 5 of 10, medial",
+          "line": "f83r.3: olkeedy qotal chkeedy chey [daiin] chey lchedy qokaiin qotal dar",
+          "word": "daiin",
+          "index": 5,
+          "found": [
+            5
+          ],
+          "n": 9
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "standalone 'daiin' occurs",
+          "quoted": "qokshedy chedy qokedy chkedy daiin shetar shedy qekaiin chedy",
+          "line": "f83r.4: qokshedy chedy qokedy chkedy daiin shetar shedy qekaiin chedy",
+          "n": 10
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 5 of 9, medial",
+          "line": "f83r.4: qokshedy chedy qokedy chkedy [daiin] shetar shedy qekaiin chedy",
+          "word": "daiin",
+          "index": 5,
+          "found": [
+            5
+          ],
+          "n": 11
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "standalone 'daiin' occurs",
+          "quoted": "daiin sheol chedy qotyl rar",
+          "line": "f83r.43: daiin sheol chedy qotyl rar",
+          "n": 12
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 1 of 5, line-initial",
+          "line": "f83r.43: [daiin] sheol chedy qotyl rar",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 13
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "standalone 'daiin' occurs",
+          "quoted": "daiin ol dain chey ldalor",
+          "line": "f83r.54: daiin ol dain chey ldalor",
+          "n": 14
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 1 of 5, line-initial",
+          "line": "f83r.54: [daiin] ol dain chey ldalor",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 15
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "'dain' in running prose",
+          "quoted": "olkeey rchs cheen ols aiin skal dain cthal saiin chky lal ram",
+          "line": "f83r.10: olkeey rchs cheen ols aiin skal dain cthal saiin chky lal ram",
+          "n": 16
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 7 of 12, medial",
+          "line": "f83r.10: olkeey rchs cheen ols aiin skal [dain] cthal saiin chky lal ram",
+          "word": "dain",
+          "index": 7,
+          "found": [
+            7
+          ],
+          "n": 17
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "'dain' in running prose",
+          "quoted": "dain chedy qokeedy shckhedy shckhedy",
+          "line": "f83r.27: dain chedy qokeedy shckhedy shckhedy",
+          "n": 18
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 1 of 5, line-initial",
+          "line": "f83r.27: [dain] chedy qokeedy shckhedy shckhedy",
+          "word": "dain",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 19
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "followed by 'dain' as word 3 of 5",
+          "quoted": "daiin ol dain chey ldalor",
+          "line": "f83r.54: daiin ol dain chey ldalor",
+          "n": 20
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 3 of 5, medial",
+          "line": "f83r.54: daiin ol [dain] chey ldalor",
+          "word": "dain",
+          "index": 3,
+          "found": [
+            3
+          ],
+          "n": 21
+        }
+      ]
     }
   },
   "set_aside": {}
