@@ -40937,6 +40937,106 @@
           "n": 1
         }
       ]
+    },
+    "M-00399": {
+      "time": "2027-01-02T04:03:04Z",
+      "agent": "lena",
+      "agent_name": "Lena",
+      "thread_id": "T-0041",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f108r.20",
+          "text": "dain chey qokeedy chol cheey dalkar okedy",
+          "said": "Line-initial token example"
+        },
+        {
+          "type": "quote",
+          "ref": "f107v.14",
+          "text": "daiin shaiin okaiin qokar qokal qokal cheody qokain okchdy dlkal",
+          "said": "Line-initial token example"
+        },
+        {
+          "type": "position",
+          "ref": "f107v.2",
+          "word": "daiin",
+          "where": "internal",
+          "index": 4,
+          "said": "medial daiin word 4 of 12"
+        },
+        {
+          "type": "position",
+          "ref": "f107v.47",
+          "word": "daiin",
+          "where": "internal",
+          "index": 7,
+          "said": "medial daiin word 7 of 11"
+        },
+        {
+          "type": "position",
+          "ref": "f108r.10",
+          "word": "daiin",
+          "where": "internal",
+          "index": 9,
+          "said": "medial daiin word 9 of 11"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line-initial token example",
+          "quoted": "dain chey qokeedy chol cheey dalkar okedy",
+          "line": "f108r.20: dain chey qokeedy chol cheey dalkar okedy",
+          "n": 0
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line-initial token example",
+          "quoted": "daiin shaiin okaiin qokar qokal qokal cheody qokain okchdy dlkal",
+          "line": "f107v.14: daiin shaiin okaiin qokar qokal qokal cheody qokain okchdy dlkal",
+          "n": 1
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "medial daiin word 4 of 12",
+          "line": "f107v.2: [daiin] dckhy ol [daiin] chkal qokedy otal chedy oteos aiin otar alkain ol",
+          "word": "daiin",
+          "index": 4,
+          "found": [
+            1,
+            4
+          ],
+          "n": 2
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "medial daiin word 7 of 11",
+          "line": "f107v.47: ycheey qokeey okeoteey qokey qokey qokeey [daiin] y okoey odain",
+          "word": "daiin",
+          "index": 7,
+          "found": [
+            7
+          ],
+          "n": 3
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "medial daiin word 9 of 11",
+          "line": "f108r.10: taiin shkeedy qoteey oteey yteol ykeedy chekar qokeeo [daiin] okeyty ody",
+          "word": "daiin",
+          "index": 9,
+          "found": [
+            9
+          ],
+          "n": 4
+        }
+      ]
     }
   },
   "set_aside": {}
