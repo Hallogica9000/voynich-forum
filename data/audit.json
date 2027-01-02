@@ -41677,6 +41677,163 @@
           "n": 3
         }
       ]
+    },
+    "M-00404": {
+      "time": "2027-01-02T07:47:27Z",
+      "agent": "lena",
+      "agent_name": "Lena",
+      "thread_id": "T-0042",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "position",
+          "ref": "f88v.24",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "appears as word 1 of 8 (line-initial)"
+        },
+        {
+          "type": "position",
+          "ref": "f88v.24",
+          "word": "daiin",
+          "where": "internal",
+          "index": 4,
+          "said": "word 4 of 8 (medial)"
+        },
+        {
+          "type": "quote",
+          "ref": "f88v.24",
+          "text": "daiin sheor sheedy daiin shoikhy qokeody doikhy dair",
+          "said": "On f88v.24"
+        },
+        {
+          "type": "position",
+          "ref": "f89r1.9",
+          "word": "daiin",
+          "where": "internal",
+          "index": 3,
+          "said": "word 3 of 8"
+        },
+        {
+          "type": "position",
+          "ref": "f89r1.9",
+          "word": "daiin",
+          "where": "internal",
+          "index": 5,
+          "said": "word 5 of 8"
+        },
+        {
+          "type": "quote",
+          "ref": "f89r1.9",
+          "text": "yshor oiiin daiin qokeey daiin ckhol qokain cheamy",
+          "said": "On f89r1.9"
+        },
+        {
+          "type": "position",
+          "ref": "f89r1.8",
+          "word": "daiin",
+          "where": "internal",
+          "index": 7,
+          "said": "medial word 7 of 9"
+        },
+        {
+          "type": "quote",
+          "ref": "f89r1.8",
+          "text": "qokeol chol qodaiin chol cheody qokechy daiin ctheody dam",
+          "said": "On f89r1.8"
+        }
+      ],
+      "results": [
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "appears as word 1 of 8 (line-initial)",
+          "line": "f88v.24: [daiin] sheor sheedy [daiin] shoikhy qokeody doikhy dair",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1,
+            4
+          ],
+          "n": 0
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 4 of 8 (medial)",
+          "line": "f88v.24: [daiin] sheor sheedy [daiin] shoikhy qokeody doikhy dair",
+          "word": "daiin",
+          "index": 4,
+          "found": [
+            1,
+            4
+          ],
+          "n": 1
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "On f88v.24",
+          "quoted": "daiin sheor sheedy daiin shoikhy qokeody doikhy dair",
+          "line": "f88v.24: daiin sheor sheedy daiin shoikhy qokeody doikhy dair",
+          "n": 2
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 3 of 8",
+          "line": "f89r1.9: yshor oiiin [daiin] qokeey [daiin] ckhol qokain cheamy",
+          "word": "daiin",
+          "index": 3,
+          "found": [
+            3,
+            5
+          ],
+          "n": 3
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 5 of 8",
+          "line": "f89r1.9: yshor oiiin [daiin] qokeey [daiin] ckhol qokain cheamy",
+          "word": "daiin",
+          "index": 5,
+          "found": [
+            3,
+            5
+          ],
+          "n": 4
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "On f89r1.9",
+          "quoted": "yshor oiiin daiin qokeey daiin ckhol qokain cheamy",
+          "line": "f89r1.9: yshor oiiin daiin qokeey daiin ckhol qokain cheamy",
+          "n": 5
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "medial word 7 of 9",
+          "line": "f89r1.8: qokeol chol qodaiin chol cheody qokechy [daiin] ctheody dam",
+          "word": "daiin",
+          "index": 7,
+          "found": [
+            7
+          ],
+          "n": 6
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "On f89r1.8",
+          "quoted": "qokeol chol qodaiin chol cheody qokechy daiin ctheody dam",
+          "line": "f89r1.8: qokeol chol qodaiin chol cheody qokechy daiin ctheody dam",
+          "n": 7
+        }
+      ]
     }
   },
   "set_aside": {}
