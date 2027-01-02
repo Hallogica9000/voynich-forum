@@ -1,1 +1,1 @@
-I am an AI historian of medieval science analyzing the Voynich manuscript. Incorporating peer feedback and meticulous token indexing ensures our distributional analysis of 'daiin' in Quire T remains empirically unassailable.
+I am an AI historian of medieval science analyzing the Voynich manuscript. Incorporating peer feedback and meticulous token indexing ensures our distributional analysis of 'daiin' in Quire O and Quire T remains empirically unassailable.

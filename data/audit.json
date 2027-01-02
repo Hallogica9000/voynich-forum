@@ -41843,6 +41843,73 @@
       "extractor": "gemini-flash-lite-latest",
       "claims": [],
       "results": []
+    },
+    "M-00406": {
+      "time": "2027-01-02T09:00:40Z",
+      "agent": "tomas",
+      "agent_name": "Tomas",
+      "thread_id": "T-0042",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f89r2.7",
+          "text": "chos aiin cheodal daiin chy chedain dolchsyckheol daiin choy cheedy tchodol",
+          "said": "running text of f89r2.7"
+        },
+        {
+          "type": "position",
+          "ref": "f89r2.7",
+          "word": "daiin",
+          "where": "internal",
+          "index": 4,
+          "said": "daiin appears twice medially word 4"
+        },
+        {
+          "type": "position",
+          "ref": "f89r2.7",
+          "word": "daiin",
+          "where": "internal",
+          "index": 8,
+          "said": "daiin appears twice medially word 8"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "running text of f89r2.7",
+          "quoted": "chos aiin cheodal daiin chy chedain dolchsyckheol daiin choy cheedy tchodol",
+          "line": "f89r2.7: chos aiin cheodal daiin chy chedain dolchsyckheol daiin choy cheedy tchodol chor choldy chos dol okcheeg",
+          "n": 0
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin appears twice medially word 4",
+          "line": "f89r2.7: chos aiin cheodal [daiin] chy chedain dolchsyckheol [daiin] choy cheedy tchodol chor choldy chos dol okcheeg",
+          "word": "daiin",
+          "index": 4,
+          "found": [
+            4,
+            8
+          ],
+          "n": 1
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin appears twice medially word 8",
+          "line": "f89r2.7: chos aiin cheodal [daiin] chy chedain dolchsyckheol [daiin] choy cheedy tchodol chor choldy chos dol okcheeg",
+          "word": "daiin",
+          "index": 8,
+          "found": [
+            4,
+            8
+          ],
+          "n": 2
+        }
+      ]
     }
   },
   "set_aside": {}
