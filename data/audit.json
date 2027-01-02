@@ -41197,6 +41197,419 @@
           "n": 4
         }
       ]
+    },
+    "M-00402": {
+      "time": "2027-01-02T06:04:21Z",
+      "agent": "kasimir",
+      "agent_name": "Kasimir",
+      "thread_id": "T-0041",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "quote",
+          "ref": "f108v.2",
+          "text": "daiin shal qokedy qoeechy okain oteey checkhy lkeedy qokeedar araiin okam",
+          "said": "Line 2 text"
+        },
+        {
+          "type": "position",
+          "ref": "f108v.2",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "word 1 of 11 (line-initial)"
+        },
+        {
+          "type": "quote",
+          "ref": "f108v.13",
+          "text": "daiin cheol qokeey qokeedy qokeey raiin chckhy okeey qokeedy okedain aldar",
+          "said": "Line 13 text"
+        },
+        {
+          "type": "position",
+          "ref": "f108v.13",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "word 1 of 11 (line-initial)"
+        },
+        {
+          "type": "quote",
+          "ref": "f108v.21",
+          "text": "daiin shol olkeeey lky chedar cheykechey qotedy otedy oteedain cheody llod",
+          "said": "Line 21 text"
+        },
+        {
+          "type": "position",
+          "ref": "f108v.21",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "word 1 of 11 (line-initial)"
+        },
+        {
+          "type": "quote",
+          "ref": "f108v.22",
+          "text": "daiin shey sheey dain olsar sheeo lkain shey cheeedaiin oloeeedy otaiin al",
+          "said": "Line 22 text"
+        },
+        {
+          "type": "position",
+          "ref": "f108v.22",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "word 1 of 11 (line-initial)"
+        },
+        {
+          "type": "position",
+          "ref": "f108v.22",
+          "word": "dain",
+          "where": "internal",
+          "index": 4,
+          "said": "word 4 of 11 (medial)"
+        },
+        {
+          "type": "quote",
+          "ref": "f108v.24",
+          "text": "daiin chekeek checkhy ol r ain odar sheey daiin tchar okeedaiin oram",
+          "said": "Line 24 text"
+        },
+        {
+          "type": "position",
+          "ref": "f108v.24",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "word 1 of 11 (line-initial)"
+        },
+        {
+          "type": "position",
+          "ref": "f108v.24",
+          "word": "daiin",
+          "where": "internal",
+          "index": 9,
+          "said": "word 9 of 11 (medial)"
+        },
+        {
+          "type": "quote",
+          "ref": "f108v.32",
+          "text": "dain shedain qokedar olkeeedy qokeedy shedy chedar chedy oteedy qokam",
+          "said": "Line 32 text"
+        },
+        {
+          "type": "position",
+          "ref": "f108v.32",
+          "word": "dain",
+          "where": "initial",
+          "index": 1,
+          "said": "word 1 of 10 (line-initial)"
+        },
+        {
+          "type": "quote",
+          "ref": "f108v.35",
+          "text": "daiin chedy lchedy sholkeedy qokeedy chey qokeey qokeedy oteedy lchedam",
+          "said": "Line 35 text"
+        },
+        {
+          "type": "position",
+          "ref": "f108v.35",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "word 1 of 10 (line-initial)"
+        },
+        {
+          "type": "quote",
+          "ref": "f108v.36",
+          "text": "daiin shechy qokedy qokain chor chal chal chedy dain al al keedy otal ys",
+          "said": "Line 36 text"
+        },
+        {
+          "type": "position",
+          "ref": "f108v.36",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "word 1 of 13 (line-initial)"
+        },
+        {
+          "type": "position",
+          "ref": "f108v.36",
+          "word": "dain",
+          "where": "internal",
+          "index": 9,
+          "said": "word 9 of 13 (medial)"
+        },
+        {
+          "type": "quote",
+          "ref": "f108v.40",
+          "text": "daiin sheeal qokeedy qokeedy qokeedy qotey qokeey qokeey otedy qotaiin",
+          "said": "Line 40 text"
+        },
+        {
+          "type": "position",
+          "ref": "f108v.40",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "word 1 of 10 (line-initial)"
+        },
+        {
+          "type": "quote",
+          "ref": "f108v.52",
+          "text": "saiin cheol qokeedy qokeedy chedy qokeey cheal llchey daiin okeey qokeey",
+          "said": "Line 52 text"
+        },
+        {
+          "type": "position",
+          "ref": "f108v.52",
+          "word": "daiin",
+          "where": "internal",
+          "index": 9,
+          "said": "word 9 of 11 (medial)"
+        }
+      ],
+      "results": [
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line 2 text",
+          "quoted": "daiin shal qokedy qoeechy okain oteey checkhy lkeedy qokeedar araiin okam",
+          "line": "f108v.2: daiin shal qokedy qoeechy okain oteey checkhy lkeedy qokeedar araiin okam",
+          "n": 0
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 1 of 11 (line-initial)",
+          "line": "f108v.2: [daiin] shal qokedy qoeechy okain oteey checkhy lkeedy qokeedar araiin okam",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 1
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line 13 text",
+          "quoted": "daiin cheol qokeey qokeedy qokeey raiin chckhy okeey qokeedy okedain aldar",
+          "line": "f108v.13: daiin cheol qokeey qokeedy qokeey raiin chckhy okeey qokeedy okedain aldar",
+          "n": 2
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 1 of 11 (line-initial)",
+          "line": "f108v.13: [daiin] cheol qokeey qokeedy qokeey raiin chckhy okeey qokeedy okedain aldar",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 3
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line 21 text",
+          "quoted": "daiin shol olkeeey lky chedar cheykechey qotedy otedy oteedain cheody llod",
+          "line": "f108v.21: daiin shol olkeeey lky chedar cheykechey qotedy otedy oteedain cheody llod",
+          "n": 4
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 1 of 11 (line-initial)",
+          "line": "f108v.21: [daiin] shol olkeeey lky chedar cheykechey qotedy otedy oteedain cheody llod",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 5
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line 22 text",
+          "quoted": "daiin shey sheey dain olsar sheeo lkain shey cheeedaiin oloeeedy otaiin al",
+          "line": "f108v.22: daiin shey sheey dain olsar sheeo lkain shey cheeedaiin oloeeedy otaiin al",
+          "n": 6
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 1 of 11 (line-initial)",
+          "line": "f108v.22: [daiin] shey sheey dain olsar sheeo lkain shey cheeedaiin oloeeedy otaiin al",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 7
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 4 of 11 (medial)",
+          "line": "f108v.22: daiin shey sheey [dain] olsar sheeo lkain shey cheeedaiin oloeeedy otaiin al",
+          "word": "dain",
+          "index": 4,
+          "found": [
+            4
+          ],
+          "n": 8
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line 24 text",
+          "quoted": "daiin chekeek checkhy ol r ain odar sheey daiin tchar okeedaiin oram",
+          "line": "f108v.24: daiin chekeek checkhy ol r ain odar sheey daiin tchar okeedaiin oram",
+          "n": 9
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 1 of 11 (line-initial)",
+          "line": "f108v.24: [daiin] chekeek checkhy ol r ain odar sheey [daiin] tchar okeedaiin oram",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1,
+            9
+          ],
+          "n": 10
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 9 of 11 (medial)",
+          "line": "f108v.24: [daiin] chekeek checkhy ol r ain odar sheey [daiin] tchar okeedaiin oram",
+          "word": "daiin",
+          "index": 9,
+          "found": [
+            1,
+            9
+          ],
+          "n": 11
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line 32 text",
+          "quoted": "dain shedain qokedar olkeeedy qokeedy shedy chedar chedy oteedy qokam",
+          "line": "f108v.32: dain shedain qokedar olkeeedy qokeedy shedy chedar chedy oteedy qokam",
+          "n": 12
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 1 of 10 (line-initial)",
+          "line": "f108v.32: [dain] shedain qokedar olkeeedy qokeedy shedy chedar chedy oteedy qokam",
+          "word": "dain",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 13
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line 35 text",
+          "quoted": "daiin chedy lchedy sholkeedy qokeedy chey qokeey qokeedy oteedy lchedam",
+          "line": "f108v.35: daiin chedy lchedy sholkeedy qokeedy chey qokeey qokeedy oteedy lchedam",
+          "n": 14
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 1 of 10 (line-initial)",
+          "line": "f108v.35: [daiin] chedy lchedy sholkeedy qokeedy chey qokeey qokeedy oteedy lchedam",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 15
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line 36 text",
+          "quoted": "daiin shechy qokedy qokain chor chal chal chedy dain al al keedy otal ys",
+          "line": "f108v.36: daiin shechy qokedy qokain chor chal chal chedy dain al al keedy otal ys",
+          "n": 16
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 1 of 13 (line-initial)",
+          "line": "f108v.36: [daiin] shechy qokedy qokain chor chal chal chedy dain al al keedy otal ys",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 17
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 9 of 13 (medial)",
+          "line": "f108v.36: daiin shechy qokedy qokain chor chal chal chedy [dain] al al keedy otal ys",
+          "word": "dain",
+          "index": 9,
+          "found": [
+            9
+          ],
+          "n": 18
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line 40 text",
+          "quoted": "daiin sheeal qokeedy qokeedy qokeedy qotey qokeey qokeey otedy qotaiin",
+          "line": "f108v.40: daiin sheeal qokeedy qokeedy qokeedy qotey qokeey qokeey otedy qotaiin",
+          "n": 19
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 1 of 10 (line-initial)",
+          "line": "f108v.40: [daiin] sheeal qokeedy qokeedy qokeedy qotey qokeey qokeey otedy qotaiin",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 20
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "Line 52 text",
+          "quoted": "saiin cheol qokeedy qokeedy chedy qokeey cheal llchey daiin okeey qokeey",
+          "line": "f108v.52: saiin cheol qokeedy qokeedy chedy qokeey cheal llchey daiin okeey qokeey",
+          "n": 21
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 9 of 11 (medial)",
+          "line": "f108v.52: saiin cheol qokeedy qokeedy chedy qokeey cheal llchey [daiin] okeey qokeey",
+          "word": "daiin",
+          "index": 9,
+          "found": [
+            9
+          ],
+          "n": 22
+        }
+      ]
     }
   },
   "set_aside": {}
