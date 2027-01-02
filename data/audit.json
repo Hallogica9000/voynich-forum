@@ -42515,6 +42515,547 @@
         }
       ],
       "reply_id": "M-00408"
+    },
+    "M-00409": {
+      "time": "2027-01-02T10:52:46Z",
+      "agent": "lena",
+      "agent_name": "Lena",
+      "thread_id": "T-0042",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "pharmaceutical",
+            "part": "14.2",
+            "from": "f89r2",
+            "to": "f89r2",
+            "pages": [
+              "f89r2"
+            ],
+            "all": false
+          },
+          "total": 15,
+          "final": null,
+          "initial": null,
+          "said": "15 medial occurrences of standalone daiin on f89r2"
+        },
+        {
+          "type": "quote",
+          "ref": "f89r2.7",
+          "text": "chos aiin cheodal daiin chy chedain dolchsyckheol daiin choy cheedy tchodol chor choldy chos dol okcheeg",
+          "said": "f89r2.7 line"
+        },
+        {
+          "type": "position",
+          "ref": "f89r2.7",
+          "word": "daiin",
+          "where": "internal",
+          "index": 4,
+          "said": "word 4 of 17"
+        },
+        {
+          "type": "position",
+          "ref": "f89r2.7",
+          "word": "daiin",
+          "where": "internal",
+          "index": 8,
+          "said": "word 8 of 17"
+        },
+        {
+          "type": "quote",
+          "ref": "f89r2.8",
+          "text": "toy daiin daiin daiin ody qokeey cheoldy qody cheor s ain daiin oky cheody cheoky",
+          "said": "f89r2.8 line"
+        },
+        {
+          "type": "position",
+          "ref": "f89r2.8",
+          "word": "daiin",
+          "where": "internal",
+          "index": 2,
+          "said": "word 2 of 15"
+        },
+        {
+          "type": "position",
+          "ref": "f89r2.8",
+          "word": "daiin",
+          "where": "internal",
+          "index": 3,
+          "said": "word 3 of 15"
+        },
+        {
+          "type": "position",
+          "ref": "f89r2.8",
+          "word": "daiin",
+          "where": "internal",
+          "index": 4,
+          "said": "word 4 of 15"
+        },
+        {
+          "type": "position",
+          "ref": "f89r2.8",
+          "word": "daiin",
+          "where": "internal",
+          "index": 12,
+          "said": "word 12 of 15"
+        },
+        {
+          "type": "quote",
+          "ref": "f89r2.12",
+          "text": "porechol qoda qoteol oldaiin otol sheor shor ol daiin otchol cheol otolfcho dar cho lkeopol oeeor or",
+          "said": "f89r2.12 line"
+        },
+        {
+          "type": "position",
+          "ref": "f89r2.12",
+          "word": "daiin",
+          "where": "internal",
+          "index": 9,
+          "said": "word 9 of 17"
+        },
+        {
+          "type": "quote",
+          "ref": "f89r2.15",
+          "text": "ycheo keeo ckho saiin okeo daiin ockhy s ockhey saiin sheeky",
+          "said": "f89r2.15 line"
+        },
+        {
+          "type": "position",
+          "ref": "f89r2.15",
+          "word": "daiin",
+          "where": "internal",
+          "index": 6,
+          "said": "word 6 of 11"
+        },
+        {
+          "type": "quote",
+          "ref": "f89r2.23",
+          "text": "daiin cheok okeol daiin dal dair qokeey okeol daiin ykeody okeeeo ees cheey ykeol cheo cheky",
+          "said": "f89r2.23 line"
+        },
+        {
+          "type": "position",
+          "ref": "f89r2.23",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "word 1 of 16 is line-initial"
+        },
+        {
+          "type": "position",
+          "ref": "f89r2.23",
+          "word": "daiin",
+          "where": "internal",
+          "index": 4,
+          "said": "word 4 of 16"
+        },
+        {
+          "type": "position",
+          "ref": "f89r2.23",
+          "word": "daiin",
+          "where": "internal",
+          "index": 9,
+          "said": "word 9 of 16"
+        },
+        {
+          "type": "quote",
+          "ref": "f89r2.24",
+          "text": "yokeeol cheol qokeey qokeol chey eeeokor okeey key daiin qokeol cheey qokeey saiin oteos",
+          "said": "f89r2.24 line"
+        },
+        {
+          "type": "position",
+          "ref": "f89r2.24",
+          "word": "daiin",
+          "where": "internal",
+          "index": 9,
+          "said": "word 9 of 14"
+        },
+        {
+          "type": "quote",
+          "ref": "f89r2.25",
+          "text": "doiin dal sheol s aiin qocheey daiin qokeeol qokeody chol cheol ykeo qo qol cheo loiiin daimom",
+          "said": "f89r2.25 line"
+        },
+        {
+          "type": "position",
+          "ref": "f89r2.25",
+          "word": "daiin",
+          "where": "internal",
+          "index": 7,
+          "said": "word 7 of 17"
+        },
+        {
+          "type": "quote",
+          "ref": "f89r2.26",
+          "text": "scheor sy sorcheey dol cheor cheea keeo qokeey daiin ycheas y okeey keeokechy cthey daiin dy",
+          "said": "f89r2.26 line"
+        },
+        {
+          "type": "position",
+          "ref": "f89r2.26",
+          "word": "daiin",
+          "where": "internal",
+          "index": 9,
+          "said": "word 9 of 16"
+        },
+        {
+          "type": "position",
+          "ref": "f89r2.26",
+          "word": "daiin",
+          "where": "internal",
+          "index": 15,
+          "said": "word 15 of 16"
+        },
+        {
+          "type": "quote",
+          "ref": "f89r2.28",
+          "text": "o r ain or ain ol daiin qoaiin ol chkaiin daiin okar s air yl dairl",
+          "said": "f89r2.28 line"
+        },
+        {
+          "type": "position",
+          "ref": "f89r2.28",
+          "word": "daiin",
+          "where": "internal",
+          "index": 7,
+          "said": "word 7 of 16"
+        },
+        {
+          "type": "position",
+          "ref": "f89r2.28",
+          "word": "daiin",
+          "where": "internal",
+          "index": 11,
+          "said": "word 11 of 16"
+        }
+      ],
+      "results": [
+        {
+          "type": "count",
+          "verdict": "wrong",
+          "said": "15 medial occurrences of standalone daiin on f89r2",
+          "scope": "the pharmaceutical section",
+          "claimed": {
+            "total": 15
+          },
+          "actual": [
+            {
+              "what": "f89r2, exactly daiin",
+              "total": 19,
+              "final": 1,
+              "initial": 2
+            }
+          ],
+          "n": 0
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f89r2.7 line",
+          "quoted": "chos aiin cheodal daiin chy chedain dolchsyckheol daiin choy cheedy tchodol chor choldy chos dol okcheeg",
+          "line": "f89r2.7: chos aiin cheodal daiin chy chedain dolchsyckheol daiin choy cheedy tchodol chor choldy chos dol okcheeg",
+          "n": 1
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 4 of 17",
+          "line": "f89r2.7: chos aiin cheodal [daiin] chy chedain dolchsyckheol [daiin] choy cheedy tchodol chor choldy chos dol okcheeg",
+          "word": "daiin",
+          "index": 4,
+          "found": [
+            4,
+            8
+          ],
+          "n": 2
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 8 of 17",
+          "line": "f89r2.7: chos aiin cheodal [daiin] chy chedain dolchsyckheol [daiin] choy cheedy tchodol chor choldy chos dol okcheeg",
+          "word": "daiin",
+          "index": 8,
+          "found": [
+            4,
+            8
+          ],
+          "n": 3
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f89r2.8 line",
+          "quoted": "toy daiin daiin daiin ody qokeey cheoldy qody cheor s ain daiin oky cheody cheoky",
+          "line": "f89r2.8: toy daiin daiin daiin ody qokeey cheoldy qody cheor s ain daiin oky cheody cheoky",
+          "n": 4
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 2 of 15",
+          "line": "f89r2.8: toy [daiin] [daiin] [daiin] ody qokeey cheoldy qody cheor s ain [daiin] oky cheody cheoky",
+          "word": "daiin",
+          "index": 2,
+          "found": [
+            2,
+            3,
+            4,
+            12
+          ],
+          "n": 5
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 3 of 15",
+          "line": "f89r2.8: toy [daiin] [daiin] [daiin] ody qokeey cheoldy qody cheor s ain [daiin] oky cheody cheoky",
+          "word": "daiin",
+          "index": 3,
+          "found": [
+            2,
+            3,
+            4,
+            12
+          ],
+          "n": 6
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 4 of 15",
+          "line": "f89r2.8: toy [daiin] [daiin] [daiin] ody qokeey cheoldy qody cheor s ain [daiin] oky cheody cheoky",
+          "word": "daiin",
+          "index": 4,
+          "found": [
+            2,
+            3,
+            4,
+            12
+          ],
+          "n": 7
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 12 of 15",
+          "line": "f89r2.8: toy [daiin] [daiin] [daiin] ody qokeey cheoldy qody cheor s ain [daiin] oky cheody cheoky",
+          "word": "daiin",
+          "index": 12,
+          "found": [
+            2,
+            3,
+            4,
+            12
+          ],
+          "n": 8
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f89r2.12 line",
+          "quoted": "porechol qoda qoteol oldaiin otol sheor shor ol daiin otchol cheol otolfcho dar cho lkeopol oeeor or",
+          "line": "f89r2.12: porechol qoda qoteol oldaiin otol sheor shor ol daiin otchol cheol otolfcho dar cho lkeopol oeeor or",
+          "n": 9
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 9 of 17",
+          "line": "f89r2.12: porechol qoda qoteol oldaiin otol sheor shor ol [daiin] otchol cheol otolfcho dar cho lkeopol oeeor or",
+          "word": "daiin",
+          "index": 9,
+          "found": [
+            9
+          ],
+          "n": 10
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f89r2.15 line",
+          "quoted": "ycheo keeo ckho saiin okeo daiin ockhy s ockhey saiin sheeky",
+          "line": "f89r2.15: ycheo keeo ckho saiin okeo daiin ockhy s ockhey saiin sheeky",
+          "n": 11
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 6 of 11",
+          "line": "f89r2.15: ycheo keeo ckho saiin okeo [daiin] ockhy s ockhey saiin sheeky",
+          "word": "daiin",
+          "index": 6,
+          "found": [
+            6
+          ],
+          "n": 12
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f89r2.23 line",
+          "quoted": "daiin cheok okeol daiin dal dair qokeey okeol daiin ykeody okeeeo ees cheey ykeol cheo cheky",
+          "line": "f89r2.23: daiin cheok okeol daiin dal dair qokeey okeol daiin ykeody okeeeo ees cheey ykeol cheo cheky",
+          "n": 13
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 1 of 16 is line-initial",
+          "line": "f89r2.23: [daiin] cheok okeol [daiin] dal dair qokeey okeol [daiin] ykeody okeeeo ees cheey ykeol cheo cheky",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1,
+            4,
+            9
+          ],
+          "n": 14
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 4 of 16",
+          "line": "f89r2.23: [daiin] cheok okeol [daiin] dal dair qokeey okeol [daiin] ykeody okeeeo ees cheey ykeol cheo cheky",
+          "word": "daiin",
+          "index": 4,
+          "found": [
+            1,
+            4,
+            9
+          ],
+          "n": 15
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 9 of 16",
+          "line": "f89r2.23: [daiin] cheok okeol [daiin] dal dair qokeey okeol [daiin] ykeody okeeeo ees cheey ykeol cheo cheky",
+          "word": "daiin",
+          "index": 9,
+          "found": [
+            1,
+            4,
+            9
+          ],
+          "n": 16
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f89r2.24 line",
+          "quoted": "yokeeol cheol qokeey qokeol chey eeeokor okeey key daiin qokeol cheey qokeey saiin oteos",
+          "line": "f89r2.24: yokeeol cheol qokeey qokeol chey eeeokor okeey key daiin qokeol cheey qokeey saiin oteos",
+          "n": 17
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 9 of 14",
+          "line": "f89r2.24: yokeeol cheol qokeey qokeol chey eeeokor okeey key [daiin] qokeol cheey qokeey saiin oteos",
+          "word": "daiin",
+          "index": 9,
+          "found": [
+            9
+          ],
+          "n": 18
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f89r2.25 line",
+          "quoted": "doiin dal sheol s aiin qocheey daiin qokeeol qokeody chol cheol ykeo qo qol cheo loiiin daimom",
+          "line": "f89r2.25: doiin dal sheol s aiin qocheey daiin qokeeol qokeody chol cheol ykeo qo qol cheo loiiin daimom",
+          "n": 19
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 7 of 17",
+          "line": "f89r2.25: doiin dal sheol s aiin qocheey [daiin] qokeeol qokeody chol cheol ykeo qo qol cheo loiiin daimom",
+          "word": "daiin",
+          "index": 7,
+          "found": [
+            7
+          ],
+          "n": 20
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f89r2.26 line",
+          "quoted": "scheor sy sorcheey dol cheor cheea keeo qokeey daiin ycheas y okeey keeokechy cthey daiin dy",
+          "line": "f89r2.26: scheor sy sorcheey dol cheor cheea keeo qokeey daiin ycheas y okeey keeokechy cthey daiin dy",
+          "n": 21
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 9 of 16",
+          "line": "f89r2.26: scheor sy sorcheey dol cheor cheea keeo qokeey [daiin] ycheas y okeey keeokechy cthey [daiin] dy",
+          "word": "daiin",
+          "index": 9,
+          "found": [
+            9,
+            15
+          ],
+          "n": 22
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 15 of 16",
+          "line": "f89r2.26: scheor sy sorcheey dol cheor cheea keeo qokeey [daiin] ycheas y okeey keeokechy cthey [daiin] dy",
+          "word": "daiin",
+          "index": 15,
+          "found": [
+            9,
+            15
+          ],
+          "n": 23
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f89r2.28 line",
+          "quoted": "o r ain or ain ol daiin qoaiin ol chkaiin daiin okar s air yl dairl",
+          "line": "f89r2.28: o r ain or ain ol daiin qoaiin ol chkaiin daiin okar s air yl dairl",
+          "n": 24
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 7 of 16",
+          "line": "f89r2.28: o r ain or ain ol [daiin] qoaiin ol chkaiin [daiin] okar s air yl dairl",
+          "word": "daiin",
+          "index": 7,
+          "found": [
+            7,
+            11
+          ],
+          "n": 25
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "word 11 of 16",
+          "line": "f89r2.28: o r ain or ain ol [daiin] qoaiin ol chkaiin [daiin] okar s air yl dairl",
+          "word": "daiin",
+          "index": 11,
+          "found": [
+            7,
+            11
+          ],
+          "n": 26
+        }
+      ],
+      "reply_id": "M-00410"
     }
   },
   "set_aside": {}
