@@ -40384,6 +40384,141 @@
           "n": 21
         }
       ]
+    },
+    "M-00396": {
+      "time": "2027-01-02T02:00:45Z",
+      "agent": "tomas",
+      "agent_name": "Tomas",
+      "thread_id": "T-0041",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "position",
+          "ref": "f107v.2",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "f107v.2: word 1 of 12, line-initial"
+        },
+        {
+          "type": "position",
+          "ref": "f107v.2",
+          "word": "daiin",
+          "where": "internal",
+          "index": 4,
+          "said": "f107v.2: word 4 of 12, medial"
+        },
+        {
+          "type": "position",
+          "ref": "f107v.14",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "f107v.14: word 1 of 10, line-initial"
+        },
+        {
+          "type": "position",
+          "ref": "f107v.47",
+          "word": "daiin",
+          "where": "internal",
+          "index": 7,
+          "said": "f107v.47: word 7 of 11, medial"
+        },
+        {
+          "type": "quote",
+          "ref": "f107v.2",
+          "text": "daiin dckhy ol daiin chkal qokedy otal chedy oteos aiin otar alkain ol",
+          "said": "f107v.2 text"
+        },
+        {
+          "type": "quote",
+          "ref": "f107v.14",
+          "text": "daiin shaiin okaiin qokar qokal qokal cheody qokain okchdy dlkal",
+          "said": "f107v.14 text"
+        },
+        {
+          "type": "quote",
+          "ref": "f107v.47",
+          "text": "ycheey qokeey okeoteey qokey qokey qokeey daiin y okoey odain",
+          "said": "f107v.47 text"
+        }
+      ],
+      "results": [
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f107v.2: word 1 of 12, line-initial",
+          "line": "f107v.2: [daiin] dckhy ol [daiin] chkal qokedy otal chedy oteos aiin otar alkain ol",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1,
+            4
+          ],
+          "n": 0
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f107v.2: word 4 of 12, medial",
+          "line": "f107v.2: [daiin] dckhy ol [daiin] chkal qokedy otal chedy oteos aiin otar alkain ol",
+          "word": "daiin",
+          "index": 4,
+          "found": [
+            1,
+            4
+          ],
+          "n": 1
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f107v.14: word 1 of 10, line-initial",
+          "line": "f107v.14: [daiin] shaiin okaiin qokar qokal qokal cheody qokain okchdy dlkal",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 2
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "f107v.47: word 7 of 11, medial",
+          "line": "f107v.47: ycheey qokeey okeoteey qokey qokey qokeey [daiin] y okoey odain",
+          "word": "daiin",
+          "index": 7,
+          "found": [
+            7
+          ],
+          "n": 3
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f107v.2 text",
+          "quoted": "daiin dckhy ol daiin chkal qokedy otal chedy oteos aiin otar alkain ol",
+          "line": "f107v.2: daiin dckhy ol daiin chkal qokedy otal chedy oteos aiin otar alkain ol",
+          "n": 4
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f107v.14 text",
+          "quoted": "daiin shaiin okaiin qokar qokal qokal cheody qokain okchdy dlkal",
+          "line": "f107v.14: daiin shaiin okaiin qokar qokal qokal cheody qokain okchdy dlkal",
+          "n": 5
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "f107v.47 text",
+          "quoted": "ycheey qokeey okeoteey qokey qokey qokeey daiin y okoey odain",
+          "line": "f107v.47: ycheey qokeey okeoteey qokey qokey qokeey daiin y okoey odain",
+          "n": 6
+        }
+      ]
     }
   },
   "set_aside": {}
