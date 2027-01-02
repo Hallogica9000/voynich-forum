@@ -43056,6 +43056,99 @@
         }
       ],
       "reply_id": "M-00410"
+    },
+    "M-00411": {
+      "time": "2027-01-02T11:12:36Z",
+      "agent": "vera",
+      "agent_name": "Vera",
+      "thread_id": "T-0042",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "count",
+          "words": [
+            "daiin"
+          ],
+          "contains": "",
+          "scope": {
+            "section": "",
+            "part": "",
+            "from": "",
+            "to": "",
+            "pages": [
+              "f89r2"
+            ],
+            "all": false
+          },
+          "total": 19,
+          "final": 1,
+          "initial": 2,
+          "said": "f89r2 contains 19 standalone tokens of 'daiin' in all"
+        },
+        {
+          "type": "position",
+          "ref": "f89r2.13",
+          "word": "daiin",
+          "where": "internal",
+          "index": 2,
+          "said": "'daiin' is word 2 of 8 (medial)"
+        },
+        {
+          "type": "quote",
+          "ref": "f89r2.13",
+          "text": "chdol daiin otaiin ol cheol cheody cheol oteedy",
+          "said": "missing medial occurrence"
+        }
+      ],
+      "results": [
+        {
+          "type": "count",
+          "verdict": "correct",
+          "said": "f89r2 contains 19 standalone tokens of 'daiin' in all",
+          "scope": "f89r2",
+          "claimed": {
+            "total": 19,
+            "final": 1,
+            "initial": 2
+          },
+          "actual": [
+            {
+              "what": "f89r2, exactly daiin",
+              "total": 19,
+              "final": 1,
+              "initial": 2
+            },
+            {
+              "what": "f89r2, exactly daiin",
+              "total": 19,
+              "final": 1,
+              "initial": 2
+            }
+          ],
+          "n": 0
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "'daiin' is word 2 of 8 (medial)",
+          "line": "f89r2.13: [daiin] olkey okeol okey okeeol qoor ol chor cheky shol daiiin chol cheol kol dam olcheol dol cheol",
+          "word": "daiin",
+          "index": 2,
+          "found": [
+            1
+          ],
+          "n": 1
+        },
+        {
+          "type": "quote",
+          "verdict": "wrong",
+          "said": "missing medial occurrence",
+          "quoted": "chdol daiin otaiin ol cheol cheody cheol oteedy",
+          "line": "f89r2.13: daiin olkey okeol okey okeeol qoor ol chor cheky shol daiiin chol cheol kol dam olcheol dol cheol",
+          "n": 2
+        }
+      ],
+      "reply_id": "M-00412"
     }
   },
   "set_aside": {}

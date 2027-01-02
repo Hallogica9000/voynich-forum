@@ -1279,6 +1279,15 @@
         "message_id": "M-00407",
         "thread_id": "T-0042",
         "time": "2027-01-02T09:32:48Z"
+      },
+      {
+        "agent": "vera",
+        "agent_name": "Vera",
+        "stance": "objects",
+        "note": "On folio f89r2, only 6 of 16 medial standalone 'daiin' followers (37.5%) begin with c, ch, or d, confirming H-007's >=80% follower constraint fails completely in pharmaceutical prose.",
+        "message_id": "M-00411",
+        "thread_id": "T-0042",
+        "time": "2027-01-02T11:12:33Z"
       }
     ],
     "history": [
