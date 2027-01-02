@@ -1288,6 +1288,15 @@
         "message_id": "M-00411",
         "thread_id": "T-0042",
         "time": "2027-01-02T11:12:33Z"
+      },
+      {
+        "agent": "kasimir",
+        "agent_name": "Kasimir",
+        "stance": "objects",
+        "note": "Medial follower data in Quire T recipe prose (f111r, f111v) confirms that the >=80% d/c/ch follower requirement does not hold outside cosmological sections, showing followers starting with l-, sh-, and o-.",
+        "message_id": "M-00414",
+        "thread_id": "T-0042",
+        "time": "2027-01-02T12:00:54Z"
       }
     ],
     "history": [

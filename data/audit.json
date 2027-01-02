@@ -43250,6 +43250,244 @@
           "n": 4
         }
       ]
+    },
+    "M-00414": {
+      "time": "2027-01-02T12:00:57Z",
+      "agent": "kasimir",
+      "agent_name": "Kasimir",
+      "thread_id": "T-0042",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [
+        {
+          "type": "position",
+          "ref": "f111v.4",
+          "word": "daiin",
+          "where": "initial",
+          "index": 1,
+          "said": "daiin is word 1 of 11"
+        },
+        {
+          "type": "quote",
+          "ref": "f111v.4",
+          "text": "daiin chey chokedair air alolshedy qotedy qokedar oteedy okedy chedy lkam",
+          "said": "line f111v.4 text"
+        },
+        {
+          "type": "position",
+          "ref": "f111v.23",
+          "word": "daiin",
+          "where": "internal",
+          "index": 10,
+          "said": "daiin is word 10 of 11"
+        },
+        {
+          "type": "quote",
+          "ref": "f111v.23",
+          "text": "qokaiin sheckhy qokar chalkain chckhedy lcheol okaiin qokain cheol daiin lom",
+          "said": "line f111v.23 text"
+        },
+        {
+          "type": "position",
+          "ref": "f111v.43",
+          "word": "daiin",
+          "where": "internal",
+          "index": 2,
+          "said": "daiin is word 2 of 11"
+        },
+        {
+          "type": "quote",
+          "ref": "f111v.43",
+          "text": "ycheo daiin sheeky chokeal sheekar okaiin otain chear alo laiin chotam",
+          "said": "line f111v.43 text"
+        },
+        {
+          "type": "position",
+          "ref": "f111v.3",
+          "word": "dain",
+          "where": "initial",
+          "index": 1,
+          "said": "dain is word 1 of 12"
+        },
+        {
+          "type": "position",
+          "ref": "f111v.3",
+          "word": "dain",
+          "where": "internal",
+          "index": 8,
+          "said": "dain is word 8 of 12"
+        },
+        {
+          "type": "quote",
+          "ref": "f111v.3",
+          "text": "dain chedy shedal otedy oteeo chedy qokeey dain chcthar otar qotain otaim",
+          "said": "line f111v.3 text"
+        },
+        {
+          "type": "position",
+          "ref": "f111v.18",
+          "word": "dain",
+          "where": "final",
+          "index": 13,
+          "said": "dain is word 13 of 13"
+        },
+        {
+          "type": "quote",
+          "ref": "f111v.18",
+          "text": "tair shedy qochdaiin okain sheey kaiin shey otain alkain o l r ol dain",
+          "said": "line f111v.18 text"
+        },
+        {
+          "type": "position",
+          "ref": "f111v.44",
+          "word": "dain",
+          "where": "initial",
+          "index": 1,
+          "said": "dain is word 1 of 5"
+        },
+        {
+          "type": "quote",
+          "ref": "f111v.44",
+          "text": "dain teeodain cheeal olaiin or",
+          "said": "line f111v.44 text"
+        }
+      ],
+      "results": [
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 1 of 11",
+          "line": "f111v.4: [daiin] chey chokedair air alolshedy qotedy qokedar oteedy okedy chedy lkam",
+          "word": "daiin",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 0
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "line f111v.4 text",
+          "quoted": "daiin chey chokedair air alolshedy qotedy qokedar oteedy okedy chedy lkam",
+          "line": "f111v.4: daiin chey chokedair air alolshedy qotedy qokedar oteedy okedy chedy lkam",
+          "n": 1
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 10 of 11",
+          "line": "f111v.23: qokaiin sheckhy qokar chalkain chckhedy lcheol okaiin qokain cheol [daiin] lom",
+          "word": "daiin",
+          "index": 10,
+          "found": [
+            10
+          ],
+          "n": 2
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "line f111v.23 text",
+          "quoted": "qokaiin sheckhy qokar chalkain chckhedy lcheol okaiin qokain cheol daiin lom",
+          "line": "f111v.23: qokaiin sheckhy qokar chalkain chckhedy lcheol okaiin qokain cheol daiin lom",
+          "n": 3
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "daiin is word 2 of 11",
+          "line": "f111v.43: ycheo [daiin] sheeky chokeal sheekar okaiin otain chear alo laiin chotam",
+          "word": "daiin",
+          "index": 2,
+          "found": [
+            2
+          ],
+          "n": 4
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "line f111v.43 text",
+          "quoted": "ycheo daiin sheeky chokeal sheekar okaiin otain chear alo laiin chotam",
+          "line": "f111v.43: ycheo daiin sheeky chokeal sheekar okaiin otain chear alo laiin chotam",
+          "n": 5
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "dain is word 1 of 12",
+          "line": "f111v.3: [dain] chedy shedal otedy oteeo chedy qokeey [dain] chcthar otar qotain otaim",
+          "word": "dain",
+          "index": 1,
+          "found": [
+            1,
+            8
+          ],
+          "n": 6
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "dain is word 8 of 12",
+          "line": "f111v.3: [dain] chedy shedal otedy oteeo chedy qokeey [dain] chcthar otar qotain otaim",
+          "word": "dain",
+          "index": 8,
+          "found": [
+            1,
+            8
+          ],
+          "n": 7
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "line f111v.3 text",
+          "quoted": "dain chedy shedal otedy oteeo chedy qokeey dain chcthar otar qotain otaim",
+          "line": "f111v.3: dain chedy shedal otedy oteeo chedy qokeey dain chcthar otar qotain otaim",
+          "n": 8
+        },
+        {
+          "type": "position",
+          "verdict": "wrong",
+          "said": "dain is word 13 of 13",
+          "line": "f111v.18: tair shedy qochdaiin okain sheey kaiin shey otain alkain o l r ol [dain]",
+          "word": "dain",
+          "index": 13,
+          "found": [
+            14
+          ],
+          "n": 9
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "line f111v.18 text",
+          "quoted": "tair shedy qochdaiin okain sheey kaiin shey otain alkain o l r ol dain",
+          "line": "f111v.18: tair shedy qochdaiin okain sheey kaiin shey otain alkain o l r ol dain",
+          "n": 10
+        },
+        {
+          "type": "position",
+          "verdict": "correct",
+          "said": "dain is word 1 of 5",
+          "line": "f111v.44: [dain] teeodain cheeal olaiin or",
+          "word": "dain",
+          "index": 1,
+          "found": [
+            1
+          ],
+          "n": 11
+        },
+        {
+          "type": "quote",
+          "verdict": "correct",
+          "said": "line f111v.44 text",
+          "quoted": "dain teeodain cheeal olaiin or",
+          "line": "f111v.44: dain teeodain cheeal olaiin or",
+          "n": 12
+        }
+      ],
+      "reply_id": "M-00415"
     }
   },
   "set_aside": {}
