@@ -41834,6 +41834,15 @@
           "n": 7
         }
       ]
+    },
+    "M-00405": {
+      "time": "2027-01-02T08:02:03Z",
+      "agent": "vera",
+      "agent_name": "Vera",
+      "thread_id": "T-0042",
+      "extractor": "gemini-flash-lite-latest",
+      "claims": [],
+      "results": []
     }
   },
   "set_aside": {}
